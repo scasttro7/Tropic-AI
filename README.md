@@ -1,6 +1,6 @@
 # TROPIC-AI
 
-[![DOI](https://zenodo.org/badge/github/1487244655.svg)](https://doi.org/10.5281/zenodo.24944726)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24944726.svg)](https://doi.org/10.5281/zenodo.24944726)
 
 **A research line on auditable, AI-assisted scientific reasoning with heterogeneous evidence.**
 
