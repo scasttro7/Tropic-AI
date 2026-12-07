@@ -29,7 +29,7 @@ The empirical base is [BIODATUM](https://github.com/scasttro7/Biodatum), a docto
 | Component | Path | State |
 |---|---|---|
 | **Epistemological Guardrail Skills v0.2**: six skills that act as the epistemic-audit component of TROPIC-AI | [`guardrails/`](guardrails/) | External-testing release candidate |
-| **Python tooling v0.2** (`tropic_ai/`): provenance ledger, consistency lint, benchmark runner, independent judge, sequential audit | [`tropic_ai/`](tropic_ai/) | Tested with stub models (25 tests); not yet run against a live API |
+| **Python tooling v0.8** (`tropic_ai/`): provenance ledger (hash-chained, optional signing), consistency lint (PT, EN, ES, FR, ID, DE, AR, ZH), domain packs, inquiry cycle (consequences, tests, refutation, assertion ceilings), evaluation registry, PROV-O and RO-Crate export, benchmark runner, independent judge, sequential audit | [`tropic_ai/`](tropic_ai/) | 108 automated tests with stub models; not yet run against a live model |
 | Evaluation summary (results and limits) | [`docs/EVALUATION_SUMMARY.md`](docs/EVALUATION_SUMMARY.md) | Preliminary |
 | Pre-registered protocol for the first experiment (judge validation, then ablation replication) | [`docs/EXPERIMENT_01_PROTOCOL.md`](docs/EXPERIMENT_01_PROTOCOL.md) | Written before any run |
 | Methods one-pager | [`docs/Guardrail_Skills_OnePager.pdf`](docs/Guardrail_Skills_OnePager.pdf) | v0.2 |
@@ -81,7 +81,7 @@ lint_document([c], "The decision pattern of data centres reproduces that of dams
 
 ## Beyond the tropics: domain packs (v0.3, experimental)
 
-The core is domain-agnostic; each **domain pack** adds its own traceability chain, rules, skill and test cases. Packs for **bioinformatics**, **molecular biology** and **legal reasoning** are included as *experimental*: written by a non-specialist and not yet reviewed by domain experts. See [docs/DOMAINS.md](docs/DOMAINS.md).
+The core is domain-agnostic; each **domain pack** adds its own traceability chain, rules, skill and test cases. Packs for **bioinformatics** (plus oncology, neurodegeneration and tropical-disease lenses), **molecular biology**, **legal reasoning** (Brazil profile only; BRICS+ stubs empty), **statistics and design**, **economics and policy**, **ethics and data sovereignty**, and **inquiry and refutation** are included as *experimental*: written by a non-specialist and not yet reviewed by domain experts. See [docs/DOMAINS.md](docs/DOMAINS.md).
 
 ```bash
 python -m tropic_ai domains
@@ -92,9 +92,9 @@ python -m tropic_ai ledger ledger.jsonl --require-signatures
 
 **Free to use, in any country.** Mechanical checks run offline with no AI, or in the browser page `docs/web/index.html` (nothing is uploaded). The skills are plain text files that can be pasted into any assistant. For model-based audits, `--provider openai-compatible --base-url http://localhost:11434/v1` runs against free local models (Ollama). A fifth pack, `natural-products` (drug discovery from tropical biodiversity, with provenance and benefit-sharing checks), is also experimental.
 
-Start here: [docs/Dossier_TROPIC-AI_v0.5_EN.pdf](docs/Dossier_TROPIC-AI_v0.5_EN.pdf) · [Dossiê em português](docs/Dossie_TROPIC-AI_v0.5_PT.pdf) · [testing guide](docs/TESTING_GUIDE_1PAGE.md) · [how to collaborate](docs/COLABORACAO.md) · [GitHub and DOI guide](docs/GITHUB_GUIA.md).
+Start here: [theoretical foundations](docs/FUNDAMENTOS_TEORICOS.md) · [code guide (PT)](docs/GUIA_DO_CODIGO.md) · [state of the art](docs/ESTADO_DA_ARTE.md) · [domain packs](docs/DOMAINS.md) · [testing guide](docs/TESTING_GUIDE_1PAGE.md) · [how to collaborate](docs/COLABORACAO.md) · [GitHub and DOI guide](docs/GITHUB_GUIA.md).
 
-New in v0.3: signed ledger, quarantine for irreversible decisions, shadow mode, scale/period check. Not claimed: that this outperforms any other system. That needs the results of Experiment 01 and external testing.
+New in v0.3 (see CHANGELOG.md for 0.4 to 0.8): signed ledger, quarantine for irreversible decisions, shadow mode, scale/period check. Not claimed: that this outperforms any other system. That needs the results of Experiment 01 and external testing.
 
 ## The guardrail skills in one table
 
@@ -123,7 +123,10 @@ Documentation was prepared with AI assistance for structuring and formatting; th
 
 ## License
 
-Not yet set. Until a license file is added, all rights are reserved by the author.
+Apache-2.0 (see the `LICENSE` file). Until that file is present in the repository, all rights are reserved by the author.
 
 ## New in 0.5.0
 Decision audit for legal work, disease lenses for bioinformatics (cancer, neurodegeneration, tropical diseases), integration of diverse social-ecological sources, and a theoretical foundations document. See CHANGELOG.md and docs/FUNDAMENTOS_TEORICOS.md. New packs are experimental and have not been reviewed by domain experts.
+
+## New in 0.6.0 to 0.8.0
+Inquiry cycle (hypothesis, consequence, test, refutation) with assertion ceilings that cap how strongly a claim may be stated; evaluation registry (per model, date and skill hash); review status for packs; PROV-O and RO-Crate export; Mandarin, German and Arabic support. The ceilings are a proposed convention, not validated. Nothing here claims superiority over any other system. See CHANGELOG.md and docs/ESTADO_DA_ARTE.md.
