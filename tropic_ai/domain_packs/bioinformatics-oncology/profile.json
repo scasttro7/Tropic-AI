@@ -1,0 +1,81 @@
+{
+  "name": "bioinformatics-oncology",
+  "title": "Bioinformatics lens: cancer genomics, transcriptomics and biomarkers",
+  "maturity": "experimental",
+  "extends": "bioinformatics",
+  "chain_fields": [
+    "cohort",
+    "tumor_purity_or_deconvolution",
+    "cell_line_authentication",
+    "validation_cohort",
+    "survival_method"
+  ],
+  "required_fields": [
+    "cohort"
+  ],
+  "relations": [
+    "biomarker-discovery",
+    "biomarker-validated-externally",
+    "driver-inferred",
+    "descriptive"
+  ],
+  "skills": [
+    "bioinformatics-oncology",
+    "cross-section-consistency"
+  ],
+  "rules": [
+    {
+      "id": "survival-cutpoint-without-validation",
+      "when": {
+        "claim_regex": "(optimal cut|cutoff|cut-off|median split|high vs\\.? low|alta vs\\.? baixa|ponto de corte|high expression group)",
+        "field_empty": [
+          "validation_cohort"
+        ]
+      },
+      "message": "patients stratified by a threshold chosen on the same data, with no independent validation cohort; data-driven cut-points inflate survival differences."
+    },
+    {
+      "id": "biomarker-without-external-validation",
+      "when": {
+        "claim_regex": "(biomarker|biomarcador|prognostic|progn[óo]stic|predictive|preditiv|diagnostic marker|signature|assinatura)",
+        "field_empty": [
+          "validation_cohort"
+        ]
+      },
+      "message": "biomarker or signature claimed without an independent validation cohort (discovery is not validation, and analytical validity, clinical validity and clinical utility are separate steps)."
+    },
+    {
+      "id": "driver-from-recurrence-alone",
+      "when": {
+        "claim_regex": "(driver|condutor|oncogene|tumou?r suppressor|supressor tumoral)",
+        "relation_in": [
+          "predicted-computationally",
+          "associational",
+          "homology-inferred"
+        ]
+      },
+      "message": "driver status inferred from recurrence, prediction or association; passenger events are common, functional evidence is needed."
+    },
+    {
+      "id": "bulk-tumor-without-purity",
+      "when": {
+        "claim_regex": "(bulk|RNA-?seq of tumou?rs?|TCGA|tumou?r samples|amostras tumorais)",
+        "field_empty": [
+          "tumor_purity_or_deconvolution"
+        ]
+      },
+      "message": "bulk tumour data with no estimate of tumour purity or cell-type composition; differences may reflect stroma and immune infiltration rather than tumour cells."
+    },
+    {
+      "id": "cell-line-unauthenticated",
+      "when": {
+        "claim_regex": "(cell lines?|linhagens?|MCF-?7|HeLa|A549|HepG2|HCT116|MDA-MB|U87)",
+        "field_empty": [
+          "cell_line_authentication"
+        ]
+      },
+      "message": "cell line used with no record of authentication (STR profiling) and mycoplasma testing; misidentified and contaminated lines are well documented."
+    }
+  ],
+  "reviewers_needed": "A cancer genomicist or computational oncologist must review this lens before it is trusted. Not for clinical decisions."
+}

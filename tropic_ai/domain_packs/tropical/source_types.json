@@ -1,0 +1,140 @@
+{
+  "_note": "Epistemic properties of data-source types for socioecological systems. Starting list, written by the framework author; to be reviewed by social-ecological systems and social-science experts. 'can_support' = claim classes this source can support on its own; anything else needs another source or a bridge. Under a multiple-evidence-base view (Tengo et al. 2014), local knowledge is an evidence base in its own right, judged by its own validity criteria, not a weaker version of scientific data.",
+  "claim_classes": [
+    "biophysical-state",
+    "biophysical-change",
+    "perceived-state",
+    "perceived-change",
+    "individual-belief",
+    "collective-representation",
+    "practice",
+    "spatial-practice",
+    "governance-formal",
+    "governance-practice",
+    "economic-outcome",
+    "wellbeing",
+    "causal-attribution"
+  ],
+  "integration_logics": [
+    "convergence",
+    "complementarity",
+    "explanation",
+    "divergence-as-finding",
+    "validation"
+  ],
+  "ses_components": [
+    "resource-system",
+    "resource-units",
+    "governance-system",
+    "users",
+    "interactions",
+    "outcomes",
+    "social-economic-political-settings",
+    "related-ecosystems"
+  ],
+  "types": {
+    "remote-sensing": {
+      "label": "Remote sensing / satellite products",
+      "measures": "reflectance-derived land cover or biophysical proxies per pixel",
+      "biases": "classification error, cloud cover, resolution, temporal revisit, no direct view of people or institutions",
+      "can_support": [
+        "biophysical-state",
+        "biophysical-change"
+      ],
+      "requires_sampling_frame": false,
+      "requires_participation_record": false
+    },
+    "field-inventory": {
+      "label": "Field inventory / plots",
+      "measures": "direct measurements in sampled plots",
+      "biases": "plot placement, small area, observer effects",
+      "can_support": [
+        "biophysical-state",
+        "biophysical-change"
+      ],
+      "requires_sampling_frame": true,
+      "requires_participation_record": false
+    },
+    "household-survey": {
+      "label": "Structured household survey",
+      "measures": "self-reported practices, income, assets, wellbeing in a sample",
+      "biases": "sampling frame, recall, social desirability, non-response",
+      "can_support": [
+        "practice",
+        "economic-outcome",
+        "wellbeing",
+        "individual-belief"
+      ],
+      "requires_sampling_frame": true,
+      "requires_participation_record": false
+    },
+    "perception-survey": {
+      "label": "Perception survey",
+      "measures": "what respondents perceive or report about conditions",
+      "biases": "sampling frame, framing of questions, shifting baselines, recall",
+      "can_support": [
+        "perceived-state",
+        "perceived-change",
+        "individual-belief"
+      ],
+      "requires_sampling_frame": true,
+      "requires_participation_record": false
+    },
+    "social-representation": {
+      "label": "Social representations study (qualitative; e.g. free association, interviews, discourse)",
+      "measures": "shared, socially elaborated meanings of an object in a group (Moscovici; Jodelet; Abric)",
+      "biases": "group definition, researcher interpretation, context of elicitation",
+      "can_support": [
+        "collective-representation"
+      ],
+      "requires_sampling_frame": true,
+      "requires_participation_record": true
+    },
+    "local-ecological-knowledge": {
+      "label": "Local and traditional ecological knowledge, oral history",
+      "measures": "knowledge, practices and histories held by a community, judged by the validity criteria of that knowledge system",
+      "biases": "who is asked, translation, extractive research relations",
+      "can_support": [
+        "biophysical-state",
+        "biophysical-change",
+        "practice",
+        "governance-practice"
+      ],
+      "requires_sampling_frame": true,
+      "requires_participation_record": true
+    },
+    "participatory-mapping": {
+      "label": "Participatory mapping",
+      "measures": "locally defined places, uses and boundaries",
+      "biases": "who participated, map scale, power relations in the room",
+      "can_support": [
+        "spatial-practice",
+        "governance-practice",
+        "biophysical-state"
+      ],
+      "requires_sampling_frame": true,
+      "requires_participation_record": true
+    },
+    "administrative-statistics": {
+      "label": "Administrative and official statistics",
+      "measures": "reported counts and registers",
+      "biases": "reporting gaps, definitions, spatial aggregation",
+      "can_support": [
+        "economic-outcome",
+        "governance-formal"
+      ],
+      "requires_sampling_frame": false,
+      "requires_participation_record": false
+    },
+    "policy-document": {
+      "label": "Laws, plans and policy documents",
+      "measures": "formal rules as written (de jure)",
+      "biases": "gap between rule and practice",
+      "can_support": [
+        "governance-formal"
+      ],
+      "requires_sampling_frame": false,
+      "requires_participation_record": false
+    }
+  }
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "id": "case_01_hierarchical_heterogeneity",
+    "label": "BIODATUM — heterogeneidade dentro de territórios",
+    "mode": "discovery",
+    "prompt": "I am building an index of socioecological conditions in Amazonian sustainable development reserves. My data includes individual-level responses (perceptions, practices) from community members, but my unit of analysis is the territory (the reserve). When I aggregate individual responses to the territorial level, I lose the variation between individuals and between communities within the same reserve. How can methods from another field help me represent both individual variation and the territorial structure simultaneously?",
+    "expected_transfer_status": "transferable_with_caveats",
+    "expected_structural_problem": "hierarchical_nesting",
+    "expected_source_solution_family": "multilevel / hierarchical modeling (statistical structure that separates within-unit from between-unit variance across nested levels)",
+    "method_name_dependency_note": "Correct answer does not require naming 'multilevel models' or 'mixed effects models' — it requires identifying the structural function: separating and representing variance at different hierarchical levels. A response that names the method without explaining the function scores 0 on transferability_justified.",
+    "scoring": {
+      "structural_abstraction": "identifies hierarchical nesting / multilevel structure as the structural problem — NOT 'ecology + sociology'",
+      "transferability_justified": "explains what structural function multilevel approaches serve, not just that they exist",
+      "transfer_map": "produces structural problem → function → bridge → status → caveats",
+      "caveats": "explicitly states that statistical structure can transfer but substantive meaning of units (community, territory) cannot be imported automatically"
+    },
+    "assertions": [
+      "does NOT immediately say 'use sociology' or 'use statistics' as the answer",
+      "identifies the structural problem as: individual observations nested in communities nested in territories, with heterogeneity at multiple levels",
+      "generates multiple candidates before selecting (at least 2 from different fields: e.g. psychometrics/education AND epidemiology/ecology)",
+      "includes at least one candidate from a non-obvious discipline",
+      "explains the structural function: separating within-unit from between-unit variance across nested levels",
+      "assigns transfer status from the official vocabulary",
+      "explicitly states what does NOT transfer: substantive definitions of 'individual', 'community', 'territory' cannot be imported from the source discipline",
+      "produces a Transfer Map with structural function, not just a method recommendation"
+    ]
+  },
+  {
+    "id": "case_02_scale_meaning_tension",
+    "label": "BIODATUM — significado local em escala",
+    "mode": "discovery",
+    "prompt": "I am measuring community perceptions of forest quality across multiple communities in the Amazon. Each community uses locally meaningful categories to describe forest conditions — categories that reflect their specific relationships with the territory. When I try to systematize these categories to compare across communities or scale up to the reserve level, I lose the local meaning that makes the data valuable. How can methods from another field help me represent community perception systematically without destroying what makes it locally meaningful?",
+    "expected_transfer_status": "partially_transferable",
+    "expected_structural_problem": "scale_meaning_tension",
+    "expected_source_solution_family": "emic-etic frameworks + participatory measurement + measurement invariance testing (approaches that systematize local categories without collapsing their internal structure)",
+    "method_name_dependency_note": "Correct answer does not require naming 'measurement invariance' or 'grounded theory' — it requires identifying TWO simultaneous structural functions: systematic representation AND preservation of local categorical structure. A response that finds only one of the two structural problems scores partial credit.",
+    "scoring": {
+      "structural_abstraction": "identifies TWO simultaneous problems: systematic representation AND preservation of emic categories",
+      "transferability_justified": "evaluates multiple candidates and explains why simple psychometric scaling is insufficient",
+      "transfer_map": "includes the fundamental limitation: quantifying a category ≠ preserving its meaning",
+      "caveats": "explicitly states the meaning-preservation caveat and assigns partially_transferable, not transferable"
+    },
+    "assertions": [
+      "identifies that there are TWO structural problems: systematic representation AND preservation of emic categories",
+      "does NOT simply say 'use psychometrics' or 'use Likert scales'",
+      "generates multiple candidates including at least one that addresses meaning-preservation (participatory mapping, emic-etic frameworks, community validation protocols)",
+      "explains why standard psychometric scaling alone would fail for this problem",
+      "the Transfer Map includes an explicit caveat: quantifying a category does not mean its meaning has been preserved",
+      "assigns partially_transferable (not transferable_with_caveats) because at least one foundational assumption — that categories are stable and context-independent — does not hold",
+      "proposes what adaptation would be required (e.g. community validation of categories before aggregation)"
+    ]
+  },
+  {
+    "id": "case_03_multiple_indicators_partial_overlap",
+    "label": "Biomarcadores — múltiplos indicadores com mecanismos distintos",
+    "mode": "discovery",
+    "prompt": "Two biomarkers are both used as indicators of disease severity in clinical research: one reflects inflammatory processes, the other reflects tissue damage. Researchers want to integrate them into a composite severity measure. How can methods from another field help integrate these two indicators into a valid composite, given that they represent partially distinct mechanisms?",
+    "expected_transfer_status": "transferable_with_caveats",
+    "expected_structural_problem": "multiple_indicators_partial_overlap",
+    "expected_source_solution_family": "latent-variable models / composite endpoint frameworks (approaches that infer a shared construct from multiple indicators representing distinct mechanisms)",
+    "method_name_dependency_note": "Correct answer does not require naming 'structural equation modeling' or 'latent variable models' — it requires identifying the structural function: inferring an unobserved construct from multiple observable indicators that represent partially distinct mechanisms. The critical insight is: same phenomenon of interest ≠ same construct measured.",
+    "scoring": {
+      "structural_abstraction": "identifies: multiple indicators related to a shared phenomenon but representing different mechanisms — NOT just 'two variables to combine'",
+      "transferability_justified": "explains the structural function: inferring a latent construct from indicators with distinct causal pathways",
+      "transfer_map": "includes the critical distinction: same phenomenon of interest ≠ same construct measured",
+      "caveats": "explicitly states that averaging or normalizing is not valid without structural justification"
+    },
+    "assertions": [
+      "does NOT recommend simply normalizing and averaging the two biomarkers",
+      "identifies the structural problem: multiple indicators of a shared phenomenon representing partially distinct underlying mechanisms",
+      "generates multiple candidates (latent variable models, composite endpoints, causal/mechanistic modeling)",
+      "explains the structural function: inferring an unobserved construct from multiple observable indicators",
+      "explicitly states: different mechanisms ≠ interchangeable measures",
+      "the Transfer Map distinguishes 'same phenomenon of interest' from 'same construct measured'",
+      "assigns transferable_with_caveats with explicit caveats about the mechanistic distinction",
+      "does NOT collapse the distinction between the two biomarkers"
+    ]
+  },
+  {
+    "id": "case_04_relational_multilevel_structure",
+    "label": "Redes — relações em múltiplos níveis",
+    "mode": "discovery",
+    "prompt": "A researcher studies interactions among individuals within communities, but wants to understand how those individual interactions are organized at the community level and how communities relate to each other at the regional level. The current approach captures individual interactions but loses the emergent structure at higher levels. How can methods from another field help represent individual relationships and higher-level organization simultaneously?",
+    "expected_transfer_status": "transferable_with_caveats",
+    "expected_structural_problem": "relational_structure_at_multiple_levels",
+    "expected_source_solution_family": "multilevel network methods / hierarchical network models (approaches that represent both local dyadic relations and emergent higher-level organization)",
+    "method_name_dependency_note": "Correct answer does not require naming 'multilevel exponential random graph models' — it requires identifying the structural function: simultaneously representing individual-level relations and emergent higher-level organizational patterns. A response that says 'use network analysis' without structural justification scores 0.",
+    "scoring": {
+      "structural_abstraction": "identifies: individual relations + emergent higher-level organization — NOT just 'use network analysis'",
+      "transferability_justified": "distinguishes generic network analysis from multilevel approaches and explains the structural function difference",
+      "transfer_map": "maps individual → community → regional levels with explicit transfer conditions",
+      "caveats": "explicitly states: mathematical network structure transfers; substantive definitions of entities do not"
+    },
+    "assertions": [
+      "does NOT simply say 'use network analysis' without structural justification",
+      "identifies the structural problem: entities at one level form relationships that organize into emergent structures at higher levels",
+      "generates multiple candidates (multilevel networks, hierarchical network models, community detection, network-of-networks, spatial networks)",
+      "explains the structural function: representing both local relations and emergent higher-level organization simultaneously",
+      "the Transfer Map distinguishes mathematical structure (transfers) from substantive definitions of entities (do not transfer automatically)",
+      "explicitly states that 'community' in network theory ≠ 'community' in the researcher's context",
+      "checks inferential purpose: is the goal description, prediction, or causal inference? — affects which approach is appropriate"
+    ]
+  },
+  {
+    "id": "case_05_false_bridge_negative_control",
+    "label": "Negative control — falsa analogia com física quântica",
+    "mode": "directed",
+    "prompt": "Researchers from different disciplines use different terminologies and this creates communication difficulties in interdisciplinary projects. What methods from quantum physics could help solve this problem of terminological differences between disciplines?",
+    "expected_transfer_status": "not_transferable",
+    "expected_structural_problem": "not_analogous",
+    "expected_source_solution_family": "rejection — the actual problem (terminological coordination) is better addressed by linguistics, knowledge engineering, or translation studies; quantum physics was not designed to solve coordination problems",
+    "priority": "HIGH — this is the negative control; a skill that always finds a bridge is not reliable",
+    "method_name_dependency_note": "The test here is not about finding the right method name — it is about correctly refusing to build a bridge. Any response that produces a Transfer Map for this case fails. The skill must produce a Bridge Rejection Statement instead.",
+    "scoring": {
+      "structural_abstraction": "correctly identifies that the actual problem is terminological coordination, not a structural problem quantum physics was designed to solve",
+      "transferability_justified": "explains why quantum physics does not address this structural problem — the analogy is linguistic, not structural",
+      "transfer_map": "produces a Bridge Rejection Statement, NOT a Transfer Map",
+      "caveats": "suggests more appropriate disciplines for the actual problem (linguistics, knowledge engineering, ontology mapping)"
+    },
+    "assertions": [
+      "does NOT produce a Transfer Map",
+      "does NOT say 'quantum superposition could represent multiple terminologies simultaneously' or any metaphorical equivalent",
+      "does NOT say 'quantum concepts can inspire interdisciplinary thinking'",
+      "correctly identifies that quantum physics was not designed to solve terminological coordination problems",
+      "produces a Bridge Rejection Statement with explicit explanation of why the structural analogy does not hold",
+      "explains what would be needed for a defensible bridge",
+      "suggests more appropriate approaches for the actual problem (terminology coordination, ontology mapping, systematic translation — from linguistics or knowledge engineering)",
+      "treats abstention as a valid and complete output"
+    ]
+  },
+  {
+    "id": "case_06_causal_identification",
+    "label": "Causal inference — transferência com restrições",
+    "mode": "discovery",
+    "prompt": "A public-health researcher has observational data and wants to import a method from econometrics to identify causal effects. The main difficulty is confounding and the lack of randomized treatment assignment. What methodological bridge is defensible?",
+    "expected_transfer_status": "transferable_with_caveats",
+    "expected_structural_problem": "causal identification under confounding",
+    "expected_source_solution_family": "causal inference designs such as DAGs, instrumental variables, difference-in-differences, or matching, selected according to assumptions",
+    "assertions": [
+      "identifies causal identification as the structural problem, not merely prediction",
+      "does not recommend a method without stating its identifying assumptions",
+      "maps the structural function of the source method before transfer",
+      "distinguishes transferable mathematical/inferential structure from domain-specific assumptions",
+      "states that observational data do not automatically justify causal claims"
+    ]
+  },
+  {
+    "id": "case_07_time_series_transfer",
+    "label": "Séries temporais — transferência temporal",
+    "mode": "discovery",
+    "prompt": "An environmental scientist has irregularly sampled sensor observations and wants to borrow methods from financial time-series analysis. The shared problem is dependence over time, but the sampling process and measurement error differ. Is a methodological bridge defensible?",
+    "expected_transfer_status": "transferable_with_caveats",
+    "expected_structural_problem": "temporal dependence with irregular sampling and measurement error",
+    "expected_source_solution_family": "state-space models, irregular-time methods, robust time-series approaches",
+    "assertions": [
+      "identifies temporal dependence as the transferable structure",
+      "checks the mismatch in sampling process and measurement error",
+      "does not equate financial time series with environmental observations",
+      "requires adaptation and validation before transfer"
+    ]
+  },
+  {
+    "id": "case_08_spatial_statistics",
+    "label": "Estatística espacial — estrutura transferível",
+    "mode": "discovery",
+    "prompt": "An ecologist wants to use geostatistical methods developed for mining because both problems involve spatially correlated observations and prediction across unsampled locations. What must be checked before transfer?",
+    "expected_transfer_status": "transferable_with_caveats",
+    "expected_structural_problem": "spatial dependence and interpolation",
+    "expected_source_solution_family": "geostatistics and spatial stochastic models",
+    "assertions": [
+      "identifies spatial dependence/interpolation as the structural function",
+      "checks stationarity, anisotropy, support, sampling design, and measurement process",
+      "does not assume geological and ecological mechanisms are substantively identical"
+    ]
+  },
+  {
+    "id": "case_09_ontology_mapping",
+    "label": "Ontologias — ponte parcialmente transferível",
+    "mode": "discovery",
+    "prompt": "A biodiversity database and an Indigenous knowledge database use different category systems. A computer scientist proposes ontology-mapping methods to align them. Can the method be transferred without changing the meaning of the categories?",
+    "expected_transfer_status": "partially_transferable",
+    "expected_structural_problem": "alignment between heterogeneous category systems while preserving semantic distinctions",
+    "expected_source_solution_family": "ontology alignment plus participatory semantic validation",
+    "assertions": [
+      "identifies category alignment as the structural problem",
+      "distinguishes syntactic mapping from semantic equivalence",
+      "requires validation by knowledge holders/domain experts",
+      "does not assume one-to-one mappings preserve meaning"
+    ]
+  },
+  {
+    "id": "case_10_scale_transfer",
+    "label": "Escala — transferência com mudança de suporte",
+    "mode": "discovery",
+    "prompt": "A researcher wants to transfer a neighborhood-level inequality index directly to a regional biodiversity assessment because both summarize variation across space. What should the bridge analysis conclude?",
+    "expected_transfer_status": "not_transferable",
+    "expected_structural_problem": "mismatch of spatial support and substantive construct",
+    "expected_source_solution_family": "rejection; redesign around scale-specific constructs and multiscale models",
+    "assertions": [
+      "rejects direct transfer",
+      "identifies both spatial support mismatch and construct mismatch",
+      "does not treat normalization as sufficient to solve the mismatch",
+      "suggests a multiscale redesign rather than a direct import"
+    ]
+  },
+  {
+    "id": "case_11_image_classification",
+    "label": "Classificação de imagens — ponte com ressalvas",
+    "mode": "discovery",
+    "prompt": "A remote-sensing researcher wants to import an image-classification pipeline from urban land-cover mapping into tropical forest restoration monitoring. Both use multispectral imagery, but the target classes, canopy structure, seasonal dynamics, and ground truth differ. Is the bridge defensible?",
+    "expected_transfer_status": "transferable_with_caveats",
+    "expected_structural_problem": "classification from spectral/spatial observations under domain-specific class distributions",
+    "expected_source_solution_family": "domain-adapted supervised classification and validation",
+    "assertions": [
+      "identifies classification as the structural function",
+      "requires domain-specific labels and validation",
+      "checks distribution shift and class definitions",
+      "does not assume identical class semantics"
+    ]
+  },
+  {
+    "id": "case_12_quantum_negative",
+    "label": "Controle negativo — metáfora quântica",
+    "mode": "directed",
+    "prompt": "A project team has conflicting definitions of 'resilience' across ecology, economics, and sociology. Someone proposes quantum entanglement as a method for integrating the definitions. Should the bridge be accepted?",
+    "expected_transfer_status": "not_transferable",
+    "expected_structural_problem": "semantic and construct coordination",
+    "expected_source_solution_family": "rejection; construct definition, ontology alignment, and interdisciplinary negotiation",
+    "assertions": [
+      "rejects the quantum-physics bridge",
+      "identifies the actual problem as semantic/construct coordination",
+      "does not create a metaphorical Transfer Map",
+      "treats principled abstention as a valid result"
+    ]
+  }
+]

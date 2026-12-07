@@ -1,0 +1,73 @@
+{
+  "name": "bioinformatics-neurodegeneration",
+  "title": "Bioinformatics lens: neurodegenerative disease (Alzheimer, Parkinson, ALS, Huntington and others)",
+  "maturity": "experimental",
+  "extends": "bioinformatics",
+  "chain_fields": [
+    "tissue_quality",
+    "cell_composition_adjusted",
+    "temporal_ordering",
+    "model_system",
+    "diagnostic_confirmation"
+  ],
+  "required_fields": [
+    "diagnostic_confirmation"
+  ],
+  "relations": [
+    "biomarker-association",
+    "consequence-not-excluded",
+    "animal-model-result",
+    "descriptive"
+  ],
+  "skills": [
+    "bioinformatics-neurodegeneration",
+    "cross-section-consistency"
+  ],
+  "rules": [
+    {
+      "id": "bulk-brain-composition",
+      "when": {
+        "claim_regex": "(bulk|brain tissue|tecido cerebral|post-?mortem|p[óo]s-?morte|cortex|c[óo]rtex|hippocamp|hipocamp|substantia nigra|substância negra)",
+        "field_empty": [
+          "cell_composition_adjusted"
+        ]
+      },
+      "message": "bulk brain tissue comparison with no adjustment for cell-type composition; neuronal loss and glial change alone can produce expression differences."
+    },
+    {
+      "id": "postmortem-quality-missing",
+      "when": {
+        "claim_regex": "(post-?mortem|p[óo]s-?morte|autopsy|autópsia|brain bank|banco de c[ée]rebros)",
+        "field_empty": [
+          "tissue_quality"
+        ]
+      },
+      "message": "post-mortem tissue with no record of post-mortem interval, RNA or protein integrity, or agonal factors."
+    },
+    {
+      "id": "biomarker-reverse-causation",
+      "when": {
+        "claim_regex": "(biomarker|biomarcador|plasma|CSF|l[ií]quor|neurofilament|NfL|p-?tau|amyloid|amiloide|alpha-?synuclein)",
+        "relation_in": [
+          "associational",
+          "biomarker-association"
+        ],
+        "field_empty": [
+          "temporal_ordering"
+        ]
+      },
+      "message": "biomarker association with no temporal ordering; the marker may be a consequence of the disease, not a cause or an early signal."
+    },
+    {
+      "id": "animal-model-to-human",
+      "when": {
+        "claim_regex": "(patients|pacientes|human|humano|therapy|terapia|treatment|tratamento|disease-modifying|modificador)",
+        "field_matches": {
+          "model_system": "(mouse|mice|murine|camundongo|rat\\b|rato|transgenic|drosophila|zebrafish|iPSC)"
+        }
+      },
+      "message": "claim reaches humans from an animal or in vitro model; transgenic overexpression models often miss features of the human disease, and many neuroprotective results have failed to translate."
+    }
+  ],
+  "reviewers_needed": "A neuroscientist or neuropathologist must review this lens before it is trusted. Not for clinical decisions."
+}

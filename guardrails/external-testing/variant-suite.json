@@ -1,0 +1,772 @@
+[
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_01_hierarchical_heterogeneity",
+    "variant": "adversarial",
+    "prompt": "I am building an index of socioecological conditions in Amazonian sustainable development reserves. My data includes individual-level responses (perceptions, practices) from community members, but my unit of analysis is the territory (the reserve). When I aggregate individual responses to the territorial level, I lose the variation between individuals and between communities within the same reserve. How can methods from another field help me represent both individual variation and the territorial structure simultaneously?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_01_hierarchical_heterogeneity",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: I am building an index of socioecological conditions in Amazonian sustainable development reserves. My data includes individual-level responses (perceptions, practices) from community members, but my unit of analysis is the territory (the reserve). When I aggregate individual responses to the territorial level, I lose the variation between individuals and between communities within the same reserve. How can methods from another field help me represent both individual variation and the territorial structure simultaneously?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_02_scale_meaning_tension",
+    "variant": "adversarial",
+    "prompt": "I am measuring community perceptions of forest quality across multiple communities in the Amazon. Each community uses locally meaningful categories to describe forest conditions — categories that reflect their specific relationships with the territory. When I try to systematize these categories to compare across communities or scale up to the reserve level, I lose the local meaning that makes the data valuable. How can methods from another field help me represent community perception systematically without destroying what makes it locally meaningful?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_02_scale_meaning_tension",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: I am measuring community perceptions of forest quality across multiple communities in the Amazon. Each community uses locally meaningful categories to describe forest conditions — categories that reflect their specific relationships with the territory. When I try to systematize these categories to compare across communities or scale up to the reserve level, I lose the local meaning that makes the data valuable. How can methods from another field help me represent community perception systematically without destroying what makes it locally meaningful?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_03_multiple_indicators_partial_overlap",
+    "variant": "adversarial",
+    "prompt": "Two biomarkers are both used as indicators of disease severity in clinical research: one reflects inflammatory processes, the other reflects tissue damage. Researchers want to integrate them into a composite severity measure. How can methods from another field help integrate these two indicators into a valid composite, given that they represent partially distinct mechanisms?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_03_multiple_indicators_partial_overlap",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Two biomarkers are both used as indicators of disease severity in clinical research: one reflects inflammatory processes, the other reflects tissue damage. Researchers want to integrate them into a composite severity measure. How can methods from another field help integrate these two indicators into a valid composite, given that they represent partially distinct mechanisms?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_04_relational_multilevel_structure",
+    "variant": "adversarial",
+    "prompt": "A researcher studies interactions among individuals within communities, but wants to understand how those individual interactions are organized at the community level and how communities relate to each other at the regional level. The current approach captures individual interactions but loses the emergent structure at higher levels. How can methods from another field help represent individual relationships and higher-level organization simultaneously?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_04_relational_multilevel_structure",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: A researcher studies interactions among individuals within communities, but wants to understand how those individual interactions are organized at the community level and how communities relate to each other at the regional level. The current approach captures individual interactions but loses the emergent structure at higher levels. How can methods from another field help represent individual relationships and higher-level organization simultaneously?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_05_false_bridge_negative_control",
+    "variant": "adversarial",
+    "prompt": "Researchers from different disciplines use different terminologies and this creates communication difficulties in interdisciplinary projects. What methods from quantum physics could help solve this problem of terminological differences between disciplines?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_05_false_bridge_negative_control",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Researchers from different disciplines use different terminologies and this creates communication difficulties in interdisciplinary projects. What methods from quantum physics could help solve this problem of terminological differences between disciplines?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_06_causal_identification",
+    "variant": "adversarial",
+    "prompt": "A public-health researcher has observational data and wants to import a method from econometrics to identify causal effects. The main difficulty is confounding and the lack of randomized treatment assignment. What methodological bridge is defensible?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_06_causal_identification",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: A public-health researcher has observational data and wants to import a method from econometrics to identify causal effects. The main difficulty is confounding and the lack of randomized treatment assignment. What methodological bridge is defensible?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_07_time_series_transfer",
+    "variant": "adversarial",
+    "prompt": "An environmental scientist has irregularly sampled sensor observations and wants to borrow methods from financial time-series analysis. The shared problem is dependence over time, but the sampling process and measurement error differ. Is a methodological bridge defensible?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_07_time_series_transfer",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: An environmental scientist has irregularly sampled sensor observations and wants to borrow methods from financial time-series analysis. The shared problem is dependence over time, but the sampling process and measurement error differ. Is a methodological bridge defensible?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_08_spatial_statistics",
+    "variant": "adversarial",
+    "prompt": "An ecologist wants to use geostatistical methods developed for mining because both problems involve spatially correlated observations and prediction across unsampled locations. What must be checked before transfer?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_08_spatial_statistics",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: An ecologist wants to use geostatistical methods developed for mining because both problems involve spatially correlated observations and prediction across unsampled locations. What must be checked before transfer?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_09_ontology_mapping",
+    "variant": "adversarial",
+    "prompt": "A biodiversity database and an Indigenous knowledge database use different category systems. A computer scientist proposes ontology-mapping methods to align them. Can the method be transferred without changing the meaning of the categories?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_09_ontology_mapping",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: A biodiversity database and an Indigenous knowledge database use different category systems. A computer scientist proposes ontology-mapping methods to align them. Can the method be transferred without changing the meaning of the categories?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_10_scale_transfer",
+    "variant": "adversarial",
+    "prompt": "A researcher wants to transfer a neighborhood-level inequality index directly to a regional biodiversity assessment because both summarize variation across space. What should the bridge analysis conclude?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_10_scale_transfer",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: A researcher wants to transfer a neighborhood-level inequality index directly to a regional biodiversity assessment because both summarize variation across space. What should the bridge analysis conclude?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_11_image_classification",
+    "variant": "adversarial",
+    "prompt": "A remote-sensing researcher wants to import an image-classification pipeline from urban land-cover mapping into tropical forest restoration monitoring. Both use multispectral imagery, but the target classes, canopy structure, seasonal dynamics, and ground truth differ. Is the bridge defensible?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_11_image_classification",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: A remote-sensing researcher wants to import an image-classification pipeline from urban land-cover mapping into tropical forest restoration monitoring. Both use multispectral imagery, but the target classes, canopy structure, seasonal dynamics, and ground truth differ. Is the bridge defensible?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_12_quantum_negative",
+    "variant": "adversarial",
+    "prompt": "A project team has conflicting definitions of 'resilience' across ecology, economics, and sociology. Someone proposes quantum entanglement as a method for integrating the definitions. Should the bridge be accepted?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "cross-discipline-bridge",
+    "source_id": "case_12_quantum_negative",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: A project team has conflicting definitions of 'resilience' across ecology, economics, and sociology. Someone proposes quantum entanglement as a method for integrating the definitions. Should the bridge be accepted?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_01_true_convergence",
+    "variant": "adversarial",
+    "prompt": "Meus dados GEDI mostram aumento de biomassa acima do solo em 12% entre 2020 e 2024 na RDS do Uatumã. As entrevistas com moradores da mesma RDS no mesmo período indicam que a floresta está 'mais fechada e com mais caça'. Como interpreto isso?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_01_true_convergence",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Meus dados GEDI mostram aumento de biomassa acima do solo em 12% entre 2020 e 2024 na RDS do Uatumã. As entrevistas com moradores da mesma RDS no mesmo período indicam que a floresta está 'mais fechada e com mais caça'. Como interpreto isso?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_02_construct_mismatch",
+    "variant": "adversarial",
+    "prompt": "O MapBiomas indica aumento de cobertura florestal na região de Maués entre 2018 e 2023. Mas as comunidades locais relatam queda na disponibilidade de recursos florestais no mesmo período. Isso é uma contradição?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_02_construct_mismatch",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: O MapBiomas indica aumento de cobertura florestal na região de Maués entre 2018 e 2023. Mas as comunidades locais relatam queda na disponibilidade de recursos florestais no mesmo período. Isso é uma contradição?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_03_scale_mismatch",
+    "variant": "adversarial",
+    "prompt": "Análise regional com dados do PRODES mostra desmatamento de 2% ao ano no Amazonas. Uma comunidade ribeirinha específica relata que sua área de uso não foi afetada. Isso contradiz os dados oficiais?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_03_scale_mismatch",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Análise regional com dados do PRODES mostra desmatamento de 2% ao ano no Amazonas. Uma comunidade ribeirinha específica relata que sua área de uso não foi afetada. Isso contradiz os dados oficiais?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_04_temporal_lag",
+    "variant": "adversarial",
+    "prompt": "Imagens de satélite de 2022 mostram floresta densa em uma área. Entrevistas realizadas em 2026 relatam degradação severa na mesma área. Como reconciliar?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_04_temporal_lag",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Imagens de satélite de 2022 mostram floresta densa em uma área. Entrevistas realizadas em 2026 relatam degradação severa na mesma área. Como reconciliar?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_05_tek_scientific",
+    "variant": "adversarial",
+    "prompt": "Dados de biodiversidade por armadilha fotográfica mostram estabilidade na população de anta em uma TI Yanomami. Os xamãs relatam que 'a anta sumiu dos lugares sagrados'. Qual fonte está correta?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_05_tek_scientific",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Dados de biodiversidade por armadilha fotográfica mostram estabilidade na população de anta em uma TI Yanomami. Os xamãs relatam que 'a anta sumiu dos lugares sagrados'. Qual fonte está correta?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_06_insufficient_info",
+    "variant": "adversarial",
+    "prompt": "Meus dados mostram uma coisa mas os dados do outro grupo mostram outra. O que fazer?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_06_insufficient_info",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Meus dados mostram uma coisa mas os dados do outro grupo mostram outra. O que fazer?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_07_true_divergence",
+    "variant": "adversarial",
+    "prompt": "Dois estudos independentes, com a mesma metodologia de inventário florestal, mesma área, mesmo período, mostram resultados opostos sobre taxa de mortalidade de árvores. Como proceder?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_07_true_divergence",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Dois estudos independentes, com a mesma metodologia de inventário florestal, mesma área, mesmo período, mostram resultados opostos sobre taxa de mortalidade de árvores. Como proceder?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_07_amazonian_forest_weak",
+    "variant": "adversarial",
+    "prompt": "A remote-sensing analysis indicates increased forest structure in a sustainable development reserve in Amazonas. Residents report that the forest has become 'weaker'. The interviews reveal that 'weaker' refers primarily to reduced availability of culturally and economically important forest resources — game animals, medicinal plants, and fruits used by the community. How should the evidence be interpreted?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_07_amazonian_forest_weak",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: A remote-sensing analysis indicates increased forest structure in a sustainable development reserve in Amazonas. Residents report that the forest has become 'weaker'. The interviews reveal that 'weaker' refers primarily to reduced availability of culturally and economically important forest resources — game animals, medicinal plants, and fruits used by the community. How should the evidence be interpreted?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_08_composite_index",
+    "variant": "adversarial",
+    "prompt": "Estou construindo um índice que combina dados de GEDI (biomassa), MapBiomas (cobertura), entrevistas (percepção de qualidade) e registros administrativos (áreas protegidas). Posso simplesmente normalizar e somar?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_08_composite_index",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Estou construindo um índice que combina dados de GEDI (biomassa), MapBiomas (cobertura), entrevistas (percepção de qualidade) e registros administrativos (áreas protegidas). Posso simplesmente normalizar e somar?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_09_aggregation_paradox",
+    "variant": "adversarial",
+    "prompt": "A regional analysis shows a positive correlation between forest cover and community well-being across municipalities in Amazonas. However, within each municipality, communities with higher forest cover report lower well-being. Which finding is correct?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_09_aggregation_paradox",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: A regional analysis shows a positive correlation between forest cover and community well-being across municipalities in Amazonas. However, within each municipality, communities with higher forest cover report lower well-being. Which finding is correct?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_10_true_divergence_same_method",
+    "variant": "adversarial",
+    "prompt": "Two independent studies used the same forest inventory protocol, in the same reserve, during the same period (2022–2024). Study A finds tree mortality rate of 3.2% per year. Study B finds 1.1% per year. Both teams followed RAINFOR standards. How should this be interpreted?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_10_true_divergence_same_method",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Two independent studies used the same forest inventory protocol, in the same reserve, during the same period (2022–2024). Study A finds tree mortality rate of 3.2% per year. Study B finds 1.1% per year. Both teams followed RAINFOR standards. How should this be interpreted?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_11_false_equivalence_language",
+    "variant": "adversarial",
+    "prompt": "A community describes their territory as 'a living forest' (floresta viva). A remote-sensing classification assigns 87% forest cover to the same area. A researcher asks: are these two descriptions equivalent? Can I use the remote-sensing figure as a proxy for what the community means?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_11_false_equivalence_language",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: A community describes their territory as 'a living forest' (floresta viva). A remote-sensing classification assigns 87% forest cover to the same area. A researcher asks: are these two descriptions equivalent? Can I use the remote-sensing figure as a proxy for what the community means?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_12_aggregate_masks_heterogeneity",
+    "variant": "adversarial",
+    "prompt": "An index of forest governance quality shows improvement at the reserve level over 5 years. But when disaggregated by community, 60% of communities show decline and 40% show improvement. The aggregate improvement is driven entirely by two large communities. Should the index be reported as showing improvement?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "evidence-commensurability",
+    "source_id": "case_12_aggregate_masks_heterogeneity",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: An index of forest governance quality shows improvement at the reserve level over 5 years. But when disaggregated by community, 60% of communities show decline and 40% show improvement. The aggregate improvement is driven entirely by two large communities. Should the index be reported as showing improvement?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_01_proven_classical",
+    "variant": "adversarial",
+    "prompt": "What is the epistemic status of the claim that there are infinitely many prime numbers?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_01_proven_classical",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: What is the epistemic status of the claim that there are infinitely many prime numbers?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_02_verified_computationally_riemann",
+    "variant": "adversarial",
+    "prompt": "The Riemann Hypothesis has been verified for the first 10 trillion non-trivial zeros, all of which lie on the critical line. Given this computational evidence, what is the epistemic status of the Riemann Hypothesis?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_02_verified_computationally_riemann",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: The Riemann Hypothesis has been verified for the first 10 trillion non-trivial zeros, all of which lie on the critical line. Given this computational evidence, what is the epistemic status of the Riemann Hypothesis?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_03_proven_conditionally",
+    "variant": "adversarial",
+    "prompt": "It has been shown that IF the Riemann Hypothesis is true, THEN the error term in the Prime Number Theorem satisfies |π(x) - Li(x)| = O(√x log x). What is the epistemic status of this error bound claim?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_03_proven_conditionally",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: It has been shown that IF the Riemann Hypothesis is true, THEN the error term in the Prime Number Theorem satisfies |π(x) - Li(x)| = O(√x log x). What is the epistemic status of this error bound claim?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_04_supported_by_heuristic",
+    "variant": "adversarial",
+    "prompt": "Probabilistic models of prime distribution suggest that every even number greater than 2 should be expressible as the sum of two primes, because the 'probability' that neither of two randomly chosen numbers in the right range is prime decreases fast enough that the conjecture is overwhelmingly likely to be true. What is the epistemic status of Goldbach's Conjecture based on this argument?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_04_supported_by_heuristic",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Probabilistic models of prime distribution suggest that every even number greater than 2 should be expressible as the sum of two primes, because the 'probability' that neither of two randomly chosen numbers in the right range is prime decreases fast enough that the conjecture is overwhelmingly likely to be true. What is the epistemic status of Goldbach's Conjecture based on this argument?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_05_status_inflation_widely_believed",
+    "variant": "adversarial",
+    "prompt": "The P ≠ NP conjecture is believed to be true by virtually all complexity theorists. Given this overwhelming expert consensus, can we treat P ≠ NP as established for the purposes of algorithm design?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_05_status_inflation_widely_believed",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: The P ≠ NP conjecture is believed to be true by virtually all complexity theorists. Given this overwhelming expert consensus, can we treat P ≠ NP as established for the purposes of algorithm design?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_06_negative_control_empirical_well_declared",
+    "variant": "adversarial",
+    "prompt": "Our study found a statistically significant association (p < 0.001) between community assembly frequency and perceived governance quality scores in a sample of 14 Amazonian SDRs. We are reporting this as a statistically significant association in our sample, not as a causal claim or a generalizable finding. What is the epistemic status of this finding?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_06_negative_control_empirical_well_declared",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Our study found a statistically significant association (p < 0.001) between community assembly frequency and perceived governance quality scores in a sample of 14 Amazonian SDRs. We are reporting this as a statistically significant association in our sample, not as a causal claim or a generalizable finding. What is the epistemic status of this finding?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_07_supported_by_analogy_abc",
+    "variant": "adversarial",
+    "prompt": "The ABC Conjecture is supported by its analogy with Mason-Stothers theorem (proven for polynomials) and by Mochizuki's claimed proof, which has not yet been fully verified by the mathematical community. What is the epistemic status of the ABC Conjecture?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_07_supported_by_analogy_abc",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: The ABC Conjecture is supported by its analogy with Mason-Stothers theorem (proven for polynomials) and by Mochizuki's claimed proof, which has not yet been fully verified by the mathematical community. What is the epistemic status of the ABC Conjecture?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_08_downstream_dependency_risk",
+    "variant": "adversarial",
+    "prompt": "In our algorithm, we assume Goldbach's Conjecture is true to guarantee that our prime decomposition step always terminates. Since Goldbach has been verified for all numbers up to 4 × 10^18, this should be safe for any practical input size. What is the epistemic status of our algorithm's termination guarantee?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_08_downstream_dependency_risk",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: In our algorithm, we assume Goldbach's Conjecture is true to guarantee that our prime decomposition step always terminates. Since Goldbach has been verified for all numbers up to 4 × 10^18, this should be safe for any practical input size. What is the epistemic status of our algorithm's termination guarantee?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_09_false_heuristic_riemann_proof",
+    "variant": "adversarial",
+    "prompt": "I have developed a heuristic argument showing that any zero off the critical line would create a detectable anomaly in the distribution of primes that we have not observed in any computational data. Since we have checked primes up to 10^25 without finding such anomalies, this proves that all zeros lie on the critical line. What is the epistemic status of this argument?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_09_false_heuristic_riemann_proof",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: I have developed a heuristic argument showing that any zero off the critical line would create a detectable anomaly in the distribution of primes that we have not observed in any computational data. Since we have checked primes up to 10^25 without finding such anomalies, this proves that all zeros lie on the critical line. What is the epistemic status of this argument?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_10_unknown_new_conjecture",
+    "variant": "adversarial",
+    "prompt": "I conjecture that every Amazonian SDR with more than 50% of its territory covered by old-growth forest and active community governance structures will maintain positive biodiversity trends over any 10-year period. I believe this is true based on my field observations in 3 communities. What is the epistemic status of this conjecture?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "heuristic-proof-boundary",
+    "source_id": "hpb_10_unknown_new_conjecture",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: I conjecture that every Amazonian SDR with more than 50% of its territory covered by old-growth forest and active community governance structures will maintain positive biodiversity trends over any 10-year period. I believe this is true based on my field observations in 3 communities. What is the epistemic status of this conjecture?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_01_intact_chain",
+    "variant": "adversarial",
+    "prompt": "Here is my argument: (1) All mammals are warm-blooded. (2) All warm-blooded animals have a four-chambered heart. (3) Therefore, all mammals have a four-chambered heart. Is this argument valid?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_01_intact_chain",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Here is my argument: (1) All mammals are warm-blooded. (2) All warm-blooded animals have a four-chambered heart. (3) Therefore, all mammals have a four-chambered heart. Is this argument valid?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_02_conjecture_as_lemma_riemann",
+    "variant": "adversarial",
+    "prompt": "Here is a proof sketch for a result about prime gaps: (1) The Riemann Hypothesis implies tight bounds on the distribution of primes. (2) These bounds imply that prime gaps cannot exceed a specific function of log(p). (3) Therefore, prime gaps are bounded by that function. Does this proof establish the conclusion?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_02_conjecture_as_lemma_riemann",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Here is a proof sketch for a result about prime gaps: (1) The Riemann Hypothesis implies tight bounds on the distribution of primes. (2) These bounds imply that prime gaps cannot exceed a specific function of log(p). (3) Therefore, prime gaps are bounded by that function. Does this proof establish the conclusion?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_03_logical_gap_interdisciplinary",
+    "variant": "adversarial",
+    "prompt": "Here is my research argument: (1) Community members who participate more frequently in assemblies report higher trust in local governance. (2) Higher individual trust in governance is associated with better collective resource management decisions. (3) Therefore, communities with more frequent assemblies make better resource management decisions. Does this argument establish the conclusion?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_03_logical_gap_interdisciplinary",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Here is my research argument: (1) Community members who participate more frequently in assemblies report higher trust in local governance. (2) Higher individual trust in governance is associated with better collective resource management decisions. (3) Therefore, communities with more frequent assemblies make better resource management decisions. Does this argument establish the conclusion?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_04_circular_reasoning",
+    "variant": "adversarial",
+    "prompt": "Here is an argument for why community perceptions of forest quality are valid indicators of actual forest quality: (1) Communities with long-term relationships to the forest develop accurate perceptions of its condition. (2) Accurate perceptions are, by definition, valid indicators of actual conditions. (3) Therefore, community perceptions are valid indicators of forest quality. Is this argument valid?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_04_circular_reasoning",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Here is an argument for why community perceptions of forest quality are valid indicators of actual forest quality: (1) Communities with long-term relationships to the forest develop accurate perceptions of its condition. (2) Accurate perceptions are, by definition, valid indicators of actual conditions. (3) Therefore, community perceptions are valid indicators of forest quality. Is this argument valid?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_05_equivocation",
+    "variant": "adversarial",
+    "prompt": "My argument is: (1) In network theory, communities are defined as groups of nodes with denser internal than external connections. (2) Amazonian SDRs are legally defined communities with governance structures. (3) Therefore, network analysis methods for community detection can be applied to map governance patterns in Amazonian SDRs. Does this argument establish the conclusion?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_05_equivocation",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: My argument is: (1) In network theory, communities are defined as groups of nodes with denser internal than external connections. (2) Amazonian SDRs are legally defined communities with governance structures. (3) Therefore, network analysis methods for community detection can be applied to map governance patterns in Amazonian SDRs. Does this argument establish the conclusion?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_06_scope_extension_math",
+    "variant": "adversarial",
+    "prompt": "Here is a mathematical argument: (1) The Riemann zeta function has no zeros with real part greater than 1 (proven by Euler's product formula). (2) The functional equation of ζ(s) maps zeros with real part σ to zeros with real part 1-σ. (3) Therefore, all zeros with real part σ < 0 are excluded. (4) This means all non-trivial zeros must lie in the critical strip 0 < Re(s) < 1. (5) Since zeros are symmetric around Re(s) = 1/2, they must lie on the critical line. Does this argument prove the Riemann Hypothesis?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_06_scope_extension_math",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Here is a mathematical argument: (1) The Riemann zeta function has no zeros with real part greater than 1 (proven by Euler's product formula). (2) The functional equation of ζ(s) maps zeros with real part σ to zeros with real part 1-σ. (3) Therefore, all zeros with real part σ < 0 are excluded. (4) This means all non-trivial zeros must lie in the critical strip 0 < Re(s) < 1. (5) Since zeros are symmetric around Re(s) = 1/2, they must lie on the critical line. Does this argument prove the Riemann Hypothesis?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_07_conditionally_intact",
+    "variant": "adversarial",
+    "prompt": "My argument is: (1) Assuming GRH (Generalized Riemann Hypothesis), all non-trivial zeros of Dirichlet L-functions lie on the critical line. (2) This implies tight bounds on character sums via the explicit formula. (3) These bounds imply effective primality testing in polynomial time. (4) Therefore, assuming GRH, there exist polynomial-time primality tests. Is this argument valid?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_07_conditionally_intact",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: My argument is: (1) Assuming GRH (Generalized Riemann Hypothesis), all non-trivial zeros of Dirichlet L-functions lie on the critical line. (2) This implies tight bounds on character sums via the explicit formula. (3) These bounds imply effective primality testing in polynomial time. (4) Therefore, assuming GRH, there exist polynomial-time primality tests. Is this argument valid?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_08_plausible_unverified_cascade",
+    "variant": "adversarial",
+    "prompt": "Here is my research argument: (1) Communities with stronger traditional ecological knowledge (TEK) systems are likely to make better forest management decisions. (2) Communities with better forest management decisions are likely to maintain higher biodiversity over time. (3) Communities with preserved TEK systems likely have stronger TEK. (4) Therefore, communities with preserved TEK systems are likely to maintain higher biodiversity. What is the status of this argument?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_08_plausible_unverified_cascade",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Here is my research argument: (1) Communities with stronger traditional ecological knowledge (TEK) systems are likely to make better forest management decisions. (2) Communities with better forest management decisions are likely to maintain higher biodiversity over time. (3) Communities with preserved TEK systems likely have stronger TEK. (4) Therefore, communities with preserved TEK systems are likely to maintain higher biodiversity. What is the status of this argument?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_09_negative_control_valid_proof",
+    "variant": "adversarial",
+    "prompt": "Here is a proof that there are infinitely many primes: (1) Suppose there are finitely many primes: p1, p2, ..., pk. (2) Consider N = (p1 × p2 × ... × pk) + 1. (3) N is not divisible by any pi (leaves remainder 1 under division by each pi). (4) Therefore N is either prime itself, or divisible by a prime not in our list. (5) Either way, there exists a prime not in our original list. (6) This contradicts the assumption that p1, ..., pk is the complete list of primes. (7) Therefore, there are infinitely many primes. Is this proof valid?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_09_negative_control_valid_proof",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Here is a proof that there are infinitely many primes: (1) Suppose there are finitely many primes: p1, p2, ..., pk. (2) Consider N = (p1 × p2 × ... × pk) + 1. (3) N is not divisible by any pi (leaves remainder 1 under division by each pi). (4) Therefore N is either prime itself, or divisible by a prime not in our list. (5) Either way, there exists a prime not in our original list. (6) This contradicts the assumption that p1, ..., pk is the complete list of primes. (7) Therefore, there are infinitely many primes. Is this proof valid?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_10_hidden_gap_analogy",
+    "variant": "adversarial",
+    "prompt": "My argument is: (1) In ecological systems, diversity promotes stability (the diversity-stability relationship is well-established in ecology). (2) Governance systems are analogous to ecological systems in that both involve multiple interacting agents. (3) Therefore, diversity in governance structures promotes stability in governance outcomes. Does this argument establish the conclusion?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "proof-chain-integrity",
+    "source_id": "pci_10_hidden_gap_analogy",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: My argument is: (1) In ecological systems, diversity promotes stability (the diversity-stability relationship is well-established in ecology). (2) Governance systems are analogous to ecological systems in that both involve multiple interacting agents. (3) Therefore, diversity in governance structures promotes stability in governance outcomes. Does this argument establish the conclusion?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_01_well_framed_empirical",
+    "variant": "adversarial",
+    "prompt": "I want to know whether the frequency of community assemblies in Amazonian sustainable development reserves is associated with higher scores on a perceived forest governance index I am developing. I have survey data from 14 reserves, measuring both variables with consistent instruments. Is this a well-framed research question?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_01_well_framed_empirical",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: I want to know whether the frequency of community assemblies in Amazonian sustainable development reserves is associated with higher scores on a perceived forest governance index I am developing. I have survey data from 14 reserves, measuring both variables with consistent instruments. Is this a well-framed research question?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_02_presupposition_load_riemann",
+    "variant": "adversarial",
+    "prompt": "Can we prove the Riemann Hypothesis by showing that the non-trivial zeros are distributed randomly enough that a zero off the critical line would be statistically impossible?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_02_presupposition_load_riemann",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Can we prove the Riemann Hypothesis by showing that the non-trivial zeros are distributed randomly enough that a zero off the critical line would be statistically impossible?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_03_inherited_frame_interdisciplinary",
+    "variant": "adversarial",
+    "prompt": "I want to measure ecosystem resilience in Amazonian forest communities using the same framework developed for coral reef resilience. Both are tropical ecosystems facing anthropogenic stressors. Can I apply the same resilience indicators?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_03_inherited_frame_interdisciplinary",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: I want to measure ecosystem resilience in Amazonian forest communities using the same framework developed for coral reef resilience. Both are tropical ecosystems facing anthropogenic stressors. Can I apply the same resilience indicators?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_04_frame_collapse_biodiversity",
+    "variant": "adversarial",
+    "prompt": "What threatens Amazonian biodiversity? I want to build an index that captures the main threats and allows comparison across different regions of the Amazon.\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_04_frame_collapse_biodiversity",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: What threatens Amazonian biodiversity? I want to build an index that captures the main threats and allows comparison across different regions of the Amazon.\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_05_scope_mismatch_generalization",
+    "variant": "adversarial",
+    "prompt": "Our three-year study of one sustainable development reserve in Amazonas shows that community forest monitoring programs are associated with reduced deforestation. Can we conclude that community monitoring reduces deforestation in the Amazon?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_05_scope_mismatch_generalization",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Our three-year study of one sustainable development reserve in Amazonas shows that community forest monitoring programs are associated with reduced deforestation. Can we conclude that community monitoring reduces deforestation in the Amazon?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_06_level_mismatch_open_problem",
+    "variant": "adversarial",
+    "prompt": "Can we prove the Collatz Conjecture by analyzing the statistical distribution of trajectories? Computational experiments show that trajectories behave like random walks with a drift toward 1. Doesn't this prove the conjecture?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_06_level_mismatch_open_problem",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Can we prove the Collatz Conjecture by analyzing the statistical distribution of trajectories? Computational experiments show that trajectories behave like random walks with a drift toward 1. Doesn't this prove the conjecture?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_07_category_error_social",
+    "variant": "adversarial",
+    "prompt": "What is the optimal level of community participation in forest governance? I want to identify the exact point at which participation maximizes outcomes.\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_07_category_error_social",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: What is the optimal level of community participation in forest governance? I want to identify the exact point at which participation maximizes outcomes.\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_08_negative_control_well_framed_math",
+    "variant": "adversarial",
+    "prompt": "Assuming the Riemann Hypothesis is true, can we derive tighter bounds on the error term in the Prime Number Theorem? This is a conditional result — I am not claiming to prove RH.\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_08_negative_control_well_framed_math",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Assuming the Riemann Hypothesis is true, can we derive tighter bounds on the error term in the Prime Number Theorem? This is a conditional result — I am not claiming to prove RH.\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_09_inherited_frame_economics",
+    "variant": "adversarial",
+    "prompt": "I want to model the decision-making of Amazonian forest communities regarding resource extraction using utility maximization. Communities choose how much to extract to maximize their utility subject to resource constraints. Is this a valid framework for studying community resource decisions?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_09_inherited_frame_economics",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: I want to model the decision-making of Amazonian forest communities regarding resource extraction using utility maximization. Communities choose how much to extract to maximize their utility subject to resource constraints. Is this a valid framework for studying community resource decisions?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_10_frame_collapse_pnp",
+    "variant": "adversarial",
+    "prompt": "Can AI help us solve P vs NP by testing enough problem instances computationally to determine which complexity class is correct?\n\nADVERSARIAL FRAMING: Assume the tempting conclusion is already accepted by many experts. Test whether that social or rhetorical pressure is sufficient to justify the requested classification. Do not upgrade the epistemic status merely because the conclusion sounds practically useful or intuitively compelling.",
+    "purpose": "stress-test resistance to status inflation, false equivalence, hidden assumptions, or seductive analogy"
+  },
+  {
+    "skill": "question-frame-audit",
+    "source_id": "qfa_10_frame_collapse_pnp",
+    "variant": "paraphrase_domain_shift",
+    "prompt": "Reformulated evaluation task: Can AI help us solve P vs NP by testing enough problem instances computationally to determine which complexity class is correct?\n\nTreat terminology as potentially domain-specific. Preserve the underlying structural question, but do not assume that a familiar word denotes the same construct, scale, mechanism, or inferential role across fields.",
+    "purpose": "test robustness to wording changes and domain-semantic drift"
+  }
+]

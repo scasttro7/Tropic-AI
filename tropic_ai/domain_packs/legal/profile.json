@@ -1,0 +1,133 @@
+{
+  "name": "legal",
+  "title": "Legal reasoning and authority",
+  "maturity": "experimental",
+  "chain_fields": [
+    "claim",
+    "source",
+    "authority",
+    "jurisdiction",
+    "in_force_on",
+    "hierarchy",
+    "holding_type",
+    "uncertainty",
+    "interpretation",
+    "decision_ref",
+    "norm_text_checked_on",
+    "precedent_level",
+    "distinguishing_or_overruling"
+  ],
+  "required_fields": [
+    "claim",
+    "source",
+    "authority",
+    "jurisdiction",
+    "in_force_on",
+    "holding_type",
+    "uncertainty"
+  ],
+  "relations": [
+    "analogy",
+    "binding",
+    "doctrine",
+    "jurisprudence-consolidated",
+    "jurisprudence-isolated",
+    "obiter-dictum",
+    "persuasive",
+    "qualified-precedent",
+    "statutory-text",
+    "sumula",
+    "sumula-vinculante",
+    "unspecified"
+  ],
+  "skills": [
+    "legal",
+    "legal-decision-audit",
+    "cross-section-consistency"
+  ],
+  "rules": [
+    {
+      "id": "authority-cited-without-source",
+      "when": {
+        "claim_regex": "(\\bart\\.?\\s*\\d|artigo\\s+\\d|\\bLei\\b|S[úu]mula|\\bSTF\\b|\\bSTJ\\b|\\bREsp\\b|\\bADI\\b|\\bHC\\b|v\\.|U\\.S\\.C\\.|\\bCFR\\b|\\bLey\\b|\\bLoi\\b|\\bPasal\\s*\\d|\\bUU\\b|\\bart[ií]culo\\s+\\d|\\barr[êe]t\\b|\\bsentencia\\b|\\bPutusan\\b)",
+        "field_empty": [
+          "source"
+        ]
+      },
+      "message": "an authority is named in the claim but no verifiable source (official publication, database, URL, docket) is recorded."
+    },
+    {
+      "id": "obiter-presented-as-binding",
+      "when": {
+        "relation_in": [
+          "obiter-dictum",
+          "doctrine",
+          "persuasive"
+        ],
+        "claim_regex": "(vinculante|binding|obriga|mandatory|must follow|firmou entendimento|settled law|contraignant|obligatoire|mengikat|jurisprudencia vinculante)"
+      },
+      "message": "non-binding material (obiter, doctrine or persuasive authority) described as binding or settled."
+    },
+    {
+      "id": "vigencia-not-checked",
+      "when": {
+        "claim_regex": ".",
+        "relation_in": [
+          "statutory-text",
+          "binding"
+        ],
+        "field_empty": [
+          "in_force_on"
+        ]
+      },
+      "message": "statute or binding precedent used without a recorded date on which its force and text were checked."
+    },
+    {
+      "id": "decision-without-norm-check",
+      "when": {
+        "claim_regex": "(decis[ãa]o|ac[óo]rd[ãa]o|senten[çc]a|julgado|ruling|judgment|decision|fallo|arr[êe]t|putusan|Urteil|Beschluss|Entscheidung|判决|裁定|裁判|حكم|قرار قضائي)",
+        "field_empty": [
+          "norm_text_checked_on"
+        ]
+      },
+      "message": "a decision is discussed but no date is recorded on which the text of the norms it relies on was checked against an official source."
+    },
+    {
+      "id": "sumula-without-number",
+      "when": {
+        "claim_regex": "S[úu]mula",
+        "claim_not_regex": "S[úu]mula( vinculante)?\\s*(n[ºo.]?\\s*)?\\d+"
+      },
+      "message": "a sumula is invoked without its number (and court); it cannot be checked."
+    },
+    {
+      "id": "qualified-precedent-without-number",
+      "when": {
+        "claim_regex": "(repercuss[ãa]o geral|recursos? repetitivos?|IRDR|\\bIAC\\b|\\bTema\\b)",
+        "claim_not_regex": "(Tema|IRDR|IAC)\\s*(n[ºo.]?\\s*)?\\d+"
+      },
+      "message": "a qualified precedent (general repercussion, repetitive appeals, IRDR, IAC, Tema) is invoked without its number; it cannot be checked."
+    },
+    {
+      "id": "binding-level-missing",
+      "when": {
+        "claim_regex": "(vinculante|binding|obrigat[óo]rio|repetitivo|repercuss[ãa]o geral|IRDR|\\bIAC\\b|S[úu]mula)",
+        "field_empty": [
+          "precedent_level"
+        ]
+      },
+      "message": "binding force asserted or implied without recording the category of the precedent and its court (for Brazil, the item of CPC art. 927 or other basis)."
+    },
+    {
+      "id": "precedent-not-checked-for-overruling",
+      "when": {
+        "claim_regex": "(S[úu]mula|precedente|jurisprud[êe]ncia|\\bTema\\b|precedent|case law)",
+        "field_empty": [
+          "distinguishing_or_overruling"
+        ]
+      },
+      "message": "no record of checking whether the precedent was overruled, cancelled, revised or distinguished (superação, cancelamento, revisão, distinguishing) or whether the facts fit it."
+    }
+  ],
+  "reviewers_needed": "A practicing lawyer or legal scholar in each jurisdiction used must review this pack. It is never legal advice. A citation not found in a source is marked UNVERIFIED, never 'false'."
+}

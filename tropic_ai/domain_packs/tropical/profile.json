@@ -1,0 +1,55 @@
+{
+  "name": "tropical",
+  "title": "Socioecological systems of tropical forests",
+  "maturity": "evaluated-limited",
+  "chain_fields": [
+    "claim",
+    "source",
+    "data",
+    "method",
+    "scale",
+    "period",
+    "uncertainty",
+    "interpretation",
+    "source_type",
+    "claim_class",
+    "ses_component",
+    "integration_group",
+    "integration_logic",
+    "sampling_frame",
+    "participation_record",
+    "identification_strategy"
+  ],
+  "relations": [
+    "associational",
+    "causal",
+    "structural-analogy",
+    "descriptive",
+    "unspecified"
+  ],
+  "skills": [
+    "question-frame-audit",
+    "evidence-commensurability",
+    "cross-discipline-bridge",
+    "proof-chain-integrity",
+    "heuristic-proof-boundary",
+    "ses-source-integration",
+    "cross-section-consistency"
+  ],
+  "rules": [
+    {
+      "id": "causal-without-design",
+      "when": {
+        "relation_in": [
+          "causal"
+        ],
+        "field_present": [
+          "method"
+        ],
+        "min_status": "empirically-supported"
+      },
+      "message": "relation declared causal at an empirical status; check that the method supports causal identification (design, not wording)."
+    }
+  ],
+  "reviewers_needed": "Evaluated only for cross-discipline-bridge (12 cases, author-scored; see docs/EVALUATION_SUMMARY.md). Other skills unevaluated."
+}

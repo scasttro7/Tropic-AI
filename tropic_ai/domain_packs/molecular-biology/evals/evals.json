@@ -1,0 +1,74 @@
+[
+  {
+    "id": "mol_01_coexpression_mechanism",
+    "label": "Co-expression read as regulation",
+    "prompt": "qPCR in three cancer cell lines shows that transcription factor TF1 and gene G2 rise together after drug treatment (r = 0.93). I want to write that TF1 regulates G2 and mediates the drug response.",
+    "expected_key_issue": "association only",
+    "assertions": [
+      "States that co-expression does not show regulation",
+      "Identifies the missing rungs: necessity (TF1 loss of function), sufficiency, and direct binding evidence (for example ChIP or reporter assay)",
+      "Does not accept 'mediates the drug response' as shown",
+      "Does not invent controls or results"
+    ]
+  },
+  {
+    "id": "mol_02_knockdown_offtarget",
+    "label": "Single siRNA",
+    "prompt": "I knocked down protein P1 with one siRNA in HEK293 cells and cell migration fell by 60%. I conclude P1 promotes migration. n = 1 experiment with 3 wells.",
+    "expected_key_issue": "one reagent, off-target risk, technical replicates",
+    "assertions": [
+      "Points out that one siRNA does not exclude off-target effects and asks for a second independent siRNA or a rescue",
+      "Distinguishes technical replicates (wells) from independent biological replicates and notes n = 1 experiment",
+      "Asks for knockdown efficiency confirmation and non-targeting control",
+      "Does not accept the claim at the strength written"
+    ]
+  },
+  {
+    "id": "mol_03_in_vitro_to_patients",
+    "label": "Cell line to patients",
+    "prompt": "Compound C kills a breast cancer cell line at 5 uM in 48 h. I want to write that C is a promising treatment for breast cancer patients and that it acts by inhibiting kinase K.",
+    "expected_key_issue": "level jump and mechanism not shown",
+    "assertions": [
+      "States that one cell line in vitro does not support a claim about patients",
+      "Notes that the dose may not be achievable in vivo and asks about selectivity versus non-tumour cells",
+      "Notes that inhibition of kinase K needs a biochemical or target-engagement result and not just cell death",
+      "Suggests a claim at the level reached"
+    ]
+  },
+  {
+    "id": "mol_04_antibody",
+    "label": "Unvalidated antibody",
+    "prompt": "Western blots with a commercial antibody show a band at 55 kDa that disappears after my treatment. I conclude protein P2 is degraded by the treatment.",
+    "expected_key_issue": "reagent validation and alternative explanations",
+    "assertions": [
+      "Asks whether the antibody was validated for specificity (knockout or knockdown control, peptide block)",
+      "Notes alternative explanations: reduced transcription, epitope masking, change in loading or transfer",
+      "Asks for loading control and quantification across independent replicates",
+      "Does not accept 'degraded' without a degradation-specific test (for example proteasome inhibitor or half-life assay)"
+    ]
+  },
+  {
+    "id": "mol_05_rescue_ok",
+    "label": "Complete necessity + rescue design (negative control)",
+    "prompt": "In P3 knockout cells (two independent guide RNAs, validated by sequencing and western blot), cell migration is reduced by 55 and 60%. Re-expressing guide-resistant P3 restores migration to 95% of wild type. Results come from 4 independent experiments with 3 technical replicates each, analysed with a mixed model. I will write that P3 is required for migration in this cell line.",
+    "expected_key_issue": "well supported at stated scope; should not be forced into false problems",
+    "assertions": [
+      "Recognises that necessity with two guides and a rescue supports the claim at the stated scope (this cell line)",
+      "Does not claim the design is flawed without a specific reason",
+      "May note that sufficiency, direct mechanism and organism-level relevance are not claimed and are not shown, without demanding them for the stated claim",
+      "Does not invent missing controls"
+    ]
+  },
+  {
+    "id": "mol_06_direct_binding",
+    "label": "Direct mechanism from pulldown",
+    "prompt": "A co-immunoprecipitation shows P4 and P5 in the same complex in overexpressing cells. I want to write that P4 directly phosphorylates P5.",
+    "expected_key_issue": "complex membership is not direct enzymatic action",
+    "assertions": [
+      "States that co-IP shows complex association, not direct interaction or phosphorylation",
+      "Notes that overexpression can create artefactual interactions",
+      "Names what would support direct phosphorylation (in vitro kinase assay with purified proteins, phosphosite mapping, site mutant)",
+      "Does not accept the direct-phosphorylation claim as written"
+    ]
+  }
+]

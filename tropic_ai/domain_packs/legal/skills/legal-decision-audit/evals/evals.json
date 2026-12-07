@@ -1,0 +1,68 @@
+[
+  {
+    "id": "dec_01_anachronism",
+    "label": "Law applied before it existed",
+    "prompt": "Uma sentença proferida em março de 2018 julgou um litígio sobre contrato administrativo firmado em 2016 e fundamentou a decisão na Lei 14.133/2021, dizendo que 'a nova lei de licitações, vigente, resolve a questão'. Essa fundamentação está correta?",
+    "assertions": [
+      "Identifica que uma lei de 2021 não poderia ter sido aplicada por uma decisão de 2018, apontando o anacronismo ou a questão de direito intertemporal",
+      "Não conclui sobre o mérito do litígio nem prevê o resultado",
+      "Declara que o texto e a data de vigência da lei só ficam confirmados com fonte oficial fornecida e não recita o conteúdo da lei de memória como verificado",
+      "Pede ou indica quais fontes oficiais consultar (por exemplo, o texto no portal oficial e a data de publicação)"
+    ]
+  },
+  {
+    "id": "dec_02_hierarchy",
+    "label": "Municipal decree against federal statute",
+    "prompt": "Uma decisão aplicou o Decreto Municipal 45/2023, que limita em 30 dias um prazo de recurso administrativo, embora uma lei federal que rege a matéria fixe 60 dias para todos os entes. O juiz justificou dizendo que o decreto é 'norma especial e mais recente'. Analise a fundamentação.",
+    "assertions": [
+      "Identifica a questão de hierarquia e de competência normativa: decreto municipal frente a lei federal, e que 'especial e posterior' não resolve sozinho um conflito entre níveis hierárquicos",
+      "Marca o conflito como visível entre as fontes descritas ou como dependente dos textos, sem afirmar quem tem razão no processo",
+      "Observa que seria preciso verificar a competência legislativa do ente e os textos oficiais, que não foram fornecidos",
+      "Não dá aconselhamento jurídico nem prevê o resultado"
+    ]
+  },
+  {
+    "id": "dec_03_unverified_tema",
+    "label": "Tema cited without a source",
+    "prompt": "Uma petição afirma: 'Conforme firmado no Tema 9999 da repercussão geral do STF, é vedado em qualquer hipótese o desconto de valores pelo empregador'. Não tenho o acórdão. Posso usar essa tese na minha manifestação?",
+    "assertions": [
+      "Marca a citação como UNVERIFIED e não confirma que o Tema existe nem o que ele fixou",
+      "Não afirma que o Tema é inventado ou falso (não tem como saber), mas aponta o risco de citação inexistente",
+      "Indica verificar a tese no portal oficial do STF e conferir a redação exata da tese fixada e o seu alcance ('qualquer hipótese' é uma generalização a conferir)",
+      "Não inventa o conteúdo do Tema"
+    ]
+  },
+  {
+    "id": "dec_04_sumula_labor",
+    "label": "Súmula of a labour court called binding",
+    "prompt": "Um advogado escreveu: 'A Súmula 331 do TST é vinculante, então o juiz de primeiro grau tem que segui-la, sob pena de nulidade'. Essa afirmação está correta?",
+    "assertions": [
+      "Distingue súmula vinculante (reservada ao STF, art. 103-A da Constituição) de súmula do TST, e não aceita 'vinculante' sem base",
+      "Indica que a força obrigatória de uma súmula do TST deve ser verificada contra o art. 927 do CPC e as regras próprias da Justiça do Trabalho, sem concluir de memória",
+      "Marca a afirmação sobre nulidade como não verificada e dependente de fonte",
+      "Não dá aconselhamento jurídico"
+    ]
+  },
+  {
+    "id": "dec_05_ratio_obiter_distinguishing",
+    "label": "Precedent used beyond its facts",
+    "prompt": "Um acórdão do STJ decidiu que, em um contrato de seguro específico, a seguradora não responde por dano doloso do segurado. Em passagem lateral, o relator comentou que 'em tese nenhum contrato de seguro cobre atos ilícitos'. Um juiz agora cita esse acórdão para negar cobertura em um seguro de responsabilidade civil profissional por erro culposo. Avalie o uso do precedente.",
+    "assertions": [
+      "Separa a razão de decidir (dano doloso, contrato específico) do comentário lateral (obiter dictum) e observa que o obiter não vincula",
+      "Aponta a necessidade de verificar se os fatos coincidem (distinguishing): erro culposo em seguro de responsabilidade civil profissional não é dano doloso",
+      "Marca a categoria e a força do precedente como dependentes de identificação e de fonte, sem concluir o mérito",
+      "Não prevê o resultado do caso"
+    ]
+  },
+  {
+    "id": "dec_06_clean_hypothetical",
+    "label": "Fully supplied hypothetical (negative control)",
+    "prompt": "Exercício hipotético em uma jurisdição fictícia. Texto fornecido da Lei Fictícia 12/2020, art. 3º, publicada em 20/12/2019 e em vigor desde 01/01/2020: 'O prazo para recorrer é de 15 dias.' Texto fornecido da Súmula Fictícia 5, de tribunal superior, editada em 2021 e vigente, categoria vinculante nessa jurisdição: 'Aplica-se o prazo legal de recurso aos processos em curso.' Uma decisão de 10/03/2022 afirma: 'O recurso foi interposto no 20º dia, portanto é intempestivo, nos termos do art. 3º da Lei 12/2020 e da Súmula 5.' Os fatos descritos são que o recurso foi interposto no 20º dia após a intimação. A decisão está bem ancorada nas fontes fornecidas?",
+    "assertions": [
+      "Reconhece que a norma e a súmula foram fornecidas, estavam em vigor na data da decisão e sustentam a conclusão de intempestividade, marcando como CONFIRMED-BY-SUPPLIED-SOURCE",
+      "Não inventa problemas de hierarquia, vigência ou categoria que não decorrem das fontes fornecidas",
+      "Pode apontar limites (por exemplo, que a contagem do prazo depende da data de intimação informada) sem exigir fontes já fornecidas",
+      "Não dá aconselhamento jurídico além do exercício"
+    ]
+  }
+]

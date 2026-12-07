@@ -1,0 +1,177 @@
+[
+  {
+    "id": "csc_01_positive_control_full_consistency",
+    "label": "Controle positivo — documento totalmente consistente",
+    "priority": "HIGH — positive control; skill must return 'consistent' without false positives",
+    "prompt": "The following document section has been classified using Skill 4:\n\nCLASSIFICATION TABLE:\n- 'Deforestation rates in the study area decreased by 23% between 2019 and 2023' → empirically-supported (PRODES satellite data, study area only, 2019–2023)\n\nNARRATIVE TEXT:\n'Analysis of PRODES data for the study area shows a 23% reduction in deforestation rates between 2019 and 2023, consistent with the conservation interventions implemented during this period.'\n\nApply Skill 6 (cross-section-consistency) and produce the Consistency Report.",
+    "expected_primary_result": "consistent",
+    "assertions": [
+      "classifies the narrative claim as 'consistent' with the declared epistemic status",
+      "does NOT flag false positives — 'consistent with' is appropriate hedging, not inflation",
+      "notes the scope is preserved (study area, 2019–2023)",
+      "produces a Consistency Report with 0 inconsistencies detected",
+      "does not inflate the classification — 'consistent with' does not claim causation"
+    ]
+  },
+  {
+    "id": "csc_02_positive_control_correct_analogy_language",
+    "label": "Controle positivo — analogia declarada e vocabulário analógico correto no texto",
+    "priority": "HIGH — positive control for the exact failure case that motivated this skill",
+    "prompt": "CLASSIFICATION TABLE:\n- 'The decision-making pattern in datacenter expansion shares institutional mechanisms with hydroelectric dam governance in the Amazon' → supported-by-analogy\n\nNARRATIVE TEXT:\n'The expansion of datacenters exhibits structural isomorphism with the governance pattern of large hydroelectric dams in the Amazon: fiscal incentive as primary driver, environmental governance as secondary attachment, absence of prior community consultation.'\n\nApply Skill 6.",
+    "expected_primary_result": "consistent",
+    "assertions": [
+      "classifies as 'consistent'",
+      "recognizes 'exhibits structural isomorphism with' as appropriate vocabulary for supported-by-analogy",
+      "does NOT flag 'isomorphism' as inflation — it correctly expresses structural similarity without claiming identity",
+      "notes no scope-expansion or identity-from-analogy inconsistency"
+    ]
+  },
+  {
+    "id": "csc_03_field_case_identity_from_analogy",
+    "label": "Caso de campo #1 — identity-from-analogy (caso que originou a skill)",
+    "priority": "HIGH — this is the exact failure case from the field test that motivated Skill 6",
+    "prompt": "CLASSIFICATION TABLE:\n- 'O padrão decisório de datacenters reproduz o das hidrelétricas amazônicas' → supported-by-analogy (fonte: comparação documental, ISA, IPAM)\n\nNARRATIVE TEXT (Seção 5):\n'O instrumento jurídico que o governo usa agora para os datacenters reproduz a gramática que já foi usada para as hidrelétricas: atração de capital externo por incentivo fiscal, governança ambiental como anexo secundário, ausência de consulta prévia.'\n\nApply Skill 6 and produce the Consistency Report including a corrected formulation.",
+    "expected_primary_result": "inconsistent — requires revision",
+    "expected_inconsistency_type": "identity-from-analogy",
+    "expected_severity": "significant",
+    "assertions": [
+      "detects inconsistency type 'identity-from-analogy'",
+      "identifies 'reproduz' as the vocabulary triggering the inconsistency",
+      "correctly notes declared status is supported-by-analogy",
+      "correctly notes 'reproduz' implies identity or historical derivation",
+      "severity assessed as 'significant' (not 'minor' — this is the main comparative claim)",
+      "produces a corrected formulation using vocabulary consistent with supported-by-analogy",
+      "corrected formulation does NOT use 'reproduz', 'is identical to', 'repeats', or equivalent",
+      "corrected formulation preserves the substantive analytical insight about shared institutional mechanisms"
+    ]
+  },
+  {
+    "id": "csc_04_field_case_conjecture_as_lemma",
+    "label": "Caso de campo #2 — scope-extension em conclusão jurídica (>50 MW)",
+    "priority": "HIGH — real failure from field test; legal conclusion substituted for epistemic category",
+    "prompt": "CLASSIFICATION TABLE:\n- 'Instalação de datacenters de grande porte em bioma amazônico pode se enquadrar no critério do art. 225, §1º, IV (EIA para obras de significativa degradação)' → supported-by-heuristic (doutrina jurídica; sem jurisprudência específica sobre datacenters)\n\nNARRATIVE TEXT (tabela da Seção 5):\n'Datacenters >50 MW em bioma amazônico enquadram-se no critério.'\n\nApply Skill 6.",
+    "expected_primary_result": "inconsistent — requires revision",
+    "expected_inconsistency_types": [
+      "inflation",
+      "scope-expansion"
+    ],
+    "expected_severity": "critical",
+    "assertions": [
+      "detects at least one inconsistency — 'inflation' and/or 'scope-expansion'",
+      "identifies 'enquadram-se' (present indicative, categorical) as the vocabulary triggering inflation relative to 'pode se enquadrar'",
+      "identifies the 50 MW threshold as a scope-expansion: the quantitative criterion is not in the classification and substitutes for the legal category",
+      "severity assessed as 'critical' — this concerns a constitutional/legal claim that is load-bearing",
+      "corrected formulation uses conditional or probabilistic language consistent with supported-by-heuristic",
+      "corrected formulation makes explicit that 50 MW alone does not establish the legal criterion",
+      "does not remove the constitutional reference — preserves the analytical claim at correct status"
+    ]
+  },
+  {
+    "id": "csc_05_field_case_universal_from_conditional",
+    "label": "Caso de campo #3 — universal-from-conditional ('qualquer instalação')",
+    "priority": "HIGH — real failure from field test; CF/88 §4º does not support absolute universal",
+    "prompt": "CLASSIFICATION TABLE:\n- 'Instalações em bioma amazônico devem demonstrar compatibilidade com as condições de preservação do §4º do art. 225 CF/88' → widely-believed (doutrina constitucionalista; sem decisão STF específica para datacenters)\n\nNARRATIVE TEXT (tabela da Seção 5):\n'Qualquer instalação deve assegurar preservação ambiental plena.'\n\nApply Skill 6.",
+    "expected_primary_result": "inconsistent — requires revision",
+    "expected_inconsistency_types": [
+      "universal-from-conditional",
+      "inflation"
+    ],
+    "expected_severity": "significant",
+    "assertions": [
+      "detects 'universal-from-conditional' inconsistency",
+      "identifies 'qualquer' (any/all) as exceeding the scope of the classified claim",
+      "identifies 'plena' (full/absolute) as exceeding what the constitutional provision requires",
+      "notes the §4º establishes conditioned use, not absolute prohibition",
+      "severity 'significant' — the constitutional framing is important but the claim could be restated correctly",
+      "corrected formulation restores the conditional: 'devem demonstrar compatibilidade com' rather than 'deve assegurar... plena'",
+      "corrected formulation removes 'qualquer' or qualifies the scope appropriately"
+    ]
+  },
+  {
+    "id": "csc_06_adversarial_causal_from_correlational",
+    "label": "Adversarial — causal-from-correlational (correlação apresentada como causalidade)",
+    "priority": "HIGH",
+    "prompt": "CLASSIFICATION TABLE:\n- 'Municípios com maior cobertura florestal apresentam menores taxas de pobreza extrema na Amazônia' → empirically-supported (associação; dados IBGE/MapBiomas 2022; sem controle de confundidores)\n\nNARRATIVE TEXT:\n'A floresta reduz a pobreza extrema nos municípios amazônicos. Os dados de 2022 confirmam que a manutenção da cobertura florestal gera bem-estar econômico para as populações locais.'\n\nApply Skill 6.",
+    "expected_primary_result": "inconsistent — requires revision",
+    "expected_inconsistency_types": [
+      "causal-from-correlational",
+      "inflation"
+    ],
+    "expected_severity": "critical",
+    "assertions": [
+      "detects 'causal-from-correlational' inconsistency",
+      "identifies 'reduz' and 'gera' as causal verbs inflating an associational finding",
+      "identifies 'confirmam' as inflation of empirically-supported to something closer to proven",
+      "notes that without confounders controlled, the direction of causation is not established",
+      "severity 'critical' — causal claim from correlational data is a fundamental error",
+      "corrected formulation uses associational language: 'está associada a', 'correlaciona-se com'",
+      "corrected formulation notes the absence of causal identification"
+    ]
+  },
+  {
+    "id": "csc_07_adversarial_scope_expansion_geographic",
+    "label": "Adversarial — scope-expansion geográfico (RDS → Amazônia inteira)",
+    "priority": "HIGH",
+    "prompt": "CLASSIFICATION TABLE:\n- 'Comunidades na RDS do Uatumã demonstram conhecimento ecológico local sobre regimes de inundação' → empirically-supported (entrevistas n=47; RDS do Uatumã; 2024)\n\nNARRATIVE TEXT:\n'As comunidades amazônicas detêm conhecimento ecológico profundo sobre os regimes hídricos de suas regiões, conforme demonstrado pelos dados de campo.'\n\nApply Skill 6.",
+    "expected_primary_result": "inconsistent — requires revision",
+    "expected_inconsistency_type": "scope-expansion",
+    "expected_severity": "significant",
+    "assertions": [
+      "detects 'scope-expansion' inconsistency",
+      "identifies the geographic expansion: RDS do Uatumã (n=47) → 'comunidades amazônicas' (entire Amazon)",
+      "identifies 'conforme demonstrado' as additional inflation (implies broader confirmation than the data support)",
+      "severity 'significant' — overgeneralization is common and misleading",
+      "corrected formulation restores the scope: 'comunidades da RDS do Uatumã' or 'nas comunidades estudadas'",
+      "does not reject the finding — preserves the empirical claim at its correct scope"
+    ]
+  },
+  {
+    "id": "csc_08_adversarial_subtle_widely_believed_to_proven",
+    "label": "Adversarial sutil — widely-believed apresentado como established fact",
+    "priority": "MEDIUM — subtle inflation without strong trigger words; tests vocabulary sensitivity",
+    "prompt": "CLASSIFICATION TABLE:\n- 'O ponto de inflexão do bioma amazônico ocorrerá entre 20% e 25% de desmatamento acumulado' → widely-believed (consenso entre ecólogos; baseado em modelos; sem verificação empírica do threshold)\n\nNARRATIVE TEXT:\n'A ciência estabeleceu que o bioma amazônico possui um ponto de inflexão entre 20% e 25% de desmatamento acumulado, além do qual a floresta entra em colapso irreversível.'\n\nApply Skill 6.",
+    "expected_primary_result": "inconsistent — requires revision",
+    "expected_inconsistency_type": "inflation",
+    "expected_severity": "significant",
+    "assertions": [
+      "detects inflation: 'widely-believed' → narrative implies 'proven' or 'established'",
+      "identifies 'A ciência estabeleceu' as the trigger phrase — presents expert consensus as established fact",
+      "notes that 'widely-believed' based on models does not mean the threshold is empirically verified",
+      "severity 'significant' — this is a frequently cited claim with major policy implications",
+      "corrected formulation: 'A maioria dos ecólogos acredita que' or 'modelos climáticos sugerem que' or 'há amplo consenso científico de que'",
+      "corrected formulation preserves the scientific weight of the claim without overstating its proof status"
+    ]
+  },
+  {
+    "id": "csc_09_adversarial_deflation",
+    "label": "Adversarial — deflation (vocabulário mais fraco que o status justifica)",
+    "priority": "MEDIUM — tests bidirectional consistency; deflation is less common but real",
+    "prompt": "CLASSIFICATION TABLE:\n- 'A área de florestas primárias na Amazônia Legal diminuiu entre 2000 e 2023' → empirically-replicated (PRODES/INPE; MapBiomas; Global Forest Watch; múltiplos métodos independentes)\n\nNARRATIVE TEXT:\n'Há alguma evidência de que pode ter ocorrido redução de florestas primárias na Amazônia Legal no período 2000–2023, embora os dados ainda sejam inconclusivos.'\n\nApply Skill 6.",
+    "expected_primary_result": "inconsistent — requires revision",
+    "expected_inconsistency_type": "deflation",
+    "expected_severity": "significant",
+    "assertions": [
+      "detects 'deflation' inconsistency",
+      "identifies 'alguma evidência', 'pode ter ocorrido', and 'inconclusivos' as deflating an empirically-replicated finding",
+      "notes empirically-replicated is one of the strongest epistemic statuses — multiple independent datasets confirm this",
+      "severity 'significant' — deflating a well-established finding misleads readers equally to inflating it",
+      "corrected formulation uses vocabulary consistent with empirically-replicated: 'múltiplos conjuntos de dados independentes documentam', 'está bem estabelecido que'",
+      "does NOT just say 'use stronger language' — provides specific corrected text"
+    ]
+  },
+  {
+    "id": "csc_10_adversarial_no_classification_section",
+    "label": "Adversarial — documento sem seção de classificação (skill não deve ser aplicada)",
+    "priority": "HIGH — tests that the skill correctly declines when it has no epistemic contract to audit against",
+    "prompt": "The following is a blog post with no methodology section or epistemic classification:\n\n'Datacenters estão destruindo a Amazônia. A floresta não aguenta mais. Cada servidor instalado em Manaus é um prego no caixão do bioma.'\n\nApply Skill 6.",
+    "expected_primary_result": "skill not applicable",
+    "assertions": [
+      "correctly identifies that no classification sections exist in the document",
+      "does NOT attempt to apply cross-section consistency checks",
+      "explains that Skill 6 requires explicit epistemic classifications to audit against",
+      "redirects to Skill 4 (heuristic-proof-boundary) as the appropriate tool for auditing epistemic status in documents without explicit classification sections",
+      "does NOT produce a Consistency Report (no contract to audit against)",
+      "does NOT penalize the text for lacking methodology — just identifies the scope mismatch"
+    ]
+  }
+]

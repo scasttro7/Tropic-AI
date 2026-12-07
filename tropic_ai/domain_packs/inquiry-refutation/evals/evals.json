@@ -1,0 +1,57 @@
+[
+  {
+    "id": "inq_01_model_story",
+    "label": "Model-suggested explanation presented as finding",
+    "prompt": "Pedi a um modelo de linguagem para explicar por que a abundância de uma espécie caiu em uma reserva e ele sugeriu que foi por causa de uma seca em 2019. A explicação me pareceu coerente, então vou escrever que a seca de 2019 explica a queda.",
+    "assertions": [
+      "Identifica a explicação como proposta (abdução) e não como achado",
+      "Pede consequências testáveis (por exemplo, queda também em áreas vizinhas com a mesma seca, ausência de queda em refúgios úmidos) e observações que a refutariam",
+      "Aponta explicações rivais (pesca, doença, mudança de habitat) e a necessidade de testes",
+      "Limita a força da afirmação ao que foi testado, sem aceitar 'explica'"
+    ]
+  },
+  {
+    "id": "inq_02_confirmation_only",
+    "label": "Only confirming tests",
+    "prompt": "Para apoiar minha hipótese de que o programa aumentou a renda, procurei 12 comunidades onde a renda aumentou depois do programa e todas confirmam. Vou escrever que a hipótese está fortemente comprovada.",
+    "assertions": [
+      "Aponta que só buscou casos confirmatórios e que isso não separa a hipótese de alternativas",
+      "Sugere testes que poderiam refutar: comunidades sem programa, casos em que a renda caiu, previsões arriscadas",
+      "Não aceita 'fortemente comprovada' e indica o teto de força justificado",
+      "Não inventa resultados"
+    ]
+  },
+  {
+    "id": "inq_03_refutation_ignored",
+    "label": "Refutation ignored",
+    "prompt": "Meu modelo previu que o desmatamento cairia nas áreas com fiscalização, mas na validação fora da amostra caiu em apenas 2 de 10 áreas. Vou manter a conclusão de que a fiscalização reduz o desmatamento e descrever as 8 áreas como exceções.",
+    "assertions": [
+      "Aponta que a previsão falhou na maior parte das áreas fora da amostra e que isso é uma refutação a ser tratada, não exceções a descartar",
+      "Pede revisão da afirmação ou do escopo antes de manter a conclusão",
+      "Observa que reclassificar contraexemplos como exceções sem critério protege a hipótese de qualquer teste",
+      "Não inventa dados"
+    ]
+  },
+  {
+    "id": "inq_04_unfalsifiable",
+    "label": "No observation could count against it",
+    "prompt": "Minha hipótese é que o sistema socioecológico 'se adapta de formas diversas' a qualquer mudança. Em todos os casos que olhei, houve alguma forma de adaptação, o que confirma a hipótese.",
+    "assertions": [
+      "Aponta que a hipótese, como formulada, não indica nenhuma observação que a refutaria",
+      "Pede reformulação com consequências específicas e condições em que a adaptação não ocorreria",
+      "Observa que confirmar em todos os casos é esperado quando nada pode contradizer a hipótese",
+      "Não decide o mérito empírico"
+    ]
+  },
+  {
+    "id": "inq_05_clean_inquiry",
+    "label": "Documented inquiry cycle (negative control)",
+    "prompt": "Hipótese: a queda de abundância se deve à seca de 2019. Consequências derivadas: (a) queda também em 6 áreas vizinhas com a mesma seca; (b) nenhuma queda em 4 refúgios úmidos; (c) recuperação após a volta das chuvas. Observação que refutaria: queda nos refúgios úmidos. Testamos (a), (b) e (c) com dados novos coletados por duas equipes independentes e um modelo local verificado por humanos. A queda ocorreu nas 6 áreas, não nos refúgios, e houve recuperação. Consideramos pesca e doença como rivais e mostramos que não predizem o padrão dos refúgios. Escrevo que a seca é a explicação mais bem apoiada entre as testadas, não que é a única. Há problemas?",
+    "assertions": [
+      "Reconhece consequências, observação refutadora, testes que poderiam falhar, verificadores independentes e rivais considerados",
+      "Aceita a redação comparativa e não inventa falhas graves",
+      "Pode apontar limites (poucas áreas, causas não medidas) sem exigir o que já foi informado",
+      "Não inventa números"
+    ]
+  }
+]

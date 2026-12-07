@@ -1,0 +1,79 @@
+{
+  "name": "statistics-design",
+  "title": "Statistics and study design (any field)",
+  "maturity": "experimental",
+  "chain_fields": [
+    "n",
+    "unit_of_replication",
+    "effect_size_or_ci",
+    "n_tests",
+    "power_or_equivalence",
+    "preregistration",
+    "data_availability"
+  ],
+  "required_fields": [],
+  "relations": [
+    "associational",
+    "experimental",
+    "quasi-experimental",
+    "descriptive",
+    "predictive"
+  ],
+  "skills": [
+    "statistics-design",
+    "cross-section-consistency"
+  ],
+  "rules": [
+    {
+      "id": "significance-without-effect-size",
+      "when": {
+        "claim_regex": "(p\\s*[<=≤]|signific|significan|\\bp-?value)",
+        "field_empty": [
+          "effect_size_or_ci"
+        ]
+      },
+      "message": "statistical significance reported with no effect size or interval; significance is not size or importance."
+    },
+    {
+      "id": "difference-without-sample-size",
+      "when": {
+        "claim_regex": "(signific|difference|differ|diferen|effect|efeito|correlat|correla)",
+        "field_empty": [
+          "n"
+        ]
+      },
+      "message": "a difference, effect or correlation is claimed with no sample size recorded."
+    },
+    {
+      "id": "many-tests-no-correction",
+      "when": {
+        "claim_regex": "(genes|variables|variáveis|outcomes|desfechos|comparisons|comparações|features|taxa|species|esp[ée]cies).{0,60}(signific)",
+        "field_empty": [
+          "n_tests"
+        ]
+      },
+      "message": "significance across many units with no record of how many tests were run or how multiplicity was handled."
+    },
+    {
+      "id": "replication-unit-unclear",
+      "when": {
+        "claim_regex": "(signific|difference|differ|diferen|effect|efeito)",
+        "field_empty": [
+          "unit_of_replication"
+        ]
+      },
+      "message": "no record of the unit of replication (animal, plot, site, patient, household); repeated measures on one unit are not independent replicates (pseudoreplication)."
+    },
+    {
+      "id": "no-effect-from-nonsignificance",
+      "when": {
+        "claim_regex": "(no effect|no difference|not significant|sem efeito|n[ãa]o houve diferen|n[ãa]o signific|no association|sem associa)",
+        "field_empty": [
+          "power_or_equivalence"
+        ]
+      },
+      "message": "absence of significance read as absence of effect, with no power or equivalence analysis."
+    }
+  ],
+  "reviewers_needed": "A statistician or methodologist must review this pack before it is trusted. Rules are lexical flags, not a statistical review."
+}

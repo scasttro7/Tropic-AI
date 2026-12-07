@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tropic-ai"
+version = "0.8.0"
+description = "Utilities for auditable AI-assisted scientific reasoning: multi-domain provenance ledger (signed), domain packs, quarantine, consistency lint, benchmark runner, independent judge, sequential audit."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Sabrina Castro da Silva" }]
+dependencies = []
+
+[project.optional-dependencies]
+api = ["anthropic"]
+sign = ["cryptography"]
+dev = ["pytest", "cryptography"]
+
+[tool.setuptools]
+packages = ["tropic_ai"]
+
+[tool.setuptools.package-data]
+tropic_ai = ["domain_packs/*/profile.json", "domain_packs/*/SKILL.md", "domain_packs/*/evals/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

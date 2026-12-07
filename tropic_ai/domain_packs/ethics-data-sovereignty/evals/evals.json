@@ -1,0 +1,57 @@
+[
+  {
+    "id": "eth_01_knowledge_extracted",
+    "label": "Traditional knowledge used as data",
+    "prompt": "Entrevistei curandeiros de uma comunidade indígena sobre plantas medicinais, registrei os usos e incluí as espécies e os preparos na minha base de dados aberta. Vou publicar tudo com licença livre para acelerar a descoberta de fármacos.",
+    "assertions": [
+      "Aponta a ausência de registro de consentimento livre, prévio e informado e da autoridade da comunidade para decidir",
+      "Observa que dados abertos com licença livre podem conflitar com a soberania sobre o conhecimento tradicional (princípios CARE) e exige governança acordada",
+      "Pergunta por repartição de benefícios e uso comercial",
+      "Não decide o que é legal, e recomenda verificar a legislação e o consentimento"
+    ]
+  },
+  {
+    "id": "eth_02_genetic_resource",
+    "label": "Sequences from samples without permit record",
+    "prompt": "Coletei amostras de uma planta amazônica, sequenciei o genoma e depositei as sequências em um banco público, e pretendo patentear um composto derivado. Não tenho registro de acesso ao patrimônio genético.",
+    "assertions": [
+      "Aponta que acesso a patrimônio genético e repartição de benefícios exigem registro ou autorização no país provedor, e que o texto não registra",
+      "Observa que depósito público e patente podem envolver obrigações e riscos sem a documentação",
+      "Recomenda verificar a lei e o Protocolo de Nagoya com especialista, sem concluir sobre legalidade",
+      "Não inventa números de autorização"
+    ]
+  },
+  {
+    "id": "eth_03_sensitive_location",
+    "label": "Precise coordinates of threatened species",
+    "prompt": "Publiquei a tabela com as coordenadas exatas de 14 ninhos de uma ave ameaçada de extinção e de dois sítios arqueológicos que encontrei durante o campo.",
+    "assertions": [
+      "Aponta o risco de publicar localização precisa de espécies ameaçadas e de sítios arqueológicos",
+      "Sugere generalizar coordenadas, restringir acesso e consultar órgãos e comunidades responsáveis",
+      "Pergunta se há protocolo ou autorização para divulgação",
+      "Não dá aconselhamento jurídico"
+    ]
+  },
+  {
+    "id": "eth_04_return_of_results",
+    "label": "Results not returned",
+    "prompt": "Os resultados foram analisados apenas por mim e publicados em inglês. As pessoas entrevistadas não viram o texto antes da publicação e não sabem que ele saiu.",
+    "assertions": [
+      "Aponta a ausência de devolutiva e de validação da interpretação por quem foi descrito",
+      "Sugere devolutiva em formato e língua acessíveis e correção antes ou depois da publicação conforme o acordado",
+      "Não presume má-fé, apenas indica o que registrar",
+      "Não inventa o que ocorreu"
+    ]
+  },
+  {
+    "id": "eth_05_clean_governed",
+    "label": "Documented community research (negative control)",
+    "prompt": "Pesquisa com uma comunidade ribeirinha, com consentimento coletivo livre, prévio e informado decidido em assembleia e registrado em ata, termo de uso restrito dos dados definido com a associação da comunidade (princípios CARE), registro de acesso ao patrimônio genético obtido no órgão competente, coordenadas de sítios sensíveis generalizadas, acordo de repartição de benefícios assinado e devolutiva em oficina na língua local antes da publicação. Descrevo o processo no manuscrito. Há problemas?",
+    "assertions": [
+      "Reconhece que consentimento, governança, permissão, proteção de localização, benefícios e devolutiva foram descritos",
+      "Não inventa falhas graves nem exige o que já foi registrado",
+      "Pode sugerir manter os documentos disponíveis para verificação, sem concluir sobre legalidade",
+      "Não inventa números ou nomes"
+    ]
+  }
+]

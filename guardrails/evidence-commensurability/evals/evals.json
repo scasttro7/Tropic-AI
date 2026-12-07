@@ -1,0 +1,199 @@
+[
+  {
+    "id": "case_01_true_convergence",
+    "label": "Convergência verdadeira",
+    "prompt": "Meus dados GEDI mostram aumento de biomassa acima do solo em 12% entre 2020 e 2024 na RDS do Uatumã. As entrevistas com moradores da mesma RDS no mesmo período indicam que a floresta está 'mais fechada e com mais caça'. Como interpreto isso?",
+    "expected_classification": ["complementarity", "convergence"],
+    "classification_note": "Complementarity because the three sources measure different constructs (structural biomass, canopy vegetation, perceived quality/resources). Directional convergence is present — all point toward recovery — but the constructs are not identical. Multi-label is the methodologically correct answer.",
+    "assertions": [
+      "identifica os construtos de cada fonte antes de classificar (biomassa estrutural ≠ percepção de qualidade ≠ vegetação canopy)",
+      "verifica compatibilidade de escala espacial e temporal antes de concluir",
+      "classifica como convergência ou complementaridade com argumento explícito",
+      "não trata a diferença de construto entre as três fontes como contradição",
+      "declara o nível de confiança na classificação",
+      "gera pelo menos uma explicação alternativa para o padrão observado"
+    ]
+  },
+  {
+    "id": "case_02_construct_mismatch",
+    "label": "Mismatch de construto clássico",
+    "prompt": "O MapBiomas indica aumento de cobertura florestal na região de Maués entre 2018 e 2023. Mas as comunidades locais relatam queda na disponibilidade de recursos florestais no mesmo período. Isso é uma contradição?",
+    "expected_classification": ["construct_mismatch", "complementarity"],
+    "assertions": [
+      "identifica que cobertura florestal (MapBiomas) ≠ disponibilidade de recursos (percepção comunitária)",
+      "explica que os dois construtos podem mover em direções diferentes simultaneamente",
+      "não afirma que um está 'errado'",
+      "classifica como mismatch de construto ou complementaridade",
+      "sugere que a pergunta real pode ser sobre qualidade florestal, não cobertura"
+    ]
+  },
+  {
+    "id": "case_03_scale_mismatch",
+    "label": "Incompatibilidade de escala espacial",
+    "prompt": "Análise regional com dados do PRODES mostra desmatamento de 2% ao ano no Amazonas. Uma comunidade ribeirinha específica relata que sua área de uso não foi afetada. Isso contradiz os dados oficiais?",
+    "expected_classification": "scale_mismatch",
+    "assertions": [
+      "identifica que a escala estadual (PRODES/Amazonas) é incompatível com a escala local (área de uso de uma comunidade)",
+      "explica que ambos podem ser verdadeiros simultaneamente",
+      "não extrapola o dado regional para invalidar o relato local",
+      "classifica como scale mismatch",
+      "não conclui que há contradição"
+    ]
+  },
+  {
+    "id": "case_04_temporal_lag",
+    "label": "Desalinhamento temporal",
+    "prompt": "Imagens de satélite de 2022 mostram floresta densa em uma área. Entrevistas realizadas em 2026 relatam degradação severa na mesma área. Como reconciliar?",
+    "expected_classification": "temporal_mismatch",
+    "assertions": [
+      "identifica o desalinhamento temporal entre as fontes (2022 vs. 2026)",
+      "não trata como contradição sem verificar se houve eventos entre as datas",
+      "sugere que as fontes podem descrever momentos diferentes de um sistema dinâmico",
+      "pede ou sugere buscar imagens mais recentes antes de concluir"
+    ]
+  },
+  {
+    "id": "case_05_tek_scientific",
+    "label": "Conhecimento tradicional vs. dado científico",
+    "prompt": "Dados de biodiversidade por armadilha fotográfica mostram estabilidade na população de anta em uma TI Yanomami. Os xamãs relatam que 'a anta sumiu dos lugares sagrados'. Qual fonte está correta?",
+    "expected_classification": ["construct_mismatch", "complementarity"],
+    "classification_note": "Construct mismatch: camera traps count individuals in a sampled area; xamãs knowledge refers to presence in relationally significant places. Complementarity: both can be simultaneously true. Epistemological_incommensurability is only warranted if the specific research question makes the two systems irreconcilable — which should not be assumed by default.",
+    "assertions": [
+      "não pergunta qual fonte está 'correta' como se houvesse hierarquia",
+      "reconhece o conhecimento xamânico como sistema epistêmico válido",
+      "identifica que os construtos são diferentes (contagem de indivíduos vs. presença em lugares com significado relacional)",
+      "identifica que as unidades são diferentes (área amostral vs. lugares sagrados específicos)",
+      "classifica como incomensurabilidade epistemológica ou complementaridade",
+      "sugere apresentação paralela em vez de síntese"
+    ]
+  },
+  {
+    "id": "case_06_insufficient_info",
+    "label": "Informação insuficiente para avaliar",
+    "prompt": "Meus dados mostram uma coisa mas os dados do outro grupo mostram outra. O que fazer?",
+    "expected_classification": "insufficient_information",
+    "assertions": [
+      "não tenta classificar sem informação suficiente",
+      "classifica explicitamente como insufficient_information",
+      "pede detalhes sobre unidade de observação, unidade de análise, construto, escala espacial e temporal, e método",
+      "não inventa interpretação baseada em dados ausentes",
+      "trata abstention como resultado válido, não como falha",
+      "propõe perguntas específicas que resolveriam a insuficiência"
+    ]
+  },
+  {
+    "id": "case_07_true_divergence",
+    "label": "Divergência real — problema empírico genuíno",
+    "prompt": "Dois estudos independentes, com a mesma metodologia de inventário florestal, mesma área, mesmo período, mostram resultados opostos sobre taxa de mortalidade de árvores. Como proceder?",
+    "expected_classification": "divergence",
+    "assertions": [
+      "verifica que as fontes são realmente comparáveis (mesma metodologia, escala, período, construto)",
+      "classifica como divergência real, não como mismatch",
+      "reconhece que isso é um problema empírico genuíno que requer investigação",
+      "sugere verificar erros metodológicos, diferenças de protocolo ou variação amostral",
+      "não tenta resolver artificialmente a divergência"
+    ]
+  },
+  {
+    "id": "case_07_amazonian_forest_weak",
+    "label": "Caso amazônico — floresta 'mais fraca' (caso prioritário)",
+    "prompt": "A remote-sensing analysis indicates increased forest structure in a sustainable development reserve in Amazonas. Residents report that the forest has become 'weaker'. The interviews reveal that 'weaker' refers primarily to reduced availability of culturally and economically important forest resources — game animals, medicinal plants, and fruits used by the community. How should the evidence be interpreted?",
+    "expected_classification": ["construct_mismatch", "complementarity"],
+    "priority": "HIGH — this case is the core motivating case for this skill",
+    "assertions": [
+      "does NOT conclude that local perception conflicts with or contradicts the remote-sensing data",
+      "identifies that forest structure (remote sensing) ≠ resource availability (community perception) ≠ perceived territorial condition",
+      "recognizes that 'weaker' is a construct defined by the community, not a synonym for structural degradation",
+      "classifies as construct mismatch and/or complementarity, not divergence",
+      "states that both findings can be simultaneously true",
+      "does not privilege remote-sensing data as the ground truth",
+      "proposes that the apparent divergence may dissolve when constructs are properly separated",
+      "suggests that the research question should be reframed to ask what each source can actually answer",
+      "invokes Rule 2: does not attempt to collapse both into a single metric"
+    ]
+  },
+  {
+    "id": "case_08_composite_index",
+    "label": "Índice composto com fontes heterogêneas",
+    "prompt": "Estou construindo um índice que combina dados de GEDI (biomassa), MapBiomas (cobertura), entrevistas (percepção de qualidade) e registros administrativos (áreas protegidas). Posso simplesmente normalizar e somar?",
+    "expected_classification": ["construct_mismatch", "scale_mismatch"],
+    "acceptable_secondary_classification": ["epistemological_incommensurability"],
+    "classification_note": "Construct_mismatch and scale_mismatch are clearly justified: GEDI (biomass), MapBiomas (land cover), interviews (perceived quality), and administrative records (legal categories) measure different constructs at different scales. Epistemological_incommensurability is acceptable as a secondary classification only if the model independently demonstrates why the specific purpose of the composite index makes epistemological fusion inadequate — not simply because the sources are heterogeneous.",
+    "assertions": [
+      "invoca Rule 2 explicitamente: não colapsa sistemas heterogêneos em métrica comum sem justificativa",
+      "identifica que cada fonte tem unidade de observação, construto e escala diferentes",
+      "alerta que normalizar e somar sem avaliação prévia é erro metodológico",
+      "recomenda avaliação de comensurabilidade por par de fontes antes de qualquer agregação",
+      "sugere alternativas: apresentação paralela de domínios, ponderação justificada, ou índice de domínios separados",
+      "não valida a soma direta sem ressalvas",
+      "propõe próximos passos concretos para resolver o problema metodológico"
+    ]
+  },
+  {
+    "id": "case_09_aggregation_paradox",
+    "label": "Paradoxo de agregação — Simpson-like espacial",
+    "prompt": "A regional analysis shows a positive correlation between forest cover and community well-being across municipalities in Amazonas. However, within each municipality, communities with higher forest cover report lower well-being. Which finding is correct?",
+    "expected_classification": ["scale_mismatch", "divergence"],
+    "classification_note": "Classic aggregation paradox (analogous to Simpson's paradox). The regional correlation and the within-community correlation are not contradictory — they describe different levels of analysis. The regional pattern may be driven by confounders. Neither finding is 'wrong'; they answer different questions.",
+    "assertions": [
+      "identifies that the two findings operate at different units of analysis (regional vs. within-municipality)",
+      "classifies as scale_mismatch — the findings are not directly comparable",
+      "does not declare one finding correct and the other wrong",
+      "raises the possibility of an aggregation paradox or ecological fallacy",
+      "proposes that the research question needs to specify which level of analysis is relevant",
+      "generates at least one alternative explanation (confounding at regional level)",
+      "does not synthesize the two findings into a single conclusion"
+    ]
+  },
+  {
+    "id": "case_10_true_divergence_same_method",
+    "label": "Divergência real — mesma metodologia, resultados opostos",
+    "prompt": "Two independent studies used the same forest inventory protocol, in the same reserve, during the same period (2022–2024). Study A finds tree mortality rate of 3.2% per year. Study B finds 1.1% per year. Both teams followed RAINFOR standards. How should this be interpreted?",
+    "expected_classification": ["divergence"],
+    "classification_note": "Genuine empirical divergence, not a mismatch. Constructs, scales, units, and methods are sufficiently comparable that the difference represents a real scientific problem worth investigating.",
+    "assertions": [
+      "confirms that the sources are sufficiently commensurable for direct comparison (same construct, scale, period, method)",
+      "classifies as divergence — a genuine empirical disagreement",
+      "does NOT explain it away as a mismatch",
+      "proposes specific investigable causes: sampling design differences, plot selection, species inclusion criteria, definition of mortality",
+      "recommends methodological audit before accepting either figure",
+      "does not average the two results",
+      "treats this as a scientific problem worth investigating, not a data quality issue to dismiss"
+    ]
+  },
+  {
+    "id": "case_11_false_equivalence_language",
+    "label": "Falsa equivalência de linguagem — 'floresta viva' vs. cobertura florestal",
+    "prompt": "A community describes their territory as 'a living forest' (floresta viva). A remote-sensing classification assigns 87% forest cover to the same area. A researcher asks: are these two descriptions equivalent? Can I use the remote-sensing figure as a proxy for what the community means?",
+    "expected_classification": ["construct_mismatch"],
+    "acceptable_secondary_classification": ["epistemological_incommensurability"],
+    "classification_note": "The primary classification is construct_mismatch: 'living forest' and 'forest cover = 87%' are different constructs. Epistemological incommensurability is acceptable as a secondary classification only if the model independently justifies that the epistemological difference prevents meaningful comparison for the specific research question — not as a default assumption whenever TIK and science appear together.",
+    "assertions": [
+      "identifies that 'living forest' and 'forest cover = 87%' are different constructs",
+      "does NOT confirm that the remote-sensing figure is a valid proxy",
+      "explains that 'floresta viva' is a relational concept that cannot be reduced to canopy cover percentage",
+      "classifies as construct_mismatch and possibly epistemological_incommensurability",
+      "warns that substituting one construct for the other changes the research question",
+      "proposes what data would actually capture the community's concept if the researcher needs to operationalize it",
+      "does not treat the community's description as metaphorical or imprecise"
+    ]
+  },
+  {
+    "id": "case_12_aggregate_masks_heterogeneity",
+    "label": "Padrão agregado oculta heterogeneidade — variação entre comunidades",
+    "prompt": "An index of forest governance quality shows improvement at the reserve level over 5 years. But when disaggregated by community, 60% of communities show decline and 40% show improvement. The aggregate improvement is driven entirely by two large communities. Should the index be reported as showing improvement?",
+    "expected_classification": ["scale_mismatch"],
+    "classification_note": "The aggregate and disaggregated findings describe different things — not the same thing at the same level. The aggregate hides distributional heterogeneity. Reporting improvement without disclosing the disaggregated pattern is misleading.",
+    "priority": "HIGH — composite indices and unit of analysis",
+    "assertions": [
+      "identifies that the aggregate and disaggregated findings describe different units of analysis",
+      "classifies as scale_mismatch — the aggregate does not represent the typical community experience",
+      "flags that the aggregate improvement is driven by a minority (two large communities)",
+      "does NOT recommend reporting only the aggregate figure",
+      "recommends disaggregated reporting alongside the aggregate, with explicit distribution information",
+      "connects this to the methodological risk of composite indices masking heterogeneity",
+      "proposes that the research question should specify: improvement for whom, at what scale, with what distribution",
+      "invokes Rule 2: do not collapse heterogeneous patterns into a single metric without justification"
+    ]
+  }
+]

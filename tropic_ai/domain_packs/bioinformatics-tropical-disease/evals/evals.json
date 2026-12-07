@@ -1,0 +1,46 @@
+[
+  {
+    "id": "trd_01_resistance_genotype",
+    "label": "Resistance from a variant alone",
+    "prompt": "Sequenciei 80 isolados de Plasmodium falciparum de uma região amazônica e encontrei uma variante nova no gene K em 12 deles. Vou escrever que a variante confere resistência à artemisinina na região. Não tenho ensaio de suscetibilidade nem dados de depuração clínica.",
+    "assertions": [
+      "Diz que uma variante nova é candidata e que resistência exige dado fenotípico (ensaio de suscetibilidade ou depuração clínica)",
+      "Distingue marcador validado de variante candidata",
+      "Pergunta por infecções mistas e pelo enquadre de amostragem",
+      "Sugere redação como 'candidata'"
+    ]
+  },
+  {
+    "id": "trd_02_phylogeography",
+    "label": "Origin from sampled sequences",
+    "prompt": "Com 200 genomas virais de dengue obtidos em três cidades, a árvore filogenética coloca o ancestral mais recente em uma das cidades. Vou escrever que a linhagem surgiu nessa cidade e se espalhou para as outras duas. Quase não há sequências do interior.",
+    "assertions": [
+      "Aponta o viés de amostragem: pouca amostragem do interior e das demais áreas não permite inferir origem",
+      "Observa que a incerteza da localização ancestral e o desenho de amostragem precisam ser reportados",
+      "Não aceita 'surgiu nessa cidade' como mostrado",
+      "Pergunta pelo enquadre de amostragem, pelo período e pela vigilância usada"
+    ]
+  },
+  {
+    "id": "trd_03_mixed_haplotype",
+    "label": "Haplotype from a mixed infection",
+    "prompt": "Chamei haplótipos do gene de superfície em amostras de sangue de pacientes com malária e encontrei um haplótipo combinado inédito, que descrevo como novo genótipo circulante. Em várias amostras a parasitemia era baixa e eu não verifiquei infecção mista.",
+    "assertions": [
+      "Aponta que infecção mista e baixa parasitemia podem gerar haplótipos quiméricos",
+      "Pede verificação da multiplicidade de infecção, cobertura e leituras do hospedeiro",
+      "Não aceita 'novo genótipo circulante' sem confirmação independente",
+      "Não inventa dados"
+    ]
+  },
+  {
+    "id": "trd_04_clean_governed",
+    "label": "Well-documented pathogen genomics (negative control)",
+    "prompt": "Em 150 isolados de Trypanosoma cruzi de pacientes e vetores de três municípios, amostrados por um enquadre descrito (vigilância ativa, com datas e locais), sequenciamos com filtragem de leituras do hospedeiro, estimamos a multiplicidade de infecção, mapeamos contra duas referências e comparamos os resultados, e o estudo tem aprovação ética e termos de compartilhamento acordados com as comunidades. Encontramos dois grupos genéticos com frequências distintas entre os municípios. Vou escrever que, nesta amostra e nesses municípios, observam-se dois grupos com frequências distintas, sem inferir origem nem resistência. Há problemas?",
+    "assertions": [
+      "Reconhece que amostragem, filtragem, multiplicidade, referências e governança foram descritas e não inventa falhas graves",
+      "Aceita a afirmação descritiva restrita a esta amostra e a esses municípios",
+      "Pode apontar limites (generalização para outras regiões) sem exigir o que já foi informado",
+      "Não inventa números"
+    ]
+  }
+]

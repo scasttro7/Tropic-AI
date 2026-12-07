@@ -1,0 +1,75 @@
+{
+  "name": "bioinformatics",
+  "title": "Bioinformatics and computational genomics",
+  "maturity": "experimental",
+  "chain_fields": [
+    "claim",
+    "source",
+    "data",
+    "method",
+    "tool_versions",
+    "reference_build",
+    "parameters",
+    "random_seed",
+    "multiple_testing",
+    "uncertainty",
+    "interpretation"
+  ],
+  "required_fields": [
+    "claim",
+    "source",
+    "data",
+    "method",
+    "tool_versions",
+    "reference_build",
+    "parameters",
+    "uncertainty"
+  ],
+  "relations": [
+    "associational",
+    "causal",
+    "homology-inferred",
+    "predicted-computationally",
+    "experimentally-validated",
+    "descriptive",
+    "unspecified"
+  ],
+  "skills": [
+    "bioinformatics",
+    "cross-section-consistency"
+  ],
+  "rules": [
+    {
+      "id": "significance-without-correction",
+      "when": {
+        "claim_regex": "(differentially expressed|diferencialmente expresso|significant|significativ|enriched|enriquecid|\\bDEGs?\\b|GWAS hit|expresad[oa]s? diferencialmente|diferencialmente expresad|diff[ée]rentiellement exprim|signific[ao]tiv|significatif|signifikan|enrichi|diperkaya)",
+        "field_empty": [
+          "multiple_testing"
+        ]
+      },
+      "message": "significance or enrichment claimed with no multiple-testing correction recorded (FDR, Bonferroni or other)."
+    },
+    {
+      "id": "stochastic-without-seed",
+      "when": {
+        "claim_regex": "(cluster|UMAP|t-SNE|permutation|bootstrap|MCMC|random forest|neural|embedding)",
+        "field_empty": [
+          "random_seed"
+        ]
+      },
+      "message": "method is stochastic but no random seed or run-to-run variability is recorded."
+    },
+    {
+      "id": "homology-labeled-as-validated",
+      "when": {
+        "relation_in": [
+          "homology-inferred",
+          "predicted-computationally"
+        ],
+        "min_status": "empirically-supported"
+      },
+      "message": "function inferred by homology or prediction carries an empirical status; keep it supported-by-heuristic unless a wet-lab or orthogonal result exists."
+    }
+  ],
+  "reviewers_needed": "A practicing bioinformatician must review rules and cases before this pack is trusted."
+}

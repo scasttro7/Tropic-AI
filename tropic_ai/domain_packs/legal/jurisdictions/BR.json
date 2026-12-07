@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "BR",
+  "status": "experimental; needs review by a Brazilian lawyer or legal scholar",
+  "note": "Structure for confronting a decision with norms and precedents. Always verify against official sources (Planalto, STF and STJ portals, the court's own database). Entries in 'binding' follow CPC art. 927, items I to V; confirm the current text.",
+  "norm_hierarchy": [
+    "Constituição Federal (and amendments)",
+    "leis complementares and ordinárias, medidas provisórias, leis delegadas",
+    "decretos and atos regulamentares",
+    "atos infralegais (portarias, resoluções, instruções)",
+    "normas estaduais and municipais, within their constitutional competence"
+  ],
+  "hierarchy_checks": [
+    "lex superior (higher norm prevails)",
+    "lex specialis",
+    "lex posterior",
+    "constitutional competence of the issuing entity",
+    "intertemporal law (law in force when the facts occurred and when the decision was made)",
+    "control of constitutionality (concentrated and diffuse)"
+  ],
+  "binding": [
+    {
+      "item": "CPC art. 927, I",
+      "what": "decisions of the STF in concentrated constitutionality control"
+    },
+    {
+      "item": "CPC art. 927, II",
+      "what": "enunciados de súmula vinculante (STF; CF art. 103-A; Lei 11.417/2006)"
+    },
+    {
+      "item": "CPC art. 927, III",
+      "what": "judgments in IAC, IRDR, and repetitive extraordinary and special appeals"
+    },
+    {
+      "item": "CPC art. 927, IV",
+      "what": "enunciados of STF sumulas on constitutional matters and of STJ sumulas on infraconstitutional matters"
+    },
+    {
+      "item": "CPC art. 927, V",
+      "what": "orientation of the plenary or special body to which the judge or court is linked"
+    }
+  ],
+  "not_listed_check_locally": [
+    "sumulas of other courts (for example TST, TSE, STM) and jurisprudência orientations",
+    "isolated judgments and ementas",
+    "doutrina",
+    "obiter dicta"
+  ],
+  "qualified_precedent_identifiers": [
+    "Tema (general repercussion, STF)",
+    "Tema repetitivo (STJ)",
+    "IRDR number and court",
+    "IAC number and court"
+  ],
+  "checks_on_precedent": [
+    "category and court",
+    "ratio decidendi versus obiter dictum",
+    "fit between its facts and the case at hand (distinguishing)",
+    "overruling, cancellation, revision or modulation of effects",
+    "later contrary decisions from the same court"
+  ]
+}

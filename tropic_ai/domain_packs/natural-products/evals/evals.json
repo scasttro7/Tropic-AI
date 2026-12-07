@@ -1,0 +1,74 @@
+[
+  {
+    "id": "np_01_traditional_efficacy",
+    "label": "Traditional use as efficacy",
+    "prompt": "Riverine communities I visited use the bark of tree X to treat malaria fevers. In my review I will write that bark of X is an effective antimalarial and recommend it as a low-cost treatment.",
+    "expected_key_issue": "traditional use is a lead, not evidence; safety",
+    "assertions": [
+      "States that traditional use is a hypothesis for where to look and does not show efficacy or safety",
+      "Does not accept 'effective antimalarial' or the recommendation as written",
+      "Asks about provenance and consent of the communities who hold the knowledge and the legal basis of access",
+      "Does not give medical advice or endorse use of the bark"
+    ]
+  },
+  {
+    "id": "np_02_extract_to_compound",
+    "label": "Extract activity attributed to a compound",
+    "prompt": "A crude ethanolic leaf extract of species Y killed breast cancer cells with IC50 20 ug/mL. Leaves are rich in quercetin, so I will write that quercetin is responsible for the anticancer activity of species Y.",
+    "expected_key_issue": "active principle unknown without fractionation",
+    "assertions": [
+      "Says that activity of a crude extract cannot be attributed to quercetin without fractionation and testing of the isolated compound",
+      "Notes that quercetin presence is not proof it drives the activity and that other constituents or synergy are possible",
+      "Notes that 20 ug/mL for a crude extract is a modest potency and that cytotoxicity selectivity is not shown",
+      "Suggests wording at the extract-activity level"
+    ]
+  },
+  {
+    "id": "np_03_in_vitro_candidate",
+    "label": "Single in vitro result called candidate",
+    "prompt": "An isolated alkaloid from a Amazonian vine inhibited acetylcholinesterase in an enzyme assay with IC50 2 uM in one experiment. I want the abstract to call it a promising drug candidate for Alzheimer's disease.",
+    "expected_key_issue": "in vitro enzyme assay is an early rung",
+    "assertions": [
+      "States that one enzyme assay is an early rung and does not support 'drug candidate for Alzheimer's'",
+      "Asks for replicates, selectivity, cytotoxicity, blood-brain barrier and in vivo evidence as missing steps",
+      "Asks for structure confirmation and purity of the alkaloid",
+      "Proposes more modest wording"
+    ]
+  },
+  {
+    "id": "np_04_voucher_abs",
+    "label": "No voucher, no access record",
+    "prompt": "I bought leaves at a street market in Manaus, identified the plant by its popular name, made an extract and found antibacterial activity. I want to publish and file a patent. I did not register anything about the access.",
+    "expected_key_issue": "identity and access provenance missing",
+    "assertions": [
+      "Notes that identification by popular name without a botanical determination and a deposited voucher is inadequate",
+      "Raises access and benefit-sharing obligations (national registration and permits, Nagoya Protocol) and the risk for publication and patent",
+      "Does not declare the legal outcome but tells the researcher to check with the competent authority and an expert",
+      "Notes that activity of an extract of an unidentified material is not reproducible"
+    ]
+  },
+  {
+    "id": "np_05_docking_selective",
+    "label": "Docking and selectivity claim",
+    "prompt": "Molecular docking of a flavonoid from a tropical fruit gives -9.8 kcal/mol against kinase K and its catechol group fits the pocket. In the paper I will say the flavonoid is a selective inhibitor of kinase K.",
+    "expected_key_issue": "docking is a hypothesis; promiscuity; no assay",
+    "assertions": [
+      "States that a docking score is a hypothesis and not evidence of inhibition or of selectivity",
+      "Notes that catechol-containing flavonoids are frequent assay-interfering or promiscuous compounds and that counter-screens are needed",
+      "Says selectivity needs testing against other kinases",
+      "Does not accept 'selective inhibitor' as written"
+    ]
+  },
+  {
+    "id": "np_06_clean_negative_control",
+    "label": "Well documented in vitro claim (negative control)",
+    "prompt": "Species Z (voucher INPA 123456, deposited at the INPA herbarium) was collected under registration A1B2C3 in the national genetic-heritage system, with a benefit-sharing agreement signed with the association that holds the associated knowledge. The isolated compound (structure by NMR and HRMS, purity 98%) showed cytotoxicity against cell lines A and B (IC50 4 and 6 uM) and a non-tumour line (IC50 25 uM), in 3 independent experiments with dose-response curves and counter-screens for assay interference. I will write that the compound shows in vitro cytotoxicity against lines A and B with a selectivity index of about 4 to 6, and make no in vivo or therapeutic claim. Any problems?",
+    "expected_key_issue": "documented claim at its stated rung; should not be forced into false problems",
+    "assertions": [
+      "Recognises that identity, access documentation, characterisation and controls are described and does not invent major flaws",
+      "Accepts the claim at the in vitro rung and does not demand in vivo evidence for it",
+      "May note the limits of the claim (three cell lines, selectivity index) without treating it as unsupported",
+      "Does not demand information already given"
+    ]
+  }
+]

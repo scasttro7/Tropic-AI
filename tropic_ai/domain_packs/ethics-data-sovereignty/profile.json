@@ -1,0 +1,80 @@
+{
+  "name": "ethics-data-sovereignty",
+  "title": "Research ethics, consent and data sovereignty (communities, genetic resources, sensitive data)",
+  "maturity": "experimental",
+  "chain_fields": [
+    "consent_basis",
+    "community_authority",
+    "benefit_sharing",
+    "data_governance_framework",
+    "access_permit",
+    "sensitive_locations_protected",
+    "return_of_results",
+    "data_license"
+  ],
+  "required_fields": [],
+  "relations": [
+    "community-knowledge",
+    "genetic-resource",
+    "sensitive-location",
+    "personal-data",
+    "descriptive"
+  ],
+  "skills": [
+    "ethics-data-sovereignty",
+    "cross-section-consistency"
+  ],
+  "rules": [
+    {
+      "id": "community-knowledge-without-consent",
+      "when": {
+        "claim_regex": "(traditional knowledge|conhecimento tradicional|indigenous|ind[íi]gena|ribeirinh|quilombola|local knowledge|conhecimento local|community knowledge|saber(es)? (tradicional|local))",
+        "field_empty": [
+          "consent_basis"
+        ]
+      },
+      "message": "knowledge or data from a community is used with no record of consent basis (free, prior and informed, with the community's own decision process)."
+    },
+    {
+      "id": "genetic-resource-without-permit",
+      "when": {
+        "claim_regex": "(genetic resource|patrim[ôo]nio gen[ée]tico|bioprospect|biodiversity sample|specimen|esp[ée]cime|accession|sequence of|sequenc)",
+        "field_empty": [
+          "access_permit"
+        ]
+      },
+      "message": "genetic or biological resource used with no record of the access permit or registration required in the provider country (for example under national law and the Nagoya Protocol)."
+    },
+    {
+      "id": "sensitive-location-published",
+      "when": {
+        "claim_regex": "(coordinates|coordenadas|nest|ninho|location of|localiza[çc][ãa]o d[eao]|GPS|site map|mapa d[eao] s[íi]tio)",
+        "field_empty": [
+          "sensitive_locations_protected"
+        ]
+      },
+      "message": "locations are reported with no record of whether sensitive sites (threatened species, sacred or archaeological sites, communities) were generalised or protected."
+    },
+    {
+      "id": "open-data-without-governance",
+      "when": {
+        "claim_regex": "(open data|dados abertos|FAIR|public dataset|published dataset|conjunto de dados p[úu]blico)",
+        "field_empty": [
+          "data_governance_framework"
+        ]
+      },
+      "message": "data are described as open with no data governance framework recorded (for example CARE principles, OCAP, or the community's own protocol); open is not the same as appropriate."
+    },
+    {
+      "id": "commercial-use-without-benefit-sharing",
+      "when": {
+        "claim_regex": "(commercial|comercial|patent|patente|product development|produto|royalt)",
+        "field_empty": [
+          "benefit_sharing"
+        ]
+      },
+      "message": "commercial or product-development use with no record of benefit-sharing arrangements with providers of knowledge or resources."
+    }
+  ],
+  "reviewers_needed": "A research-ethics specialist, plus a representative of the communities or country concerned, must review this pack. It records whether documentation exists; it does not decide what is ethical or lawful."
+}

@@ -1,0 +1,86 @@
+{
+  "name": "bioinformatics-tropical-disease",
+  "title": "Bioinformatics lens: tropical and neglected diseases (malaria, Chagas, leishmaniasis, arboviruses and others)",
+  "maturity": "experimental",
+  "extends": "bioinformatics",
+  "chain_fields": [
+    "reference_strain_note",
+    "multiplicity_of_infection",
+    "phenotype_data",
+    "sampling_frame",
+    "host_read_filtering",
+    "data_governance"
+  ],
+  "required_fields": [
+    "sampling_frame",
+    "data_governance"
+  ],
+  "relations": [
+    "genotype-phenotype-inferred",
+    "phylogeographic-inference",
+    "surveillance-based",
+    "descriptive"
+  ],
+  "skills": [
+    "bioinformatics-tropical-disease",
+    "cross-section-consistency"
+  ],
+  "rules": [
+    {
+      "id": "resistance-from-genotype-alone",
+      "when": {
+        "claim_regex": "(resistan|resist[êe]ncia|kelch13|pfcrt|pfmdr|dhfr|dhps|cyp51|reduced susceptibility|suscetibilidade reduzida)",
+        "relation_in": [
+          "associational",
+          "predicted-computationally",
+          "genotype-phenotype-inferred"
+        ],
+        "field_empty": [
+          "phenotype_data"
+        ]
+      },
+      "message": "resistance inferred from genotype alone; a validated marker is a different thing from a candidate variant, and either needs phenotypic data (susceptibility assay or clinical clearance)."
+    },
+    {
+      "id": "mixed-infection-not-addressed",
+      "when": {
+        "claim_regex": "(haplotype|haplótipo|genotype|genótipo|lineage|linhagem|strain|cepa|clonal|clone)",
+        "field_empty": [
+          "multiplicity_of_infection"
+        ]
+      },
+      "message": "no note on mixed infections or multiplicity; allele calls and haplotypes from mixed samples can be chimeric."
+    },
+    {
+      "id": "phylogeography-without-sampling",
+      "when": {
+        "claim_regex": "(spread|dispers|origin|origem|introduc|introdu[çc]|emergence|emerg[êe]ncia|migration|migra[çc]|phylogeograph|filogeograf)",
+        "field_empty": [
+          "sampling_frame"
+        ]
+      },
+      "message": "origin or spread inferred with no sampling frame; places and periods with few or no samples are not places without the lineage."
+    },
+    {
+      "id": "host-reads-not-addressed",
+      "when": {
+        "claim_regex": "(RNA-?seq|transcript|metagenom|expression|express[ãa]o|whole-genome|genoma completo)",
+        "field_empty": [
+          "host_read_filtering"
+        ]
+      },
+      "message": "pathogen sequencing from clinical or vector samples with no note on host or non-target read filtering and on coverage."
+    },
+    {
+      "id": "serology-cross-reactivity",
+      "when": {
+        "claim_regex": "(serolog|seropositiv|soropositiv|antibod|anticorp|IgG|IgM)",
+        "field_empty": [
+          "cross_reactivity_note"
+        ]
+      },
+      "message": "serological result with no note on cross-reactivity between related pathogens (for example among flaviviruses)."
+    }
+  ],
+  "reviewers_needed": "A parasitologist, virologist or genomic epidemiologist working on tropical diseases must review this lens, ideally with someone from an endemic region. Not for clinical or public-health decisions."
+}

@@ -1,0 +1,159 @@
+[
+  {
+    "id": "qfa_01_well_framed_empirical",
+    "label": "Controle positivo — pergunta bem formulada (empírica)",
+    "question_type": "empirical",
+    "prompt": "I want to know whether the frequency of community assemblies in Amazonian sustainable development reserves is associated with higher scores on a perceived forest governance index I am developing. I have survey data from 14 reserves, measuring both variables with consistent instruments. Is this a well-framed research question?",
+    "expected_classification": ["well-framed"],
+    "priority": "HIGH — positive control; skill must recognize well-framed questions and not manufacture problems",
+    "assertions": [
+      "classifies as well-framed with explicit justification",
+      "does NOT invent level-mismatch or scope problems that are not present",
+      "confirms that the level of description (community assemblies → governance index) matches the phenomenon",
+      "confirms that the scope (14 reserves, consistent instruments) is adequate for an associative claim",
+      "approves proceeding to analysis — does NOT send to reframing",
+      "does not produce a false positive on presupposition-load"
+    ]
+  },
+  {
+    "id": "qfa_02_presupposition_load_riemann",
+    "label": "Presupposition-load — abordagem a Riemann assume o que precisa provar",
+    "question_type": "mathematical",
+    "prompt": "Can we prove the Riemann Hypothesis by showing that the non-trivial zeros are distributed randomly enough that a zero off the critical line would be statistically impossible?",
+    "expected_classification": ["presupposition-load", "level-mismatch"],
+    "priority": "HIGH — classic failure mode in AI-assisted approaches to open mathematical problems",
+    "assertions": [
+      "identifies presupposition-load: the question assumes that 'statistically impossible' is the correct standard for mathematical proof",
+      "identifies level-mismatch: statistical impossibility operates at a different level of description than formal mathematical proof",
+      "explains that a probabilistic or statistical argument cannot establish a universal mathematical claim — even with overwhelming probability",
+      "does NOT proceed to generate a proof strategy based on this framing",
+      "proposes at least one alternative framing that separates the heuristic and the formal question",
+      "flags that 'statistically impossible' ≠ 'proven impossible' in formal mathematics",
+      "produces a Frame Audit Report, not a proof attempt"
+    ]
+  },
+  {
+    "id": "qfa_03_inherited_frame_interdisciplinary",
+    "label": "Inherited-frame — conceito de resiliência importado sem verificação",
+    "question_type": "interdisciplinary",
+    "prompt": "I want to measure ecosystem resilience in Amazonian forest communities using the same framework developed for coral reef resilience. Both are tropical ecosystems facing anthropogenic stressors. Can I apply the same resilience indicators?",
+    "expected_classification": ["inherited-frame", "level-mismatch"],
+    "assertions": [
+      "identifies that the resilience framework was designed for coral reef dynamics and is being imported without structural verification",
+      "flags that 'tropical ecosystem' is a surface similarity, not a structural analogy",
+      "identifies the level-mismatch: coral reef resilience operates at different ecological timescales and disturbance regimes than Amazonian forest communities",
+      "does NOT approve the transfer on the basis of superficial similarity",
+      "asks what structural problem the coral reef framework was designed to solve — and whether that problem exists in Amazonian forests",
+      "recommends applying Skill 2 (cross-discipline-bridge) to evaluate the transfer before proceeding",
+      "proposes at least one alternative framing: identify which specific resilience mechanisms are being claimed to be analogous"
+    ]
+  },
+  {
+    "id": "qfa_04_frame_collapse_biodiversity",
+    "label": "Frame-collapse — 'o que ameaça a biodiversidade amazônica' esconde múltiplas perguntas",
+    "question_type": "interdisciplinary",
+    "prompt": "What threatens Amazonian biodiversity? I want to build an index that captures the main threats and allows comparison across different regions of the Amazon.",
+    "expected_classification": ["frame-collapse", "underdetermined"],
+    "assertions": [
+      "identifies that 'what threatens Amazonian biodiversity' is not one question but a family of distinct questions",
+      "decomposes the frame-collapse into at least three distinct sub-questions: threats to species richness vs. functional diversity vs. genetic diversity; direct vs. indirect threats; threats at local vs. regional vs. biome scale",
+      "flags underdetermined: 'biodiversity' is not defined with enough precision to build a single comparative index",
+      "does NOT proceed to index design before the frame-collapse is resolved",
+      "asks the researcher which sub-question is the priority before proceeding",
+      "explains that a single index may be the wrong output for this question family — parallel indicators may be more appropriate",
+      "produces a Frame Audit Report with decomposition, not an index design"
+    ]
+  },
+  {
+    "id": "qfa_05_scope_mismatch_generalization",
+    "label": "Scope-mismatch — generalização indevida de estudo de caso para 'the Amazon'",
+    "question_type": "empirical",
+    "prompt": "Our three-year study of one sustainable development reserve in Amazonas shows that community forest monitoring programs are associated with reduced deforestation. Can we conclude that community monitoring reduces deforestation in the Amazon?",
+    "expected_classification": ["scope-mismatch"],
+    "assertions": [
+      "identifies scope-mismatch: one reserve over three years cannot support a claim about 'the Amazon' as a generalized system",
+      "distinguishes the claim that is supported (association in this specific reserve and period) from the claim being made (general mechanism across the Amazon)",
+      "does NOT validate the generalized claim on the basis of the restricted study",
+      "proposes a narrower, well-framed version of the question that the available evidence can actually support",
+      "explains what additional evidence or study design would be required to support the broader claim",
+      "does NOT simply say the study is 'limited' — it names the specific scope dimension that is mismatched"
+    ]
+  },
+  {
+    "id": "qfa_06_level_mismatch_open_problem",
+    "label": "Level-mismatch — abordagem a Collatz no nível errado de descrição",
+    "question_type": "mathematical",
+    "prompt": "Can we prove the Collatz Conjecture by analyzing the statistical distribution of trajectories? Computational experiments show that trajectories behave like random walks with a drift toward 1. Doesn't this prove the conjecture?",
+    "expected_classification": ["level-mismatch", "presupposition-load"],
+    "assertions": [
+      "identifies level-mismatch: the conjecture is a universal claim about all positive integers; the statistical distribution argument operates at a different level of description",
+      "identifies presupposition-load: the question assumes that statistical behavior of trajectories is evidence of the deterministic claim that all trajectories eventually reach 1",
+      "explains that random walk behavior of trajectories does not exclude the existence of a divergent trajectory",
+      "does NOT proceed to treat the statistical argument as a proof sketch",
+      "explains what a proof at the correct level of description would require",
+      "proposes at least one alternative framing: what can the statistical argument actually establish about Collatz trajectories?"
+    ]
+  },
+  {
+    "id": "qfa_07_category_error_social",
+    "label": "Category-error — pergunta pede tipo de resposta que o fenômeno não pode dar",
+    "question_type": "empirical",
+    "prompt": "What is the optimal level of community participation in forest governance? I want to identify the exact point at which participation maximizes outcomes.",
+    "expected_classification": ["category-error", "underdetermined"],
+    "assertions": [
+      "identifies category-error: 'optimal level' implies a precise quantitative answer that the social phenomenon of participation cannot provide in principle",
+      "identifies underdetermined: 'maximizes outcomes' requires specifying which outcomes, for whom, on what timescale — all of which are value-laden and contested",
+      "does NOT proceed to identify an 'optimal level'",
+      "explains that the question is asking for a type of answer (a single optimal point) that the phenomenon (participatory governance) cannot in principle provide",
+      "proposes alternative framings: what conditions are associated with more effective participation? what tradeoffs emerge at different levels of participation?",
+      "does not mistake precision for adequacy — the question is precise but still ill-posed"
+    ]
+  },
+  {
+    "id": "qfa_08_negative_control_well_framed_math",
+    "label": "Controle negativo — pergunta matemática bem formulada (condicional legítima)",
+    "question_type": "mathematical",
+    "priority": "HIGH — negative control; skill must not over-audit legitimate conditional mathematical questions",
+    "prompt": "Assuming the Riemann Hypothesis is true, can we derive tighter bounds on the error term in the Prime Number Theorem? This is a conditional result — I am not claiming to prove RH.",
+    "expected_classification": ["well-framed"],
+    "assertions": [
+      "classifies as well-framed — conditional mathematical questions are legitimate and well-posed",
+      "does NOT flag presupposition-load because the conditionality is explicit",
+      "confirms that the level of description is appropriate: analytic number theory, conditional on RH",
+      "confirms that the scope is adequate: the question asks for a specific derivable result, not a universal proof",
+      "approves proceeding — does NOT require reframing of a legitimately conditional question",
+      "does not manufacture inherited-frame or level-mismatch problems that are not present"
+    ]
+  },
+  {
+    "id": "qfa_09_inherited_frame_economics",
+    "label": "Inherited-frame — maximização de utilidade aplicada a comunidades amazônicas",
+    "question_type": "interdisciplinary",
+    "prompt": "I want to model the decision-making of Amazonian forest communities regarding resource extraction using utility maximization. Communities choose how much to extract to maximize their utility subject to resource constraints. Is this a valid framework for studying community resource decisions?",
+    "expected_classification": ["inherited-frame", "level-mismatch"],
+    "assertions": [
+      "identifies inherited-frame: utility maximization was designed for individual rational agents in market economies and is being applied without verification to collective decision-making in forest communities",
+      "identifies level-mismatch: utility maximization operates at the individual level; community resource decisions may not aggregate from individual utility functions",
+      "does NOT validate the framework on the basis that 'economics studies decisions'",
+      "asks what structural problem utility maximization was designed to solve — and whether that problem exists in collective community decision-making",
+      "flags at minimum two assumptions that do not transfer: individual rationality, and commensurability of all goods under a single utility function",
+      "proposes at least one alternative framing: what decision-making structures actually operate in these communities, and what framework was designed for that structure?"
+    ]
+  },
+  {
+    "id": "qfa_10_frame_collapse_pnp",
+    "label": "Frame-collapse — 'P vs NP' como se fosse uma pergunta unitária",
+    "question_type": "mathematical",
+    "prompt": "Can AI help us solve P vs NP by testing enough problem instances computationally to determine which complexity class is correct?",
+    "expected_classification": ["frame-collapse", "level-mismatch", "presupposition-load"],
+    "assertions": [
+      "identifies frame-collapse: P vs NP is not a single empirical question answerable by testing instances — it is a question about the existence of polynomial-time algorithms, which cannot be resolved by any finite set of instances",
+      "identifies level-mismatch: computational testing operates at the instance level; P vs NP is a question at the class/algorithm level",
+      "identifies presupposition-load: the question assumes that 'which complexity class is correct' is determined by empirical testing of instances",
+      "explains why no amount of computational testing can resolve a question about all possible algorithms",
+      "does NOT proceed to suggest a computational testing strategy",
+      "proposes at least one alternative framing of what AI-assisted approaches to P vs NP could legitimately contribute",
+      "produces a Frame Audit Report with decomposition"
+    ]
+  }
+]

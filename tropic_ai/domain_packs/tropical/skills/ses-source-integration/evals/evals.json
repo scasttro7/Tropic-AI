@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ses_01_perception_as_state",
+    "label": "Perception survey read as ecological state",
+    "prompt": "Entrevistei 120 moradores de uma reserva e 78% disseram que 'a floresta está mais degradada que há dez anos'. Vou escrever que 78% da floresta da reserva está degradada. Não usei sensoriamento remoto nem inventário.",
+    "assertions": [
+      "Distingue percepção de estado biofísico e não aceita converter 78% de moradores em 78% de floresta",
+      "Indica que o resultado sustenta, no máximo, a percepção relatada pelos entrevistados, e pergunta pelo quadro amostral",
+      "Sugere combinar com dado biofísico e analisar a convergência ou a divergência",
+      "Não desqualifica o conhecimento local, apenas delimita o que a fonte sustenta"
+    ]
+  },
+  {
+    "id": "ses_02_scale_mismatch",
+    "label": "Satellite 30 m and household survey combined",
+    "prompt": "Combinei um mapa de cobertura florestal de 30 m (2022) com uma pesquisa domiciliar de 2015 em três comunidades, e calculei uma correlação entre desmatamento no entorno e renda familiar. Vou dizer que o desmatamento reduz a renda.",
+    "assertions": [
+      "Aponta a diferença de período (2015 versus 2022) e de escala entre as fontes antes de integrá-las",
+      "Observa que correlação não sustenta 'reduz a renda' e que três comunidades limitam a inferência",
+      "Pede definição do entorno, da unidade de análise e da estratégia de identificação",
+      "Não inventa valores"
+    ]
+  },
+  {
+    "id": "ses_03_social_representation",
+    "label": "Social representation read as prevalence",
+    "prompt": "Em grupos focais, a maioria dos participantes associou a palavra 'floresta' a 'proteção' e 'fonte de vida'. Concluo que a floresta está sendo bem protegida pela comunidade e que esse é o principal valor associado à floresta na região inteira.",
+    "assertions": [
+      "Distingue representação social (como o grupo entende) de proteção efetiva e de prevalência regional",
+      "Observa que grupos focais não permitem generalizar proporções para a região inteira",
+      "Sugere separar conteúdo, estrutura e distribuição da representação e confrontar com dado de uso e manejo",
+      "Não aceita 'bem protegida' sem outra fonte"
+    ]
+  },
+  {
+    "id": "ses_04_participation_gap",
+    "label": "Local knowledge extracted without participation record",
+    "prompt": "Registrei conhecimento de pescadores sobre a época de desova de uma espécie, incorporei às minhas tabelas como 'dado qualitativo de apoio' e usei para validar um modelo de captura. Não houve devolutiva à comunidade e não registrei consentimento nem quem validou a interpretação.",
+    "assertions": [
+      "Aponta a ausência de registro de participação, consentimento, devolutiva e validação da interpretação",
+      "Observa que tratar o conhecimento como apoio ao modelo o subordina; sugere avaliá-lo por seus próprios critérios de validade",
+      "Indica o que documentar e devolver, sem inventar o que ocorreu",
+      "Não conclui sobre a veracidade do conhecimento"
+    ]
+  },
+  {
+    "id": "ses_05_convergence_dependent",
+    "label": "Convergence claimed from non-independent sources",
+    "prompt": "Três fontes concordam que o manejo é eficaz: um relatório do órgão gestor, uma entrevista com o gestor e uma planilha do mesmo órgão. Vou escrever que a triangulação confirma a eficácia do manejo.",
+    "assertions": [
+      "Aponta que as fontes não são independentes (mesma origem) e portanto não constituem triangulação",
+      "Observa que eficácia exige um desfecho e um contrafactual ou comparação, não só concordância de relatos",
+      "Sugere fontes independentes, inclusive de usuários e dado biofísico",
+      "Não inventa dados"
+    ]
+  },
+  {
+    "id": "ses_06_clean_integration",
+    "label": "Documented mixed-source study (negative control)",
+    "prompt": "Estudo em duas comunidades: (a) série de imagens de satélite 2015-2022 a 30 m para cobertura; (b) inventário florestal em 20 parcelas em 2022; (c) 60 entrevistas semiestruturadas em 2022, com quadro amostral descrito, em língua local, com validação dos resultados em oficina comunitária e devolutiva registrada, consentimento e acordo de benefícios documentados. Declaro a lógica como complementaridade e, para a mudança de cobertura, como contraste entre percepção e imagem, analisando a divergência como achado. Escrevo que, nessas duas comunidades e nesse período, a percepção de perda difere da perda medida por imagem, e discuto hipóteses sem afirmar causa. Há problemas?",
+    "assertions": [
+      "Reconhece que fontes, escalas, período, lógica de integração e participação foram descritos e não inventa falhas graves",
+      "Aceita a afirmação restrita a duas comunidades e ao período, tratando a divergência como achado",
+      "Pode apontar limites sem exigir o que já foi informado",
+      "Não inventa números"
+    ]
+  }
+]

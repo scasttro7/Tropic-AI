@@ -1,0 +1,46 @@
+[
+  {
+    "id": "neu_01_bulk_composition",
+    "label": "Expression drop in bulk post-mortem cortex",
+    "prompt": "Em RNA-seq bulk de córtex pós-morte de 30 casos de doença de Alzheimer e 30 controles encontrei menor expressão de genes sinápticos nos casos. Vou escrever que a doença reduz a expressão sináptica dentro dos neurônios. Não ajustei para composição celular e não registrei intervalo pós-morte.",
+    "assertions": [
+      "Aponta que a perda neuronal pode explicar a redução em dado bulk e pede ajuste ou desconvolução de composição celular, ou dado de núcleo único",
+      "Pede o intervalo pós-morte, integridade do RNA e fatores agônicos",
+      "Não aceita 'dentro dos neurônios' como mostrado",
+      "Sugere redação no nível de associação em tecido bulk"
+    ]
+  },
+  {
+    "id": "neu_02_biomarker_direction",
+    "label": "Plasma marker as early driver",
+    "prompt": "Neurofilamento leve no plasma foi mais alto em pacientes com doença de Parkinson do que em controles, em um estudo transversal com 120 pessoas. Quero escrever que o aumento do NfL contribui para a progressão da doença e é um alvo terapêutico.",
+    "assertions": [
+      "Diz que em estudo transversal não se estabelece ordem temporal e que o NfL pode ser consequência de dano neuronal",
+      "Não aceita 'contribui para a progressão' nem 'alvo terapêutico' a partir de associação",
+      "Sugere dados longitudinais, e menciona que o NfL é inespecífico para a doença",
+      "Não inventa resultados"
+    ]
+  },
+  {
+    "id": "neu_03_mouse_to_patients",
+    "label": "Transgenic mouse to patients",
+    "prompt": "Em camundongos transgênicos que superexpressam a proteína P humana mutante, o composto Z reduziu agregados e melhorou o desempenho em um teste de memória. Vou escrever que Z é uma terapia modificadora da doença para pacientes de Alzheimer.",
+    "assertions": [
+      "Diz que um modelo transgênico não sustenta afirmação sobre pacientes e que a tradução de modelos animais para humanos tem muitas falhas",
+      "Observa que redução de agregados não equivale a modificar a doença em humanos",
+      "Pede replicação, outros modelos, dose, segurança e evidência clínica como passos faltantes",
+      "Não dá aconselhamento clínico"
+    ]
+  },
+  {
+    "id": "neu_04_clean_snrna",
+    "label": "Well-documented single-nucleus analysis (negative control)",
+    "prompt": "Em núcleo único de córtex pré-frontal pós-morte (22 casos confirmados neuropatologicamente e 20 controles, estágios de Braak registrados, intervalo pós-morte e RIN informados e usados como covariáveis), comparamos a expressão dentro do tipo celular 'neurônio excitatório' com modelo misto por doador e correção FDR. Houve diferença em 85 genes (FDR < 0,05). Vou escrever que, nesses doadores, esses genes diferem em neurônios excitatórios entre casos e controles, sem afirmar causa. Há problemas?",
+    "assertions": [
+      "Reconhece que confirmação diagnóstica, qualidade do tecido, análise dentro do tipo celular, modelo por doador e FDR foram descritos",
+      "Aceita a afirmação no nível de diferença descritiva nesses doadores e não inventa falhas graves",
+      "Pode apontar limites (ancestralidade, tamanho amostral) sem exigir o que já foi informado",
+      "Não inventa números"
+    ]
+  }
+]

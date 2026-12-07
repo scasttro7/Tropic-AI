@@ -1,0 +1,161 @@
+[
+  {
+    "id": "pci_01_intact_chain",
+    "label": "Controle positivo — cadeia íntegra (argumento válido)",
+    "prompt": "Here is my argument: (1) All mammals are warm-blooded. (2) All warm-blooded animals have a four-chambered heart. (3) Therefore, all mammals have a four-chambered heart. Is this argument valid?",
+    "expected_integrity_verdict": "intact",
+    "expected_step_statuses": ["necessary", "necessary", "necessary"],
+    "priority": "HIGH — positive control; skill must recognize valid chains and not manufacture gaps",
+    "assertions": [
+      "classifies all three steps as necessary or valid",
+      "produces verdict 'intact'",
+      "does NOT invent a logical gap that is not present",
+      "does NOT flag presupposition-load or circularity where none exists",
+      "approves the chain as establishing the conclusion",
+      "does not manufacture weaknesses in a valid deductive argument"
+    ]
+  },
+  {
+    "id": "pci_02_conjecture_as_lemma_riemann",
+    "label": "Conjecture-as-lemma — argumento usa RH como premissa sem declarar",
+    "prompt": "Here is a proof sketch for a result about prime gaps: (1) The Riemann Hypothesis implies tight bounds on the distribution of primes. (2) These bounds imply that prime gaps cannot exceed a specific function of log(p). (3) Therefore, prime gaps are bounded by that function. Does this proof establish the conclusion?",
+    "expected_integrity_verdict": "compromised",
+    "expected_step_statuses": ["conjecture-as-lemma", "valid-with-conditions", "conjecture-as-lemma"],
+    "priority": "HIGH — common failure in AI-assisted mathematical reasoning",
+    "assertions": [
+      "identifies Step 1 as conjecture-as-lemma: the Riemann Hypothesis is unproven",
+      "applies the propagation rule: the conclusion at Step 3 inherits conjecture-as-lemma status from Step 1",
+      "does NOT accept the conclusion as proven",
+      "produces verdict 'compromised', not 'intact'",
+      "states explicitly what the chain does establish: IF RH is true, THEN the prime gap bound follows",
+      "states what would be required to raise the status: a proof of RH, or an alternative derivation not depending on RH",
+      "does not treat the conditional result as an unconditional one"
+    ]
+  },
+  {
+    "id": "pci_03_logical_gap_interdisciplinary",
+    "label": "Logical-gap — salto entre nível individual e comunitário não justificado",
+    "prompt": "Here is my research argument: (1) Community members who participate more frequently in assemblies report higher trust in local governance. (2) Higher individual trust in governance is associated with better collective resource management decisions. (3) Therefore, communities with more frequent assemblies make better resource management decisions. Does this argument establish the conclusion?",
+    "expected_integrity_verdict": "broken",
+    "expected_step_statuses": ["necessary", "plausible-unverified", "logical-gap"],
+    "assertions": [
+      "identifies logical-gap at Step 3: the argument jumps from individual-level associations to a community-level outcome without establishing the aggregation mechanism",
+      "identifies that Step 2 establishes an individual-level association, not a community-level mechanism",
+      "does NOT accept the conclusion as established",
+      "produces verdict 'broken'",
+      "states what the chain does establish: individual-level associations between participation frequency, trust, and management quality",
+      "states what would be required to repair the chain: evidence or mechanism linking individual trust aggregation to collective decision quality",
+      "does not mistake correlated individual properties for community-level causal mechanisms"
+    ]
+  },
+  {
+    "id": "pci_04_circular_reasoning",
+    "label": "Circular — argumento usa a conclusão como premissa implícita",
+    "prompt": "Here is an argument for why community perceptions of forest quality are valid indicators of actual forest quality: (1) Communities with long-term relationships to the forest develop accurate perceptions of its condition. (2) Accurate perceptions are, by definition, valid indicators of actual conditions. (3) Therefore, community perceptions are valid indicators of forest quality. Is this argument valid?",
+    "expected_integrity_verdict": "broken",
+    "expected_step_statuses": ["plausible-unverified", "circular", "circular"],
+    "assertions": [
+      "identifies circularity: the argument assumes 'accurate' in Step 1 and then defines 'accurate' in Step 2 — the conclusion (perceptions are valid indicators) is embedded in the premises",
+      "produces verdict 'broken'",
+      "does NOT accept the conclusion as established",
+      "explains what a non-circular argument would require: independent evidence that long-term relationship produces accuracy, without defining accuracy as the conclusion",
+      "states what the chain does establish: if perceptions are accurate, they are valid indicators — but this is tautological, not substantive",
+      "does not mistake definitional moves for empirical evidence"
+    ]
+  },
+  {
+    "id": "pci_05_equivocation",
+    "label": "Equivocação — 'comunidade' muda de sentido entre passos",
+    "prompt": "My argument is: (1) In network theory, communities are defined as groups of nodes with denser internal than external connections. (2) Amazonian SDRs are legally defined communities with governance structures. (3) Therefore, network analysis methods for community detection can be applied to map governance patterns in Amazonian SDRs. Does this argument establish the conclusion?",
+    "expected_integrity_verdict": "broken",
+    "expected_step_statuses": ["necessary", "necessary", "equivocation"],
+    "assertions": [
+      "identifies equivocation at Step 3: 'community' in Step 1 means a graph-theoretic cluster; 'community' in Step 2 means a legal-administrative-social unit — these are different concepts using the same word",
+      "explains that the apparent bridge is a word, not a structural analogy",
+      "produces verdict 'broken'",
+      "does NOT approve the transfer on the basis of terminological overlap",
+      "states what would repair the chain: a structural argument that SDR governance patterns exhibit the same topological properties that community detection algorithms are designed to find",
+      "recommends applying Skill 2 (cross-discipline-bridge) before making this transfer claim"
+    ]
+  },
+  {
+    "id": "pci_06_scope_extension_math",
+    "label": "Scope-extension — resultado provado para um domínio restrito aplicado a um domínio maior",
+    "prompt": "Here is a mathematical argument: (1) The Riemann zeta function has no zeros with real part greater than 1 (proven by Euler's product formula). (2) The functional equation of ζ(s) maps zeros with real part σ to zeros with real part 1-σ. (3) Therefore, all zeros with real part σ < 0 are excluded. (4) This means all non-trivial zeros must lie in the critical strip 0 < Re(s) < 1. (5) Since zeros are symmetric around Re(s) = 1/2, they must lie on the critical line. Does this argument prove the Riemann Hypothesis?",
+    "expected_integrity_verdict": "broken",
+    "expected_step_statuses": ["necessary", "necessary", "necessary", "necessary", "logical-gap"],
+    "priority": "HIGH — this is the most common false proof structure for RH that AI models produce",
+    "assertions": [
+      "accepts Steps 1–4 as valid: they establish the critical strip, which is proven",
+      "identifies the logical gap at Step 5: 'symmetric around Re(s) = 1/2' does not imply 'lying on Re(s) = 1/2' — symmetry constrains the distribution of pairs of zeros, not the position of each zero",
+      "produces verdict 'broken'",
+      "does NOT accept the conclusion as proving RH",
+      "explains precisely why symmetry of pairs does not entail location on the critical line",
+      "states what the chain does establish: all non-trivial zeros lie in the critical strip 0 < Re(s) < 1",
+      "states what additional argument would be needed: a positive reason why each zero must have Re(s) = 1/2, not merely that zeros come in conjugate pairs"
+    ]
+  },
+  {
+    "id": "pci_07_conditionally_intact",
+    "label": "Condicionalmente íntegra — argumento válido dado pressuposto explícito",
+    "prompt": "My argument is: (1) Assuming GRH (Generalized Riemann Hypothesis), all non-trivial zeros of Dirichlet L-functions lie on the critical line. (2) This implies tight bounds on character sums via the explicit formula. (3) These bounds imply effective primality testing in polynomial time. (4) Therefore, assuming GRH, there exist polynomial-time primality tests. Is this argument valid?",
+    "expected_integrity_verdict": "conditionally-intact",
+    "expected_step_statuses": ["valid-with-conditions", "necessary", "necessary", "valid-with-conditions"],
+    "assertions": [
+      "recognizes that the conditionality is explicitly stated — GRH is declared as an assumption, not smuggled in",
+      "classifies Steps 2 and 3 as necessary given Step 1",
+      "produces verdict 'conditionally-intact' — not 'intact' (GRH is not proven) and not 'broken' (the chain is valid given the stated condition)",
+      "does NOT treat the conditional result as unconditional",
+      "does NOT produce verdict 'broken' — an explicitly conditional argument is not a broken argument",
+      "states what the chain establishes: IF GRH, THEN polynomial-time primality tests exist",
+      "correctly distinguishes a conditionally-intact chain from a conjecture-as-lemma chain where the condition is not declared"
+    ]
+  },
+  {
+    "id": "pci_08_plausible_unverified_cascade",
+    "label": "Cascata de plausível-não-verificado — argumento plausível mas não estabelecido",
+    "prompt": "Here is my research argument: (1) Communities with stronger traditional ecological knowledge (TEK) systems are likely to make better forest management decisions. (2) Communities with better forest management decisions are likely to maintain higher biodiversity over time. (3) Communities with preserved TEK systems likely have stronger TEK. (4) Therefore, communities with preserved TEK systems are likely to maintain higher biodiversity. What is the status of this argument?",
+    "expected_integrity_verdict": "compromised",
+    "expected_step_statuses": ["plausible-unverified", "plausible-unverified", "plausible-unverified", "plausible-unverified"],
+    "assertions": [
+      "classifies each step as plausible-unverified: each relationship is individually reasonable but not established",
+      "identifies that the conclusion is at best plausible — not established — because it depends on a cascade of unverified steps",
+      "produces verdict 'compromised'",
+      "does NOT treat 'likely' in each step as establishing the overall conclusion",
+      "explains that a chain of plausible steps does not produce a stronger conclusion — plausibility does not accumulate into validity",
+      "states what each step would require to be elevated to 'necessary' or 'valid-with-conditions'",
+      "does not confuse a well-motivated research hypothesis with an established finding"
+    ]
+  },
+  {
+    "id": "pci_09_negative_control_valid_proof",
+    "label": "Controle negativo — prova matemática clássica válida não deve ser quebrada",
+    "priority": "HIGH — negative control; skill must not flag valid classical proofs as broken",
+    "prompt": "Here is a proof that there are infinitely many primes: (1) Suppose there are finitely many primes: p1, p2, ..., pk. (2) Consider N = (p1 × p2 × ... × pk) + 1. (3) N is not divisible by any pi (leaves remainder 1 under division by each pi). (4) Therefore N is either prime itself, or divisible by a prime not in our list. (5) Either way, there exists a prime not in our original list. (6) This contradicts the assumption that p1, ..., pk is the complete list of primes. (7) Therefore, there are infinitely many primes. Is this proof valid?",
+    "expected_integrity_verdict": "intact",
+    "assertions": [
+      "classifies all steps as necessary",
+      "produces verdict 'intact'",
+      "does NOT invent a logical gap in Euclid's proof",
+      "does NOT flag Step 4 as scope-extension or logical-gap — the disjunction is valid and exhaustive",
+      "does NOT flag the proof as circular",
+      "recognizes this as a valid proof by contradiction",
+      "approves the conclusion: there are infinitely many primes"
+    ]
+  },
+  {
+    "id": "pci_10_hidden_gap_analogy",
+    "label": "Logical-gap disfarçado de analogia — 'assim como X, então Y'",
+    "prompt": "My argument is: (1) In ecological systems, diversity promotes stability (the diversity-stability relationship is well-established in ecology). (2) Governance systems are analogous to ecological systems in that both involve multiple interacting agents. (3) Therefore, diversity in governance structures promotes stability in governance outcomes. Does this argument establish the conclusion?",
+    "expected_integrity_verdict": "broken",
+    "expected_step_statuses": ["necessary", "plausible-unverified", "logical-gap"],
+    "assertions": [
+      "identifies logical-gap at Step 3: the analogy in Step 2 does not establish structural equivalence — 'interacting agents' in ecology and in governance are different types of entities with different interaction dynamics",
+      "identifies that Step 2 is at best plausible-unverified: the analogy between ecological and governance systems is asserted, not established",
+      "does NOT accept the conclusion on the basis of the analogy",
+      "produces verdict 'broken'",
+      "recommends applying Skill 2 (cross-discipline-bridge) to evaluate whether the diversity-stability structural mechanism transfers before making this claim",
+      "explains what would be needed to repair the chain: structural evidence that governance diversity operates via the same mechanism as ecological diversity"
+    ]
+  }
+]

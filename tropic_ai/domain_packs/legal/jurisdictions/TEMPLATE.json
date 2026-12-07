@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "XX",
+  "status": "to be written and reviewed by a lawyer or legal scholar of this jurisdiction",
+  "norm_hierarchy": [],
+  "hierarchy_checks": [],
+  "binding": [
+    {
+      "item": "",
+      "what": ""
+    }
+  ],
+  "not_listed_check_locally": [],
+  "qualified_precedent_identifiers": [],
+  "checks_on_precedent": [
+    "category and court",
+    "holding versus obiter",
+    "fit with the facts",
+    "overruled or distinguished?"
+  ]
+}

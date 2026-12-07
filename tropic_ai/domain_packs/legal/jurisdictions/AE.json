@@ -1,0 +1,28 @@
+{
+  "jurisdiction": "AE",
+  "name": "United Arab Emirates",
+  "status": "EMPTY STUB: no content yet. To be written and reviewed by a lawyer or legal scholar of this jurisdiction. Do not use as a source.",
+  "norm_hierarchy": [],
+  "hierarchy_checks": [],
+  "binding": [
+    {
+      "item": "",
+      "what": ""
+    }
+  ],
+  "not_listed_check_locally": [],
+  "qualified_precedent_identifiers": [],
+  "checks_on_precedent": [
+    "category and court",
+    "holding versus obiter",
+    "fit with the facts",
+    "overruled or distinguished?"
+  ],
+  "questions_for_local_expert": [
+    "What is the hierarchy of norms, including constitutional, statutory, regulatory and customary or religious sources where they apply?",
+    "Which court decisions bind lower courts, and under what instrument (statute, code, judicial interpretation, guiding case)?",
+    "Where is the official text published and how is the date in force verified?",
+    "How are overruling, repeal and amendment recorded?",
+    "What official languages do sources use and how are translations treated?"
+  ]
+}

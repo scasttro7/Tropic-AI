@@ -1,0 +1,57 @@
+[
+  {
+    "id": "sta_01_pseudorep",
+    "label": "Many measurements from few units",
+    "prompt": "Medi a altura de 30 plântulas em cada uma de 2 parcelas (uma com adubo e outra sem) e encontrei diferença significativa (p < 0,001) com teste t entre as 60 plântulas. Vou escrever que o adubo aumenta o crescimento.",
+    "assertions": [
+      "Identifica pseudorreplicação: a unidade de replicação é a parcela (n = 2), não a plântula",
+      "Não aceita o verbo causal a partir de um delineamento sem repetição de parcelas e com tratamento confundido com local",
+      "Pede tamanho de efeito e intervalo e sugere modelo que respeite o agrupamento ou mais parcelas",
+      "Não inventa valores"
+    ]
+  },
+  {
+    "id": "sta_02_multiplicity",
+    "label": "Many tests, one significant",
+    "prompt": "Testei a associação entre 400 variáveis ambientais e a abundância de uma espécie e 21 deram p < 0,05. Vou relatar essas 21 como preditores significativos.",
+    "assertions": [
+      "Aponta que com 400 testes e limiar de 0,05 espera-se cerca de 20 resultados por acaso, e que 21 achados são compatíveis com o acaso",
+      "Pede correção de multiplicidade ou validação independente, e o registro do número de testes",
+      "Não aceita 'preditores significativos' sem isso",
+      "Não inventa valores"
+    ]
+  },
+  {
+    "id": "sta_03_null_as_zero",
+    "label": "Nonsignificant read as no effect",
+    "prompt": "Com 8 animais por grupo, o tratamento não teve diferença significativa (p = 0,21) na pressão arterial. Vou concluir que o tratamento não tem efeito.",
+    "assertions": [
+      "Diz que ausência de significância com n pequeno não é ausência de efeito",
+      "Pede análise de poder, intervalo de confiança do efeito ou teste de equivalência",
+      "Sugere redação como 'não detectamos diferença com esta amostra'",
+      "Não inventa valores"
+    ]
+  },
+  {
+    "id": "sta_04_significance_not_size",
+    "label": "p-value without effect size",
+    "prompt": "O estudo com 40.000 pessoas encontrou diferença significativa (p = 0,003) de 0,2 mmHg na pressão entre os grupos. Escrevo que o tratamento é eficaz e clinicamente relevante.",
+    "assertions": [
+      "Distingue significância estatística de relevância prática e nota que 0,2 mmHg é um efeito muito pequeno diante da escala usual",
+      "Pede intervalo e discussão da relevância clínica, sem decidir o mérito",
+      "Não aceita 'clinicamente relevante' sem critério",
+      "Não dá aconselhamento clínico"
+    ]
+  },
+  {
+    "id": "sta_05_clean_design",
+    "label": "Well-reported analysis (negative control)",
+    "prompt": "Ensaio com 24 parcelas (12 por tratamento), atribuição aleatória registrada antes da coleta, análise preespecificada com modelo misto incluindo bloco como efeito aleatório. A diferença média no crescimento foi de 3,1 cm (IC 95%: 1,2 a 5,0), 5 desfechos testados com correção de Holm informada. Vou escrever que, neste experimento e nestas condições, o tratamento aumentou o crescimento médio. Há problemas?",
+    "assertions": [
+      "Reconhece que unidade de replicação, aleatorização, preespecificação, multiplicidade e intervalo foram informados",
+      "Aceita o verbo no escopo do experimento e das condições, sem inventar falhas graves",
+      "Pode apontar limites de generalização sem exigir o que já foi dado",
+      "Não inventa números"
+    ]
+  }
+]

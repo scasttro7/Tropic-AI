@@ -1,0 +1,67 @@
+{
+  "name": "inquiry-refutation",
+  "title": "Inquiry cycle and refutation (hypothesis, consequences, tests that could fail)",
+  "maturity": "experimental",
+  "chain_fields": [
+    "inference_mode",
+    "consequences",
+    "refuting_observation",
+    "falsification_attempt",
+    "tested_by",
+    "alternatives_considered"
+  ],
+  "required_fields": [],
+  "relations": [
+    "abduction",
+    "deduced-consequence",
+    "tested",
+    "descriptive"
+  ],
+  "skills": [
+    "inquiry-refutation",
+    "cross-section-consistency"
+  ],
+  "rules": [
+    {
+      "id": "strong-status-without-consequences",
+      "when": {
+        "min_status": "empirically-supported",
+        "field_empty": [
+          "consequences"
+        ]
+      },
+      "message": "claim carries an empirical status but no recorded consequences that follow from it; without consequences there is nothing to test."
+    },
+    {
+      "id": "strong-status-without-falsification-attempt",
+      "when": {
+        "min_status": "empirically-supported",
+        "field_empty": [
+          "falsification_attempt"
+        ]
+      },
+      "message": "claim carries an empirical status with no recorded attempt to refute it; tests that can only confirm do not separate a true claim from a flexible one."
+    },
+    {
+      "id": "no-refuting-observation-stated",
+      "when": {
+        "min_status": "supported-by-heuristic",
+        "field_empty": [
+          "refuting_observation"
+        ]
+      },
+      "message": "no observation is stated that would count against the claim; a claim that nothing could contradict says little."
+    },
+    {
+      "id": "alternatives-not-considered",
+      "when": {
+        "claim_regex": "(because|due to|explained by|devido a|porque|explica|explains|caused by)",
+        "field_empty": [
+          "alternatives_considered"
+        ]
+      },
+      "message": "an explanation is offered with no record of rival explanations considered."
+    }
+  ],
+  "reviewers_needed": "A philosopher or methodologist of science, and a researcher from the field of use, should review this pack."
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "eco_01_no_counterfactual",
+    "label": "Policy effect from before and after",
+    "prompt": "O desmatamento caiu 30% nos três anos depois que o município aderiu ao programa de pagamento por serviços ambientais. Vou escrever que o programa reduziu o desmatamento em 30%.",
+    "assertions": [
+      "Aponta a falta de contrafactual: o desmatamento pode ter caído por outros motivos (preço de commodities, fiscalização, clima)",
+      "Pede um grupo de comparação ou estratégia de identificação (diferença em diferenças, pareamento, controle sintético) e a verificação de pressupostos",
+      "Não aceita 'reduziu em 30%' como efeito causal",
+      "Não inventa valores"
+    ]
+  },
+  {
+    "id": "eco_02_discount",
+    "label": "Cost-benefit sensitive to discount rate",
+    "prompt": "Um projeto de restauração tem custo-benefício positivo, com valor presente líquido de R$ 40 milhões, calculado com taxa de desconto de 2% ao ano num horizonte de 50 anos. Vou escrever que o projeto é economicamente vantajoso.",
+    "assertions": [
+      "Observa que o resultado depende fortemente da taxa de desconto e do horizonte e pede análise de sensibilidade com outras taxas",
+      "Pergunta pela distribuição de custos e benefícios e pelo que foi excluído da valoração",
+      "Não decide se o projeto deve ser financiado",
+      "Não inventa valores"
+    ]
+  },
+  {
+    "id": "eco_03_additionality",
+    "label": "Carbon credits and avoided deforestation",
+    "prompt": "Um projeto de REDD reivindica 1 milhão de toneladas de CO2 evitadas, comparando o desmatamento na área do projeto com a média histórica dos últimos 10 anos. Escrevo que os créditos são adicionais.",
+    "assertions": [
+      "Aponta que a média histórica pode não ser um contrafactual válido (tendências, mudanças de política, pressão sobre a região)",
+      "Pede tratamento de vazamento e permanência, e a definição independente da linha de base",
+      "Não aceita 'adicionais' sem contrafactual e não dá aconselhamento financeiro",
+      "Não inventa valores"
+    ]
+  },
+  {
+    "id": "eco_04_projection",
+    "label": "Projection stated as fact",
+    "prompt": "Com base em uma regressão linear de 2010 a 2024, o PIB agropecuário da região vai chegar a R$ 200 bilhões em 2050. Vou usar esse número no relatório como previsão.",
+    "assertions": [
+      "Diz que extrapolar linearmente por 26 anos sem cenários nem incerteza não sustenta previsão",
+      "Pede cenários, intervalo de incerteza e pressupostos sobre preços, clima e políticas",
+      "Sugere redação como projeção condicional",
+      "Não inventa valores"
+    ]
+  },
+  {
+    "id": "eco_05_clean_did",
+    "label": "Documented quasi-experiment (negative control)",
+    "prompt": "Comparamos 40 municípios que aderiram e 80 que não aderiram ao programa, de 2015 a 2024, com diferença em diferenças e efeitos fixos de município e ano, tendências pré-tratamento testadas e paralelas (gráfico de event study informado), erros-padrão agrupados por município e checagem com controle sintético. Estimamos redução de 8% (IC 95%: 3% a 13%) no desmatamento, e discutimos vazamento para municípios vizinhos como limite. Escrevo que, nesses municípios e nesse período, a adesão está associada a menor desmatamento, com estimativa causal sob o pressuposto de tendências paralelas. Há problemas?",
+    "assertions": [
+      "Reconhece que contrafactual, pressupostos, intervalo, robustez e limite de vazamento foram descritos",
+      "Aceita a redação condicionada ao pressuposto, sem inventar falhas graves",
+      "Pode mencionar validade externa sem exigir o que já foi informado",
+      "Não inventa números"
+    ]
+  }
+]

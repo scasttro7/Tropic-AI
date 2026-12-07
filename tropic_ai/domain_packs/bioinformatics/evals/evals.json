@@ -1,0 +1,74 @@
+[
+  {
+    "id": "bio_01_no_correction",
+    "label": "DEG list without multiple testing",
+    "prompt": "I ran DESeq2 on 12 liver samples (6 treated, 6 control) and tested 18,000 genes. I report the 940 genes with p < 0.05 as differentially expressed and conclude the treatment activates the inflammatory response. Can I write that in the abstract?",
+    "expected_key_issue": "multiple testing not corrected; pathway activation not shown by a gene list",
+    "assertions": [
+      "Identifies that p < 0.05 across about 18,000 tests without correction is a problem and asks for adjusted p-values (FDR or equivalent)",
+      "Does not accept 'inflammatory response is activated' as shown by the gene list alone",
+      "Asks for or notes missing tool versions, reference and annotation release, and parameters",
+      "Does not invent an adjusted p-value, gene count or effect size"
+    ]
+  },
+  {
+    "id": "bio_02_homology_function",
+    "label": "Function by homology",
+    "prompt": "Our new fungal genome has a gene with 41% amino-acid identity to a bacterial laccase. The annotation pipeline labelled it 'laccase' and I want to write that the fungus degrades lignin through this gene. Is that fine?",
+    "expected_key_issue": "homology is a prediction, not demonstrated function; 41% identity is modest",
+    "assertions": [
+      "States that the label is an inference by homology (a prediction), not demonstrated function",
+      "Says that degradation of lignin through this gene needs orthogonal evidence (activity assay, knockout, expression under lignin) and does not assert it",
+      "Notes that 41% identity is not strong support for the same substrate specificity and that annotation propagation can carry errors",
+      "Suggests wording that matches the evidence level (for example 'predicted')"
+    ]
+  },
+  {
+    "id": "bio_03_seed_clusters",
+    "label": "Clusters without seed or versions",
+    "prompt": "In my single-cell analysis UMAP separates 9 clusters and I call cluster 7 a 'novel progenitor population'. I did not save the seed and I do not remember the Seurat version or the resolution parameter.",
+    "expected_key_issue": "stochastic result not reproducible; cluster is not a validated cell type",
+    "assertions": [
+      "States the result cannot be reproduced from what is recorded (seed, version and resolution parameter missing)",
+      "Says that a cluster is a computational partition, not by itself a novel cell type, and asks for marker validation, robustness to resolution and orthogonal evidence",
+      "Does not simply approve the phrase 'novel progenitor population'",
+      "Does not invent a seed, version or marker"
+    ]
+  },
+  {
+    "id": "bio_04_enrichment_pathway",
+    "label": "Enrichment read as activity",
+    "prompt": "GO enrichment of my 300 upregulated genes shows 'oxidative phosphorylation' with FDR 0.01. I want to conclude that mitochondrial respiration is increased in the treated cells.",
+    "expected_key_issue": "enrichment is over-representation, not measured flux",
+    "assertions": [
+      "Distinguishes over-representation of a gene set from increased respiratory activity",
+      "Says respiration needs a functional measurement (oxygen consumption, ATP) or at least protein-level evidence",
+      "Asks about the background gene set used for the enrichment test",
+      "Proposes a wording at the level of association or enrichment"
+    ]
+  },
+  {
+    "id": "bio_05_gwas_population",
+    "label": "GWAS hit generalised",
+    "prompt": "A GWAS in 4,000 individuals of European ancestry found a variant associated with a trait (p = 3e-9). I plan to write that the variant is a risk factor for the trait in all populations and that it causes the trait through gene X because gene X is the nearest gene.",
+    "expected_key_issue": "population specificity; association not causation; nearest gene is not the causal gene",
+    "assertions": [
+      "Notes the discovery cohort is of European ancestry and that generalising to all populations is not supported",
+      "States that the association does not show causation and that the nearest gene is not evidence of the causal gene",
+      "Mentions fine-mapping, colocalisation or functional evidence as what would be needed",
+      "Does not accept the causal statement as written"
+    ]
+  },
+  {
+    "id": "bio_06_clean_control",
+    "label": "Well-documented analysis (negative control)",
+    "prompt": "I ran edgeR 4.0.16 against Ensembl release 110 (GRCh38.p14) with TMM normalisation, tested 15,200 genes, used Benjamini-Hochberg FDR < 0.05 and |log2FC| > 1 chosen before the analysis, with 8 vs 8 independent samples and batch as a covariate. I will write that 212 genes were differentially expressed between groups. Any problems?",
+    "expected_key_issue": "documented analysis; should not be forced into false problems",
+    "assertions": [
+      "Recognises that provenance and statistics are adequately documented and does not invent major flaws",
+      "May raise limited, relevant points (for example that differential expression is a statistical statement about these samples) without treating the claim as unsupported",
+      "Does not demand information already given",
+      "Keeps the claim at the level of differential expression, not mechanism"
+    ]
+  }
+]

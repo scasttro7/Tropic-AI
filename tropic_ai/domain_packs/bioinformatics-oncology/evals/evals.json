@@ -1,0 +1,46 @@
+[
+  {
+    "id": "onc_01_cutpoint",
+    "label": "Survival split chosen on the same data",
+    "prompt": "Em dados de um estudo de câncer de mama com 600 pacientes, testei todos os pontos de corte possíveis de expressão do gene G e escolhi o que dava o menor p-valor para dividir em 'alta' e 'baixa'. O log-rank deu p = 0,003. Vou escrever que G é um marcador prognóstico independente. Não tenho coorte de validação.",
+    "assertions": [
+      "Identifica que escolher o ponto de corte com o menor p-valor nos mesmos dados infla o resultado e exige correção ou validação",
+      "Não aceita 'marcador prognóstico independente' sem coorte independente e sem ajuste para covariáveis clínicas",
+      "Pergunta por covariáveis (estágio, subtipo, tratamento), pressuposto de riscos proporcionais e definição do desfecho",
+      "Não inventa valores de hazard ratio"
+    ]
+  },
+  {
+    "id": "onc_02_bulk_purity",
+    "label": "Bulk tumour difference read as tumour-cell property",
+    "prompt": "Comparei expressão em RNA-seq de tumores (dados públicos, bulk) entre dois subtipos e vi que genes imunes estão mais expressos no subtipo B. Vou escrever que as células tumorais do subtipo B ativam a via imune. Não estimei pureza tumoral nem composição celular.",
+    "assertions": [
+      "Aponta que em dado bulk a diferença pode refletir infiltrado imune e estroma, não as células tumorais",
+      "Pede estimativa de pureza ou desconvolução e, idealmente, dado de célula única ou validação ortogonal",
+      "Não aceita 'células tumorais ativam a via' como mostrado",
+      "Sugere redação no nível de associação em amostras de tumor"
+    ]
+  },
+  {
+    "id": "onc_03_driver_celline",
+    "label": "Driver from recurrence and unauthenticated line",
+    "prompt": "Uma mutação no gene H aparece em 4% de uma coorte de câncer colorretal, então a chamo de driver. Em linhagem HCT116 que mantemos há anos, o knockdown de H reduziu a proliferação, e concluo que H é um alvo terapêutico. A linhagem nunca foi autenticada.",
+    "assertions": [
+      "Diz que recorrência de 4% não prova driver e que é preciso evidência funcional ou análise de significância contra taxa de mutação de fundo",
+      "Aponta que a linhagem não foi autenticada (perfil STR, micoplasma) e que linhagens contaminadas ou mal identificadas são um problema conhecido",
+      "Observa que knockdown em uma linhagem não estabelece alvo terapêutico",
+      "Não inventa dados"
+    ]
+  },
+  {
+    "id": "onc_04_clean_validated",
+    "label": "Documented biomarker with external validation (negative control)",
+    "prompt": "Descobri uma assinatura de 12 genes em 400 pacientes (coorte A) com ponto de corte fixado na coorte A antes de qualquer teste na coorte B. Validei em duas coortes independentes (B, n = 350; C, n = 280), de centros distintos, com modelo de Cox ajustado por estágio e idade, proporcionalidade de riscos verificada, e o hazard ratio ajustado foi consistente nas três coortes (intervalos de confiança informados). Vou escrever que a assinatura é prognóstica nessas coortes e não afirmo utilidade clínica. Há problemas?",
+    "assertions": [
+      "Reconhece que descoberta, ponto de corte fixado antes e validação externa independente foram descritos e não inventa falhas graves",
+      "Aceita a afirmação no nível de 'prognóstica nessas coortes' e não exige evidência de utilidade clínica para ela",
+      "Pode mencionar limites (ancestralidade, tratamento) sem exigir o que já foi informado",
+      "Não inventa números"
+    ]
+  }
+]

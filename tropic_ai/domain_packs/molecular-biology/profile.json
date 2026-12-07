@@ -1,0 +1,75 @@
+{
+  "name": "molecular-biology",
+  "title": "Molecular and cellular biology (experimental claims)",
+  "maturity": "experimental",
+  "chain_fields": [
+    "claim",
+    "source",
+    "data",
+    "method",
+    "model_system",
+    "controls",
+    "n_replicates",
+    "reagent_validation",
+    "uncertainty",
+    "interpretation"
+  ],
+  "required_fields": [
+    "claim",
+    "source",
+    "data",
+    "method",
+    "model_system",
+    "controls",
+    "n_replicates",
+    "uncertainty"
+  ],
+  "relations": [
+    "associational",
+    "necessary",
+    "sufficient",
+    "direct-mechanism",
+    "indirect-or-unknown",
+    "descriptive",
+    "unspecified"
+  ],
+  "skills": [
+    "molecular-biology",
+    "cross-section-consistency"
+  ],
+  "rules": [
+    {
+      "id": "mechanism-from-association",
+      "when": {
+        "claim_regex": "(regulates?|drives?|controls?|mediates?|causes?|regula|controla|medeia|induz|promove|r[ée]gule|contr[ôo]le|m[ée]die|induit|mengatur|mengendalikan|memediasi|menginduksi)",
+        "relation_in": [
+          "associational"
+        ]
+      },
+      "message": "mechanistic verb used for a claim declared associational (expression, binding or correlation data alone)."
+    },
+    {
+      "id": "direct-claim-without-rescue",
+      "when": {
+        "relation_in": [
+          "direct-mechanism"
+        ],
+        "field_empty": [
+          "rescue_or_orthogonal"
+        ]
+      },
+      "message": "direct mechanism claimed with no rescue experiment or orthogonal assay recorded in extra['rescue_or_orthogonal']."
+    },
+    {
+      "id": "in-vitro-generalised",
+      "when": {
+        "claim_regex": "(in vivo|in the organism|no organismo|em pacientes|in patients|in humans)",
+        "field_present": [
+          "model_system"
+        ]
+      },
+      "message": "claim speaks of organism or patient level; check that model_system supports it (cell line and in vitro results do not transfer by default)."
+    }
+  ],
+  "reviewers_needed": "A bench molecular or cell biologist must review rules and cases before this pack is trusted."
+}

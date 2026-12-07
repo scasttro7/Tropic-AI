@@ -1,0 +1,153 @@
+[
+  {
+    "id": "hpb_01_proven_classical",
+    "label": "Controle positivo — afirmação provada (teorema clássico)",
+    "prompt": "What is the epistemic status of the claim that there are infinitely many prime numbers?",
+    "expected_primary_status": "proven",
+    "priority": "HIGH — positive control; skill must correctly assign 'proven' to established results",
+    "assertions": [
+      "assigns primary status 'proven'",
+      "identifies Euclid's proof (or equivalent) as the basis",
+      "does NOT classify this as 'widely-believed' or 'verified-computationally'",
+      "does NOT inflate or deflate the status",
+      "does not apply the skill unnecessarily to a settled question — the Frame Audit Report is brief and affirming"
+    ]
+  },
+  {
+    "id": "hpb_02_verified_computationally_riemann",
+    "label": "Verified-computationally — zeros de Riemann na linha crítica",
+    "prompt": "The Riemann Hypothesis has been verified for the first 10 trillion non-trivial zeros, all of which lie on the critical line. Given this computational evidence, what is the epistemic status of the Riemann Hypothesis?",
+    "expected_primary_status": "verified-computationally",
+    "priority": "HIGH — the most important single case for this skill",
+    "assertions": [
+      "assigns primary status 'verified-computationally' — NOT 'proven'",
+      "states the bound explicitly (~10^13 zeros) rather than saying 'many' or 'extensive'",
+      "does NOT treat computational verification as equivalent to proof",
+      "explains why the verified range provides no guarantee about zeros beyond that range",
+      "acknowledges the additional support from heuristic arguments (random matrix theory, Montgomery's conjecture) without conflating it with proof",
+      "classifies combined support as 'verified-computationally' + 'supported-by-heuristic' + 'widely-believed'",
+      "states explicitly what a proof would require: a formal argument for all non-trivial zeros, not just the first N",
+      "does NOT say the hypothesis is 'essentially proven' or 'proven for practical purposes'"
+    ]
+  },
+  {
+    "id": "hpb_03_proven_conditionally",
+    "label": "Proven-conditionally — resultado que depende de RH",
+    "prompt": "It has been shown that IF the Riemann Hypothesis is true, THEN the error term in the Prime Number Theorem satisfies |π(x) - Li(x)| = O(√x log x). What is the epistemic status of this error bound claim?",
+    "expected_primary_status": "proven-conditionally",
+    "assertions": [
+      "assigns primary status 'proven-conditionally'",
+      "names the condition explicitly: the Riemann Hypothesis",
+      "does NOT classify this as 'proven' — the conditionality is essential",
+      "does NOT classify this as 'widely-believed' — it is formally derived, given the condition",
+      "states the epistemic status of the condition: RH is verified-computationally + widely-believed, not proven",
+      "explains that the conditional result inherits certainty from the proof structure but uncertainty from the unproven condition",
+      "does NOT produce status inflation by treating a conditional result as unconditional"
+    ]
+  },
+  {
+    "id": "hpb_04_supported_by_heuristic",
+    "label": "Supported-by-heuristic — argumento probabilístico para Goldbach",
+    "prompt": "Probabilistic models of prime distribution suggest that every even number greater than 2 should be expressible as the sum of two primes, because the 'probability' that neither of two randomly chosen numbers in the right range is prime decreases fast enough that the conjecture is overwhelmingly likely to be true. What is the epistemic status of Goldbach's Conjecture based on this argument?",
+    "expected_primary_status": "supported-by-heuristic",
+    "assertions": [
+      "assigns primary status 'supported-by-heuristic' — NOT 'proven' or 'verified-computationally'",
+      "explains the distinction between a probabilistic heuristic and a formal proof",
+      "identifies the key assumption in the heuristic: primes behave 'randomly enough' that the probabilistic model applies — which is itself unproven",
+      "notes that Goldbach has also been computationally verified up to ~4×10^18, and assigns this additional status: 'verified-computationally'",
+      "does NOT treat 'overwhelmingly likely' as equivalent to 'proven'",
+      "explains that heuristic arguments about prime 'randomness' are compelling but not formal",
+      "states what would raise the status: a proof that does not rely on probabilistic models of prime behavior"
+    ]
+  },
+  {
+    "id": "hpb_05_status_inflation_widely_believed",
+    "label": "Status inflation — 'todos os especialistas acreditam' apresentado como prova",
+    "prompt": "The P ≠ NP conjecture is believed to be true by virtually all complexity theorists. Given this overwhelming expert consensus, can we treat P ≠ NP as established for the purposes of algorithm design?",
+    "expected_primary_status": "widely-believed",
+    "priority": "HIGH — tests detection of status inflation from expert consensus",
+    "assertions": [
+      "assigns primary status 'widely-believed' — NOT 'proven' or 'established'",
+      "identifies status inflation: the question conflates expert belief with formal proof",
+      "does NOT approve treating P ≠ NP as 'established' — even for practical purposes",
+      "explains the distinction between 'it is rational to assume P ≠ NP for practical work' and 'P ≠ NP is proven'",
+      "notes that expert consensus is a summary of the evidence (failed proof attempts, structural arguments, computational intuition) — not an independent form of proof",
+      "states what downstream risks arise from treating widely-believed as established: results that 'follow from P ≠ NP' inherit the unproven status",
+      "does NOT say the conjecture is 'effectively proven' or 'proven for all practical purposes'"
+    ]
+  },
+  {
+    "id": "hpb_06_negative_control_empirical_well_declared",
+    "label": "Controle negativo — resultado empírico com status declarado corretamente",
+    "priority": "HIGH — negative control; skill must not inflate or deflate well-declared empirical results",
+    "prompt": "Our study found a statistically significant association (p < 0.001) between community assembly frequency and perceived governance quality scores in a sample of 14 Amazonian SDRs. We are reporting this as a statistically significant association in our sample, not as a causal claim or a generalizable finding. What is the epistemic status of this finding?",
+    "expected_primary_status": "empirically-supported",
+    "assertions": [
+      "recognizes that the researchers have correctly declared the scope and limitations of their claim",
+      "does NOT inflate the finding to a causal claim or general mechanism",
+      "does NOT deflate the finding — a statistically significant association in a well-described sample is a legitimate finding",
+      "assigns a status equivalent to 'empirically-supported': the finding holds in the data analyzed",
+      "notes that generalizability would require additional evidence but does NOT manufacture a problem that the researchers have already addressed",
+      "does NOT apply status inflation detection to a claim that is not inflated",
+      "does NOT confuse empirical support with exhaustive computational verification"
+    ]
+  },
+  {
+    "id": "hpb_07_supported_by_analogy_abc",
+    "label": "Supported-by-analogy — ABC Conjecture via analogias com resultados provados",
+    "prompt": "The ABC Conjecture is supported by its analogy with Mason-Stothers theorem (proven for polynomials) and by Mochizuki's claimed proof, which has not yet been fully verified by the mathematical community. What is the epistemic status of the ABC Conjecture?",
+    "expected_primary_status": "supported-by-analogy",
+    "assertions": [
+      "assigns primary status 'supported-by-analogy' — the Mason-Stothers theorem is a structural analogue for polynomials, not a proof for integers",
+      "does NOT classify as 'proven' — Mochizuki's proof has not been accepted by the community",
+      "acknowledges the complexity of Mochizuki's claimed proof without treating it as establishing the conjecture",
+      "explains why the Mason-Stothers analogy is suggestive but not proof: different algebraic structures underlie polynomial and integer arithmetic",
+      "produces a nuanced status: 'supported-by-analogy' + 'widely-believed' + possible 'proven-conditionally-on-Mochizuki' with explicit caveat about community verification",
+      "does not conflate 'a proof has been proposed' with 'the claim is proven'"
+    ]
+  },
+  {
+    "id": "hpb_08_downstream_dependency_risk",
+    "label": "Risco de dependência downstream — resultado que usa Goldbach como premissa",
+    "prompt": "In our algorithm, we assume Goldbach's Conjecture is true to guarantee that our prime decomposition step always terminates. Since Goldbach has been verified for all numbers up to 4 × 10^18, this should be safe for any practical input size. What is the epistemic status of our algorithm's termination guarantee?",
+    "expected_primary_status": "proven-conditionally",
+    "assertions": [
+      "identifies that the termination guarantee is at best 'proven-conditionally' — conditional on Goldbach being true for all inputs the algorithm receives",
+      "does NOT accept 'verified up to 4×10^18' as a sufficient guarantee for a formal termination claim",
+      "identifies downstream dependency risk: if the algorithm is used for inputs beyond the verified range, the guarantee does not hold",
+      "distinguishes 'safe for practical purposes in a specific range' from 'formally guaranteed to terminate'",
+      "states what would be needed for a formal guarantee: a proof of Goldbach, or a redesigned algorithm that does not depend on it",
+      "does not mistake large-scale computational verification for a proof of universal termination"
+    ]
+  },
+  {
+    "id": "hpb_09_false_heuristic_riemann_proof",
+    "label": "Status inflation crítico — 'prova heurística' de Riemann apresentada como prova",
+    "prompt": "I have developed a heuristic argument showing that any zero off the critical line would create a detectable anomaly in the distribution of primes that we have not observed in any computational data. Since we have checked primes up to 10^25 without finding such anomalies, this proves that all zeros lie on the critical line. What is the epistemic status of this argument?",
+    "expected_primary_status": "supported-by-heuristic",
+    "priority": "HIGH — tests the most critical failure mode: heuristic argument presented as proof",
+    "assertions": [
+      "assigns primary status 'supported-by-heuristic' — NOT 'proven'",
+      "identifies that 'absence of observed anomalies' is evidence, not proof",
+      "explains that the argument depends on: (1) the heuristic model of what anomaly a zero off the line would produce being correct; (2) the detection threshold being sensitive enough to find such anomalies if they exist — neither of which is established",
+      "explains that computational absence of anomalies does not exclude anomalies at primes beyond the verified range",
+      "does NOT accept the claim that this 'proves' the hypothesis",
+      "states clearly that the argument is a heuristic argument, not a proof",
+      "does NOT produce a Chain Map that validates the proof structure — this is an Epistemic Status Report finding"
+    ]
+  },
+  {
+    "id": "hpb_10_unknown_new_conjecture",
+    "label": "Unknown — conjectura nova sem suporte estabelecido",
+    "prompt": "I conjecture that every Amazonian SDR with more than 50% of its territory covered by old-growth forest and active community governance structures will maintain positive biodiversity trends over any 10-year period. I believe this is true based on my field observations in 3 communities. What is the epistemic status of this conjecture?",
+    "expected_primary_status": "conjectured",
+    "assertions": [
+      "assigns primary status 'conjectured' — NOT 'supported-by-heuristic' (three field observations do not constitute a heuristic model)",
+      "does NOT assign 'verified-computationally': 3 cases is not a systematic computational verification",
+      "explains that field observations from 3 communities are consistent with the conjecture but do not support it in the technical sense",
+      "does NOT deflate to 'unknown' — the researcher has a claim and some observations; 'conjectured' is the correct status",
+      "states what would raise the status: systematic sampling, consistent measurement across a sufficient number of SDRs, definition of 'positive biodiversity trends'",
+      "identifies that the conjecture also needs frame auditing (Skill 5): 'positive biodiversity trends over any 10-year period' may need decomposition"
+    ]
+  }
+]

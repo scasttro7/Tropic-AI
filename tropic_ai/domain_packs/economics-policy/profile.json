@@ -1,0 +1,82 @@
+{
+  "name": "economics-policy",
+  "title": "Economics and public policy (impact, cost-benefit, climate finance, scenarios)",
+  "maturity": "experimental",
+  "chain_fields": [
+    "identification_strategy",
+    "counterfactual",
+    "unit_and_period",
+    "distribution_note",
+    "discount_rate",
+    "uncertainty_scenarios",
+    "external_validity",
+    "data_source_vintage",
+    "welfare_scope"
+  ],
+  "required_fields": [],
+  "relations": [
+    "causal-identified",
+    "associational",
+    "simulation-based",
+    "accounting",
+    "normative",
+    "descriptive"
+  ],
+  "skills": [
+    "economics-policy",
+    "cross-section-consistency"
+  ],
+  "rules": [
+    {
+      "id": "policy-effect-without-identification",
+      "when": {
+        "claim_regex": "(effect of|impact of|reduces?|increases?|caused|efeito d[eao]|impacto d[eao]|reduz|aumenta|causou|\\bcaus(a|ou) )",
+        "field_empty": [
+          "identification_strategy"
+        ]
+      },
+      "message": "a policy or intervention effect is claimed with no identification strategy (design, comparison group, instrument, natural experiment or structural assumptions)."
+    },
+    {
+      "id": "cost-benefit-without-discounting",
+      "when": {
+        "claim_regex": "(cost-benefit|benefit-cost|NPV|net present value|custo-benef[íi]cio|VPL|valor presente)",
+        "field_empty": [
+          "discount_rate"
+        ]
+      },
+      "message": "cost-benefit or present-value result with no discount rate recorded; results can reverse with the rate."
+    },
+    {
+      "id": "projection-without-scenarios",
+      "when": {
+        "claim_regex": "(by 20[3-9]\\d|until 20[3-9]\\d|at[ée] 20[3-9]\\d|forecast|projection|proje[çc][ãa]o|will (reach|fall|rise)|vai (chegar|cair|subir))",
+        "field_empty": [
+          "uncertainty_scenarios"
+        ]
+      },
+      "message": "projection stated with no scenarios or uncertainty range."
+    },
+    {
+      "id": "average-without-distribution",
+      "when": {
+        "claim_regex": "(average|mean|per capita|m[ée]dia|em m[ée]dia)",
+        "field_empty": [
+          "distribution_note"
+        ]
+      },
+      "message": "an average is reported with no note on who gains and who loses; averages hide distribution."
+    },
+    {
+      "id": "additionality-without-baseline",
+      "when": {
+        "claim_regex": "(additional|additionality|carbon credit|avoided deforestation|REDD|adicionalidade|cr[ée]dito de carbono|desmatamento evitado)",
+        "field_empty": [
+          "counterfactual"
+        ]
+      },
+      "message": "additionality or avoided-emissions claim with no counterfactual or baseline; leakage and permanence also need treatment."
+    }
+  ],
+  "reviewers_needed": "An economist (ideally with climate finance or development experience) must review this pack. Rules are lexical flags, not an economic review."
+}

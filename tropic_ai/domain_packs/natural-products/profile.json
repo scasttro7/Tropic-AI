@@ -1,0 +1,116 @@
+{
+  "name": "natural-products",
+  "title": "Drug discovery from tropical biodiversity (natural products, ethnopharmacology)",
+  "maturity": "experimental",
+  "chain_fields": [
+    "claim",
+    "source",
+    "material_identity",
+    "tk_provenance",
+    "abs_status",
+    "preparation",
+    "assay",
+    "controls",
+    "n_replicates",
+    "counter_screen",
+    "supply_sustainability",
+    "uncertainty",
+    "interpretation"
+  ],
+  "required_fields": [
+    "claim",
+    "source",
+    "material_identity",
+    "abs_status",
+    "preparation",
+    "assay",
+    "controls",
+    "uncertainty"
+  ],
+  "relations": [
+    "traditional-use",
+    "extract-activity",
+    "compound-activity",
+    "target-engagement",
+    "preclinical-efficacy",
+    "clinical",
+    "computational-prediction",
+    "descriptive",
+    "unspecified"
+  ],
+  "skills": [
+    "natural-products",
+    "cross-section-consistency"
+  ],
+  "rules": [
+    {
+      "id": "traditional-use-as-efficacy",
+      "when": {
+        "relation_in": [
+          "traditional-use"
+        ],
+        "claim_regex": "(cura|trata|eficaz|efic[áa]cia|cures?|treats?|effective|efficacious|therapeutic|terap[êe]utic|soigne|efficace|menyembuhkan|efektif)"
+      },
+      "message": "traditional use stated as proof of efficacy; use records a hypothesis about where to look, not evidence that it works or is safe."
+    },
+    {
+      "id": "traditional-knowledge-without-provenance",
+      "when": {
+        "relation_in": [
+          "traditional-use"
+        ],
+        "field_empty": [
+          "tk_provenance"
+        ]
+      },
+      "message": "traditional knowledge cited with no recorded provenance (who holds it, how it was accessed, consent and benefit-sharing basis)."
+    },
+    {
+      "id": "in-vitro-called-drug",
+      "when": {
+        "relation_in": [
+          "extract-activity",
+          "compound-activity",
+          "computational-prediction"
+        ],
+        "claim_regex": "(drug candidate|candidato a f[áa]rmaco|promising (drug|treatment|therapy)|promissor|promissora|cure|cura\\b|therapeutic agent|agente terap|candidat m[ée]dicament|calon obat|prometedor)"
+      },
+      "message": "in vitro, extract or in silico result described as a drug candidate or therapy; the evidence reaches only the rung stated in relation."
+    },
+    {
+      "id": "extract-activity-attributed-to-compound",
+      "when": {
+        "relation_in": [
+          "extract-activity"
+        ],
+        "claim_regex": "(compound|composto|compuesto|compos[ée]|senyawa|molecule|mol[ée]cula|alkaloid|alcaloide|flavonoid|flavonoide|terpen|quercetin|quercetina|responsible|respons[áa]vel|due to|devido)"
+      },
+      "message": "activity of a crude extract attributed to a specific compound; without fractionation and testing of the isolated compound the active principle is unknown."
+    },
+    {
+      "id": "hit-without-counter-screen",
+      "when": {
+        "relation_in": [
+          "compound-activity",
+          "computational-prediction"
+        ],
+        "claim_regex": "(inhibit|inibe|IC50|selective|seletiv|active|ativ[oa]|docking|binds?|liga)",
+        "field_empty": [
+          "counter_screen"
+        ]
+      },
+      "message": "activity or selectivity claimed with no counter-screen for assay interference, aggregation, promiscuity (PAINS) or general cytotoxicity."
+    },
+    {
+      "id": "supply-not-considered",
+      "when": {
+        "claim_regex": "(candidate|candidato|commercial|comercial|industrial|production|produ[cç][aã]o|scale-up|escala)",
+        "field_empty": [
+          "supply_sustainability"
+        ]
+      },
+      "message": "development or commercial framing with no note on supply and sustainability (wild harvest, cultivation, synthesis)."
+    }
+  ],
+  "reviewers_needed": "A natural-products chemist or pharmacognosist AND a specialist in access and benefit-sharing / ethnopharmacology ethics must review this pack. Work involving traditional knowledge needs the consent and participation of the knowledge holders; the framework only records whether that basis was documented, it cannot establish that it exists."
+}
