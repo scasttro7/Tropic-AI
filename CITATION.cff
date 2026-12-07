@@ -5,6 +5,11 @@ type: software
 version: "0.8.0"
 date-released: "2026-12-07"
 license: Apache-2.0
+doi: 10.5281/zenodo.24944727
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24944726
+    description: "Concept DOI (all versions, resolves to the latest)"
 authors:
   - family-names: "Castro da Silva"
     given-names: "Sabrina"

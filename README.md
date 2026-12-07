@@ -1,5 +1,7 @@
 # TROPIC-AI
 
+[![DOI](https://zenodo.org/badge/github/1487244655.svg)](https://doi.org/10.5281/zenodo.24944726)
+
 **A research line on auditable, AI-assisted scientific reasoning with heterogeneous evidence.**
 
 Author: [Sabrina Castro da Silva](https://orcid.org/0009-0001-1961-1819), PhD candidate, PPGCASA/UFAM (Manaus, Brazil) · Lattes 3597462401044038
@@ -115,7 +117,7 @@ Independent evaluation is the largest gap. The protocol, tester matrix and adver
 
 ## How to cite
 
-See [`CITATION.cff`](CITATION.cff). Until a DOI is minted, cite the repository URL and version.
+See [`CITATION.cff`](CITATION.cff). DOI of release v0.8.0: [10.5281/zenodo.24944727](https://doi.org/10.5281/zenodo.24944727). DOI for all versions (always points to the latest): [10.5281/zenodo.24944726](https://doi.org/10.5281/zenodo.24944726). Cite the DOI of the exact version you used.
 
 ## Transparency
 
