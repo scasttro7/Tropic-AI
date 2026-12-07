@@ -1,14 +1,16 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "TROPIC-AI: Epistemological Guardrail Skills for AI-assisted scientific reasoning (v0.2)"
+title: "TROPIC-AI: auditable AI-assisted scientific reasoning with heterogeneous evidence"
 type: software
 version: "0.8.0"
+date-released: "2026-12-07"
+license: Apache-2.0
 authors:
   - family-names: "Castro da Silva"
     given-names: "Sabrina"
     orcid: "https://orcid.org/0009-0001-1961-1819"
     affiliation: "PPGCASA, Universidade Federal do Amazonas (UFAM), Brazil"
-repository-code: "https://github.com/scasttro7/tropic-ai"
+repository-code: "https://github.com/scasttro7/Tropic-AI"
 keywords:
   - epistemology
   - AI for science
